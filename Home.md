@@ -1,1 +1,8 @@
-Welcome to the iot-lab wiki!
+# Welcome to the IoT-LAB wiki!
+
+These pages are dedicated to supporting git-hub code documentation for the IoT-LAB platform. More general information can be found on www.iot-lab.info
+
+## Hardware
+
+## Software
+
