@@ -6,7 +6,7 @@ More general information can be found on www.iot-lab.info
 
 ## Hardware
 
-[[Hardware1]]
+[[Hardware]]
 
 ## Software
 
