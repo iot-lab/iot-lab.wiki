@@ -8,6 +8,9 @@ The design of A8 Open node [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot
     <tr>
         <td>Foo</td><td>Foo1</td>
     </tr>
+    <tr>
+        <td>Foo</td><td>Foo1</td>
+    </tr>
 </table>
 
 [Return Home](http://github.com/iot-lab/iot-lab/wiki/)
