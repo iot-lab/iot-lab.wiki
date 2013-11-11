@@ -1,8 +1,6 @@
 # Welcome to the IoT-LAB wiki!
 
-![iot-LAB node](Images/img_3254s.jpg)
-
-[[Images/img_3254s.jpg]]
+[[Images/img_3254s.jpg|width=100px]]
 
 These pages are dedicated to supporting git-hub code documentation for the IoT-LAB platform. 
 
