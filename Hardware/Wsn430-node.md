@@ -1,17 +1,14 @@
-# WSN430 open node
-
 The WSN430 open node is a WSN430 node based on a low power MSP430-based platform, with a fully functional ISM radio interface and a set of standard sensors. Concerning the radio, two versions are developed: Version 1.3b presents an open 868MHz radio interface while version 1.4 has an IEEE 802.15.4 radio interface at 2.4GHz. 
 
-![[/Images/ArchiOpenWSN.png | WSN430 architecture]]
+[[/Images/ArchiOpenWSN.png | WSN430 architecture]]
 
 ## Schematics and Datasheets
 
-![[/Images/WSN430.png | A WSN430 board]]
+[[/Images/WSN430.png | A WSN430 board]]
 
 In details, the hardware components are :
 
-**Micro-controller MSP430** -
-The MSP430 core used is  a [[http://www.ti.com/product/msp430f1611|MSP430F1611 MCU]], offering 48kbyte ROM, and 10kbyte RAM. 2 USARTs modules provide SPI, I2C, and UART communications. We also get various I/O lines, interruptables or not, a 6 channels ADC  and a 2 channels ADC/DAC (12 bits resolution).
+*Micro-controller MSP430* - The MSP430 core used is  a [[MSP430F1611 MCU]](http://www.ti.com/product/msp430f1611), offering 48kbyte ROM, and 10kbyte RAM. 2 USARTs modules provide SPI, I2C, and UART communications. We also get various I/O lines, interruptables or not, a 6 channels ADC  and a 2 channels ADC/DAC (12 bits resolution).
 
 **Sensors** - 
 3 physical sensors are mounted on WSN430 nodes :
