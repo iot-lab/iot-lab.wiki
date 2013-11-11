@@ -4,4 +4,4 @@ There are two generations of nodes : a first are, SensLAB node, which operates W
 
 The design of [A8 open node](http://github.com/iot-lab/iot-lab/wiki/Docs/opena8-schematics.pdf)
 
-
+[[/Images/pdf.jpg]]
