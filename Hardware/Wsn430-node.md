@@ -19,7 +19,7 @@ In details, the hardware components are :
 option for an external SMA antenna (The SMA connector is not mounted, but pads exists). The type is selected thanks to 2 capacitors (C5, C25 on design board) mounted or not. Note that the PCB antenna is designed to be used with a Varta Polyex battery at the node bottom for right radio propagation.
 
 
-WSN430 nodes in version 1.4 have a 2.4GHz radio interface. The radio chip is the [[http://www.ti.com/product/cc2420|TI cc2420]] radio chipset, offering a IEEE 802.15.4 compliant interface. The chosen antenna is an omnidirectional SMD chip (reference Fractus Compact Reach Xtend). 
+WSN430 nodes in version 1.4 have a 2.4GHz radio interface. The radio chip is the [TI cc2420](http://www.ti.com/product/cc2420) radio chipset, offering a IEEE 802.15.4 compliant interface. The chosen antenna is an omnidirectional SMD chip (reference Fractus Compact Reach Xtend). 
 
 **Serial Number** -  An EEPROM serial number is available thanks to a Maxim [DS2411](http://datasheets.maximintegrated.com/en/ds/DS2411.pdf) chip, allowing a unique identifier, readable by the MPS430 firmware.
 
