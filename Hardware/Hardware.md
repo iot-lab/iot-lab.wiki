@@ -6,7 +6,7 @@ The design of A8 Open node [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot
 
 <table>
     <tr>
-        <td>Foo</td>
+        <td>Foo</td><td>Foo1</td>
     </tr>
 </table>
 
