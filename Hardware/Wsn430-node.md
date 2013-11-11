@@ -1,0 +1,51 @@
+# WSN430 open node
+
+The WSN430 open node is a WSN430 node based on a low power MSP430-based platform, with a fully functional ISM radio interface and a set of standard sensors. Concerning the radio, two versions are developed: Version 1.3b presents an open 868MHz radio interface while version 1.4 has an IEEE 802.15.4 radio interface at 2.4GHz. 
+
+![[/Images/ArchiOpenWSN.png | WSN430 architecture]]
+
+## Schematics and Datasheets
+
+![[/Images/WSN430.png | A WSN430 board]]
+
+In details, the hardware components are :
+
+**Micro-controller MSP430** -
+The MSP430 core used is  a [[http://www.ti.com/product/msp430f1611|MSP430F1611 MCU]], offering 48kbyte ROM, and 10kbyte RAM. 2 USARTs modules provide SPI, I2C, and UART communications. We also get various I/O lines, interruptables or not, a 6 channels ADC  and a 2 channels ADC/DAC (12 bits resolution).
+
+**Sensors** - 
+3 physical sensors are mounted on WSN430 nodes :
+  * Temperature ([[http://www.maximintegrated.com/datasheet/index.mvp/id/2766 | Maxim DS1722]]), with digital SPI output (connected on USART1 module).
+  * Sound (omnidirectional microphone, Kingstate KEEG1540), with analog output. (connected on ADC5)
+  * Ambient light ([[http://www.alldatasheet.com/datasheet-pdf/pdf/203052/TAOS/TSL2550.html | Taos TSL2550]]), with digital I2C output. (connected on USART0 module)
+
+** Radio ** - 
+WSN430 nodes in version 1.3b have a 868MHz radio interface. The radio chip is the [[http://www.ti.com/product/cc1101|TI cc1101]] (software and pin compatible with previous CC1100 version). Two types of antenna are available, the main one being an omnidirectionnal PCB antenna. There is an
+option for an external SMA antenna (The SMA connector is not mounted, but pads exists). The type is selected thanks to 2 capacitors (C5, C25 on design board) mounted or not. Note that the PCB antenna is designed to be used with a Varta Polyex battery at the node bottom for right radio propagation.
+
+
+WSN430 nodes in version 1.4 have a 2.4GHz radio interface. The radio chip is the [[http://www.ti.com/product/cc2420|TI cc2420]] radio chipset, offering a IEEE 802.15.4 compliant interface. The chosen antenna is an omnidirectional SMD chip (reference Fractus Compact Reach Xtend). 
+
+** Serial Number ** - 
+An EEPROM serial number is available thanks to a Maxim [[http://datasheets.maximintegrated.com/en/ds/DS2411.pdf | DS2411]] chip, allowing a unique identifier, readable by the MPS430 firmware.
+
+
+**Flash memory** - 
+Additionnal external flash memory is provided on a 1MByte chip ([[http://www.micron.com/parts/nor-flash/serial-nor-flash/m25p80-vmc6g | ST M25P80 ]]) accessed through SPI bus.
+
+** Battery charger ** - 
+The power supply is controlled by a [[http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en020210 |Microchip MCP73861]] chip. It allows battery charge,  and is supervised by MSP430 through 2 digital outputs (connected to MSP430 GPIOs).
+
+**Three LEDs (green, red, blue)**
+
+The SensLAB node hardware is described in details in an {{documentation:hardware:senslab-deliverable-d1.1a.pdf |ANR pdf report}}
+
+Here are the two WSN430 schematics according to the used radio :
+  * WSN430V1.3B schematics (cc1101 radio): {{documentation:hardware:3-wsn430-v1.3b-schéma.pdf}}
+  * WSN430V1.4 schematics (cc2420 radio): {{documentation:hardware:3-WSN430-V1.4-Schéma.pdf}}
+
+
+## Bugs
+
+  * Interruption is not wired for the cc2420 radio reception packet.
+  * Sound sensor is not usable (noise registration)
