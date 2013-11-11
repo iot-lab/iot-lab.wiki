@@ -2,7 +2,7 @@
 
 Experiments can be done on three different types of open node :
  * WSN430 Node based on MSP430F1611 MCU
- * [[M3node]] based on STM32F103REY (Arm Cortex M3)
+ * [[M3-node]] based on STM32F103REY (Arm Cortex M3)
  * A8 Linux Node based on on TI SITARA AM3505 (Arm Cortex A8) 
 
 An complete IoT-LAB node consists of a open node hosted in a gateway which offers a connection to the global infrastructure to control and monitor the open node. There are two generations of gateway : 
