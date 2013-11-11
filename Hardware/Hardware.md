@@ -9,17 +9,5 @@ An complete IoT-LAB node consists of a open node hosted in a gateway which offer
  * [[Senslab-gateway]], which operates WSN430 open node 
  * [[Iotlab-gateway]], which operates M3 and A8 open node 
 
-    
-
-The design of A8 Open node [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/opena8-schematics.pdf)
-
-<table>
-    <tr>
-        <td>Foo</td><td>Foo1</td>
-    </tr>
-    <tr>
-        <td>Foo</td><td>Foo1</td>
-    </tr>
-</table>
 
 [Return Home](http://github.com/iot-lab/iot-lab/wiki/)
