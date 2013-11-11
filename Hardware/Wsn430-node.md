@@ -10,28 +10,22 @@ In details, the hardware components are :
 
 **Micro-controller MSP430** - The MSP430 core used is  a [MSP430F1611 MCU](http://www.ti.com/product/msp430f1611), offering 48kbyte ROM, and 10kbyte RAM. 2 USARTs modules provide SPI, I2C, and UART communications. We also get various I/O lines, interruptables or not, a 6 channels ADC  and a 2 channels ADC/DAC (12 bits resolution).
 
-**Sensors** - 
-3 physical sensors are mounted on WSN430 nodes :
-  * Temperature ([[http://www.maximintegrated.com/datasheet/index.mvp/id/2766 | Maxim DS1722]]), with digital SPI output (connected on USART1 module).
+**Sensors** -  3 physical sensors are mounted on WSN430 nodes :
+  * Temperature ([Maxim DS1722](http://www.maximintegrated.com/datasheet/index.mvp/id/2766)), with digital SPI output (connected on USART1 module).
   * Sound (omnidirectional microphone, Kingstate KEEG1540), with analog output. (connected on ADC5)
-  * Ambient light ([[http://www.alldatasheet.com/datasheet-pdf/pdf/203052/TAOS/TSL2550.html | Taos TSL2550]]), with digital I2C output. (connected on USART0 module)
+  * Ambient light ([Taos TSL2550](http://www.alldatasheet.com/datasheet-pdf/pdf/203052/TAOS/TSL2550.html)), with digital I2C output. (connected on USART0 module)
 
-** Radio ** - 
-WSN430 nodes in version 1.3b have a 868MHz radio interface. The radio chip is the [[http://www.ti.com/product/cc1101|TI cc1101]] (software and pin compatible with previous CC1100 version). Two types of antenna are available, the main one being an omnidirectionnal PCB antenna. There is an
+**Radio** - WSN430 nodes in version 1.3b have a 868MHz radio interface. The radio chip is the [TI cc1101](http://www.ti.com/product/cc1101) (software and pin compatible with previous CC1100 version). Two types of antenna are available, the main one being an omnidirectionnal PCB antenna. There is an
 option for an external SMA antenna (The SMA connector is not mounted, but pads exists). The type is selected thanks to 2 capacitors (C5, C25 on design board) mounted or not. Note that the PCB antenna is designed to be used with a Varta Polyex battery at the node bottom for right radio propagation.
 
 
 WSN430 nodes in version 1.4 have a 2.4GHz radio interface. The radio chip is the [[http://www.ti.com/product/cc2420|TI cc2420]] radio chipset, offering a IEEE 802.15.4 compliant interface. The chosen antenna is an omnidirectional SMD chip (reference Fractus Compact Reach Xtend). 
 
-** Serial Number ** - 
-An EEPROM serial number is available thanks to a Maxim [[http://datasheets.maximintegrated.com/en/ds/DS2411.pdf | DS2411]] chip, allowing a unique identifier, readable by the MPS430 firmware.
+**Serial Number** -  An EEPROM serial number is available thanks to a Maxim [DS2411](http://datasheets.maximintegrated.com/en/ds/DS2411.pdf) chip, allowing a unique identifier, readable by the MPS430 firmware.
 
+**Flash memory** - Additionnal external flash memory is provided on a 1MByte chip ([ST M25P80](http://www.micron.com/parts/nor-flash/serial-nor-flash/m25p80-vmc6g)) accessed through SPI bus.
 
-**Flash memory** - 
-Additionnal external flash memory is provided on a 1MByte chip ([[http://www.micron.com/parts/nor-flash/serial-nor-flash/m25p80-vmc6g | ST M25P80 ]]) accessed through SPI bus.
-
-** Battery charger ** - 
-The power supply is controlled by a [[http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en020210 |Microchip MCP73861]] chip. It allows battery charge,  and is supervised by MSP430 through 2 digital outputs (connected to MSP430 GPIOs).
+**Battery charger** - The power supply is controlled by a [Microchip MCP73861](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en020210) chip. It allows battery charge,  and is supervised by MSP430 through 2 digital outputs (connected to MSP430 GPIOs).
 
 **Three LEDs (green, red, blue)**
 
