@@ -1,3 +1,3 @@
-[[../Images/img_3254s.jpg]]
+[[/Images/img_3254s.jpg]]
 
 There are two generations of nodes : a first are, SensLAB node, which operates WSN430 open node and a second are, IoT-LAB node, which operates M3 and A8 open node. In this case the gateway and the control node are on a same board called host node
