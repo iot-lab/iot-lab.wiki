@@ -29,11 +29,11 @@ WSN430 nodes in version 1.4 have a 2.4GHz radio interface. The radio chip is the
 
 **Three LEDs (green, red, blue)**
 
-The SensLAB node hardware is described in details in an ANR report [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/deliverable-d1.1a.pdf)  
+The SensLAB node hardware is described in details in an ANR report [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/senslab-deliverable-d1.1a.pdf)  
 
 Here are the two WSN430 schematics according to the used radio :
-  * WSN430V1.3B schematics (cc1101 radio): [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schéma.pdf)
-  * WSN430V1.4 schematics (cc2420 radio): [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-WSN430-V1.4-Schéma.pdf) 
+  * WSN430V1.3B schematics (cc1101 radio): [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schema.pdf)
+  * WSN430V1.4 schematics (cc2420 radio): [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-WSN430-V1.4-schema.pdf) 
 
 
 ## Bugs
