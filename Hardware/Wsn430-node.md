@@ -8,7 +8,7 @@ The WSN430 open node is a WSN430 node based on a low power MSP430-based platform
 
 In details, the hardware components are :
 
-*Micro-controller MSP430* - The MSP430 core used is  a [[MSP430F1611 MCU]](http://www.ti.com/product/msp430f1611), offering 48kbyte ROM, and 10kbyte RAM. 2 USARTs modules provide SPI, I2C, and UART communications. We also get various I/O lines, interruptables or not, a 6 channels ADC  and a 2 channels ADC/DAC (12 bits resolution).
+**Micro-controller MSP430** - The MSP430 core used is  a [MSP430F1611 MCU](http://www.ti.com/product/msp430f1611), offering 48kbyte ROM, and 10kbyte RAM. 2 USARTs modules provide SPI, I2C, and UART communications. We also get various I/O lines, interruptables or not, a 6 channels ADC  and a 2 channels ADC/DAC (12 bits resolution).
 
 **Sensors** - 
 3 physical sensors are mounted on WSN430 nodes :
