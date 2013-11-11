@@ -6,6 +6,5 @@ More general information can be found on www.iot-lab.info
 
 ## [[Hardware]]
 
-## Software
-Detailed code documentation can be found here : http://github.com/iot-lab/iot-lab/blob/master/README.md
+## [[Software]]
 
