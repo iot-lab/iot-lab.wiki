@@ -4,9 +4,7 @@ These pages are dedicated to supporting git-hub code documentation for the IoT-L
 
 More general information can be found on www.iot-lab.info
 
-## Hardware
-
-[[Hardware]]
+## [[Hardware]]
 
 ## Software
 
