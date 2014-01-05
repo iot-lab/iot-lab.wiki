@@ -28,5 +28,7 @@ The complete schematics is avaible  [ [[/Images/pdf.jpg]] ](http://github.com/io
 
 ## Bugs
 
+  * The second UART on Open node connector is not useable (wires RX an TX inversed)
+
 
 
