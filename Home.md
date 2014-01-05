@@ -8,14 +8,14 @@ More general information can be found on www.iot-lab.info
 
 Experiments can be done on three different types of open node :
  * [Wsn430 node](wiki/Hardware_Wsn430-node) Node based on MSP430F1611 MCU
- * [[Hardware_M3-node]] based on STM32F103REY (Arm Cortex M3)
- * [[Hardware_A8-node]] Linux Node based on on TI SITARA AM3505 (Arm Cortex A8) 
+ * [M3 node](wiki/Hardware_M3-node) based on STM32F103REY (Arm Cortex M3)
+ * [A8 node](wiki/Hardware_A8-node) Linux Node based on on TI SITARA AM3505 (Arm Cortex A8) 
 
 An complete IoT-LAB node consists of a open node hosted in a gateway which offer
 s a connection to the global infrastructure to control and monitor the open node
 . There are two generations of gateway : 
- * [[Hardware_Senslab-gateway]], which operates WSN430 open node 
- * [[Hardware_Iotlab-gateway]], which operates M3 and A8 open node 
+ * [Senslab gateway](wiki/Hardware_Senslab-gateway), which operates WSN430 open node 
+ * [Iotlab gateway](wiki/Hardware_Iotlab-gateway), which operates M3 and A8 open node 
 
 
 ## Software
