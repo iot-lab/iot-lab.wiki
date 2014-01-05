@@ -22,3 +22,10 @@ s a connection to the global infrastructure to control and monitor the open node
 
 The IoT-LAB software can be found at https://github.com/iot-lab/iot-lab/
 
+## Licence 
+
+All IoT-LAB schematics are licensed under a [Creative Commons Attribution-NonCommercial 3.0 Unported License](ttp://creativecommons.org/licenses/by-nc/3.0). [[/Images/licence-cc.png]]
+
+
+
+
