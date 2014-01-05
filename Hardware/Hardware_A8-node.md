@@ -9,3 +9,23 @@ The A8 open node also contains a fully controllable and programmable STM32, usin
 Concerning the power consumption, only the global + 5 volts is monitored.
 
 As an option, a GPS module can be connected to the main processor. It can be used for time synchronisation using the PPS line. This line can be connected to the local STM32 or propagated through a open node connector GPIO. The choice is made by a jumper. 
+
+[[/Images/a8opennode.png | A8 Open node]]
+
+ Main hardware components contained in this node are :
+
+  * A Variscite VAR-SOM-AM35 CPU which a high performance System On Module.
+    * It is a board of the shell based on a TI SITARA AM3505 (600 Mhz, 256 MB)
+  * A “co-microcontroller” based on ST2M32F103REY (72 MHz, 32bits, 64kB RAM) which controls :
+    * Radio interface 2.4 GHz AT86RF231
+    * Tri-axis accelerometer/magnetometer L3G4200D
+    * Tri-axis gyrometer LSM303DLHC
+    * A USB deviceFTDI2232H to control UART and JTAG
+  * A GPS device MAXQ (option)
+  * Three LEDs (green, red, orange)
+  * 3,7 V LIPO battery (600 mAh)
+
+The complete schematics is available [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schema.pdf)
+
+## Bugs
+
