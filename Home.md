@@ -1,4 +1,3 @@
-
 # [[/Images/img_3254s.jpg|width=150px]] Welcome to the IoT-LAB wiki! 
 
 These pages are dedicated to supporting git-hub code documentation for the IoT-LAB platform. 
@@ -6,8 +5,6 @@ These pages are dedicated to supporting git-hub code documentation for the IoT-L
 More general information can be found on www.iot-lab.info
 
 ## Hardware
-
-[[/Images/img_3254s.jpg|width=150px|alt="node IoT-LAB"]]
 
 Experiments can be done on three different types of open node :
  * [[Hardware_Wsn430-node]] Node based on MSP430F1611 MCU
