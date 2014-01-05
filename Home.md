@@ -26,6 +26,8 @@ The IoT-LAB software can be found at https://github.com/iot-lab/iot-lab/
 
 All IoT-LAB schematics are licensed under a [Creative Commons Attribution-NonCommercial 3.0 Unported License](http://creativecommons.org/licenses/by-nc/3.0). [[/Images/licence-cc.png]]
 
+The software developped for IoT-LAB is under a [CeCILL licence](http://www.cecill.info/licences.fr.html) compatible with GNU GPL licence.
+
 
 
 
