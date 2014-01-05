@@ -22,9 +22,9 @@ In details, the main hardware components  contained in the node are :
     * Tri-axis gyrometer [L3G4200D](http://www.st.com/web/catalog/sense_power/FM89/SC1288/PF250373)
   * External Nor flash (128 Mbits) [N25Q128A13E1240F](http://www.datasheet4u.com/download.php?id=683085)
   * Three LEDs (green, red, orange)
-  * 3,7 V [[http://www.gmbattery.com/Datasheet/LIPO/LIPO-063040.pdf| LIPO battery]] (650 mAh)
+  * 3,7 V [LIPO battery](http://www.gmbattery.com/Datasheet/LIPO/LIPO-063040.pdf) (650 mAh)
 
-The complete schematics is avaible  {{documentation:hardware:openm3-schematics.pdf |here}}
+The complete schematics is avaible  [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/openm3-schematics.pdf)
 
 ## Bugs
 
