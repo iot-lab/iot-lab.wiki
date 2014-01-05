@@ -1,4 +1,4 @@
-[[Documentation:hardware:node-functional-overview.png | The SensLAB Node Architecture]]
+[[node-functional-overview.png | The SensLAB Node Architecture]]
 
 The gateway main functionality is to get an Ethernet or Wifi communication with the Node
 Handler. This is done via a [Digi Connect EM module](http://www.digi.com/pdf/prd_ds_digiconnectem.pdf)(Ethernet version), or a Digi Connect Wi-EM for the Wifi version. Exact Digi references are DC-EM-02T-NC and DC-WEM-02T-C.
