@@ -14,16 +14,16 @@ As an option, a GPS module can be connected to the main processor. It can be use
 
  Main hardware components contained in this node are :
 
-  * A Variscite VAR-SOM-AM35 CPU which a high performance System On Module.
-    * It is a board of the shell based on a TI SITARA AM3505 (600 Mhz, 256 MB)
-  * A “co-microcontroller” based on ST2M32F103REY (72 MHz, 32bits, 64kB RAM) which controls :
-    * Radio interface 2.4 GHz AT86RF231
-    * Tri-axis accelerometer/magnetometer L3G4200D
-    * Tri-axis gyrometer LSM303DLHC
-    * A USB deviceFTDI2232H to control UART and JTAG
-  * A GPS device MAXQ (option)
+  * A Variscite [VAR-SOM-AM35 CPU](http://www.variscite.com/products/system-on-module-som/cortex-a8/var-som-am35-cpu-ti-am3517-am3505) which a high performance System On Module.
+    * It is a board of the shell based on a [TI SITARA AM3505](http://www.ti.com/product/am3505) (600 Mhz, 256 MB)
+  * A “co-microcontroller” based on [ST2M32F103REY](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164485) (72 MHz, 32bits, 64kB RAM) which controls :
+    * Radio interface 2.4 GHz [AT86RF231](http://www.atmel.com/images/doc8111.pdf)
+    * Tri-axis accelerometer/magnetometer [L3G4200D](http://www.st.com/web/catalog/sense_power/FM89/SC1288/PF250373)
+    * Tri-axis gyrometer [LSM303DLHC](http://www.st.com/web/catalog/sense_power/FM89/SC1449/PF251940)
+    * A USB device [FTDI2232H](http://www.ftdichip.com/Products/ICs/FT2232H.htm) to control UART and JTAG
+  * A GPS device [MAXQ](http://www.u-blox.com/en/gps-modules/pvt-modules/max-6.html) (option)
   * Three LEDs (green, red, orange)
-  * 3,7 V LIPO battery (600 mAh)
+  * 3,7 V [LIPO battery](http://www.gmbattery.com/Datasheet/LIPO/LIPO-063040.pdf) (600 mAh)
 
 The complete schematics is available [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schema.pdf)
 
