@@ -25,7 +25,7 @@ As an option, a GPS module can be connected to the main processor. It can be use
   * Three LEDs (green, red, orange)
   * 3,7 V [LIPO battery](http://www.gmbattery.com/Datasheet/LIPO/LIPO-063040.pdf) (600 mAh)
 
-The complete schematics is available [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schema.pdf)
+The complete schematics is available [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/opena8-schematics.pdf)
 
 ## Bugs
 
