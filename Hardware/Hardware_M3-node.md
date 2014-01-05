@@ -10,8 +10,6 @@ The M3 Open Node can be used in standalone without a gateway connected to the M3
 
 ## Schematics and Datasheets
 
-{{  documentation:hardware:m3opennode.png  | M3 Open Node}}
-
 In details, the main hardware components  contained in the node are :
   * [ST2M32F103REY](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164485) (72 MHz, 32bits, 64kB RAM)
   * Radio interface 2.4 GHz [AT86RF231](http://www.atmel.com/images/doc8111.pdf)
