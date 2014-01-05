@@ -7,7 +7,7 @@ More general information can be found on www.iot-lab.info
 ## Hardware
 
 Experiments can be done on three different types of open node :
- * [[Hardware_Wsn430-node]] Node based on MSP430F1611 MCU
+ * [[Hardware_Wsn430-node | WSN430 node]] Node based on MSP430F1611 MCU
  * [[Hardware_M3-node]] based on STM32F103REY (Arm Cortex M3)
  * [[Hardware_A8-node]] Linux Node based on on TI SITARA AM3505 (Arm Cortex A8) 
 
