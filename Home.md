@@ -6,14 +6,14 @@ General information about the project is available at www.iot-lab.info
 
 ## Hardware
 
-IoT-LAB schematics can be found at https://github.com/iot-lab/iot-lab/
+IoT-LAB schematics are available in directory ``Docs/`` via ``git clone https://github.com/iot-lab/iot-lab.wiki.git``
 
 Documentation for hardware is available at [[Hardware Home]]
 
 
 ## Software
 
-The IoT-LAB software can be found at https://github.com/iot-lab/iot-lab/
+IoT-LAB software can be found at https://github.com/iot-lab/iot-lab/
 
 Documentation for software and tools is available at [[Software Home]]
 
