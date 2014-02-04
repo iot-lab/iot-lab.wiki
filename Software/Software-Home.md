@@ -1,2 +1,4 @@
+IoT-LAB software is available on [GitHub](https://github.com/iot-lab/iot-lab/) under [CeCILL](http://www.cecill.info/licences.en.html) license, compatible with GNU GPL license.
 
-The IoT-LAB software can be found at https://github.com/iot-lab/iot-lab/
+* [[CLI Tools]]
+* [[REST API]]
