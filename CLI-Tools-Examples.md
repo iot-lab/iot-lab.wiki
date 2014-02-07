@@ -102,4 +102,22 @@ $ profile-cli get -n test_consumption > profile.json
  Restore a profile to server from a JSON file:
 
 $ profile-cli load -f profile.json
+
+
+ Dry-run add (-j): show profile json without actually adding profile on server
+
+$ profile-cli add -n profile -current -voltage -power -cfreq 5000 -j
+{
+    "consumption": {
+        "current": true, 
+        "frequency": 5000, 
+        "power": true, 
+        "voltage": true
+    }, 
+    "power": "dc", 
+    "profilename": "profile", 
+    "radio": null, 
+    "sensor": null
+}
+
 ```
