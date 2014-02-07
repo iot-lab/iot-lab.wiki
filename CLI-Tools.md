@@ -1,27 +1,26 @@
 ## Overview
 
-The command-line tools leverage the [REST API](https://devgrenoble.senslab.info/dev-center/rest-api-docs/) and provide the following operations:
+The command-line tools leverage the [[REST API]] and provide the following operations:
 
-* ``auth-cli`` : configure account credentials
-* ``experiment-cli`` : start, stop, query experiments
-* ``node-cli`` : start, stop, reset nodes
-* ``profile-cli`` : manage nodes configurations
-
-Installation instructions are available [here](CLI Tools Installation).
+  command          | functions
+-----------------  | -------------------------------
+``auth-cli``       | configure account credentials
+``experiment-cli`` | start, stop, query experiments
+``node-cli``       | start, stop, reset nodes
+``profile-cli``    | manage nodes configurations
 
 Commands are self-documented, use ``--help``.
 
-Examples of commands usage are available [here](CLI Tools Examples).
+| [[CLI Tools Installation]] | [[CLI Tools Examples]]
+
 
 ## Authentication
 
-Commands require credentials, which can be provided on the command line or read from credentials file ``~/.senslabrc``.
-
-Three authentication options are available, depending on which parameters are specified on the command line.
+Commands require credentials, which can be provided on the command line or read from a credentials file.  Three authentication options are available, depending on which parameters are specified on the command line.
 
 * both ``--user USERNAME`` and ``--password PASSWORD`` specified on the command line
 * only ``--user USERNAME`` specified on command line => password read from the prompt
-* no credentials specified on the command line => use credentials file
+* no credentials specified on the command line => use credentials file ``~/.senslabrc``
 
 
 ## Synopsis
