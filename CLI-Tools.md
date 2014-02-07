@@ -1,5 +1,3 @@
-## Overview
-
 The command-line tools leverage the [[REST API]] and provide the following operations:
 
   command          | functions
@@ -11,16 +9,7 @@ The command-line tools leverage the [[REST API]] and provide the following opera
 
 Commands are self-documented, use ``--help``.
 
-| [[CLI Tools Installation]] | [[CLI Tools Examples]]
-
-
-## Authentication
-
-Commands require credentials, which can be provided on the command line or read from a credentials file.  Three authentication options are available, depending on which parameters are specified on the command line.
-
-* both ``--user USERNAME`` and ``--password PASSWORD`` specified on the command line
-* only ``--user USERNAME`` specified on command line => password read from the prompt
-* no credentials specified on the command line => use credentials file ``~/.senslabrc``
+| [[CLI Tools Installation]] | [[CLI Tools Examples]] | [[CLI Tools Authentication]]
 
 
 ## Synopsis
