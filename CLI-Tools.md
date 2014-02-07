@@ -38,7 +38,6 @@ optional arguments:
   -h, --help            show this help message and exit
   -u USERNAME, --user USERNAME
   -p PASSWORD, --password PASSWORD
-
 ```
 
 ### ``experiment-cli``
@@ -83,15 +82,6 @@ optional arguments:
   --stop                stop command
   --reset               reset command
   --update PATH_FILE    firmware path file
-
-
-Examples:
-    * all sensor nodes experiment
-       $ node-cli --update /home/tp.hex
-    * commmand list : site_name,nodeid_list
-       $ node-cli --reset -a grenoble,1-34+72
-    * command with several experiments with state Running
-       $ node-cli -i <expid> --reset
 ```
 
 ### ``profile-cli``
@@ -114,4 +104,17 @@ optional arguments:
   -u USERNAME, --user USERNAME
   -p PASSWORD, --password PASSWORD
 
+```
+
+## Examples
+
+```
+node-cli:
+
+    * all sensor nodes experiment
+       $ node-cli --update /home/tp.hex
+    * commmand list : site_name,nodeid_list
+       $ node-cli --reset -a grenoble,1-34+72
+    * command with several experiments with state Running
+       $ node-cli -i <expid> --reset
 ```
