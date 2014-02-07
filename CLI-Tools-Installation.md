@@ -6,7 +6,7 @@ Ubuntu:
  sudo pip install requests
  curl -s http://wiki.senslab.info/_media/documentation/senslabcli-1.1.tar.gz \
   | tar xz
- cd senlabcli-1.1 && sudo python setup.py install
+ cd senslabcli-1.1 && sudo python setup.py install
 ```
 
 Fedora:
@@ -15,5 +15,5 @@ Fedora:
  pip-python install requests
  curl -s http://wiki.senslab.info/_media/documentation/senslabcli-1.1.tar.gz \
   | tar xz
- cd senlabcli-1.1 && python setup.py install
+ cd senslabcli-1.1 && python setup.py install
 ```
