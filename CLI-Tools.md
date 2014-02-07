@@ -9,6 +9,20 @@ The command-line tools leverage the [REST API](https://devgrenoble.senslab.info/
 
 Installation instructions are available [here](CLI Tools Installation).
 
+Commands are self-documented, use ``--help``.
+
+
+## Authentication
+
+Commands require credentials, which can be provided on the command line or read from credentials file ``~/.senslabrc``.
+
+Three authentication options are available, depending on which parameters are specified on the command line.
+
+* both ``--user USERNAME`` and ``--password PASSWORD`` specified on the command line
+* only ``--user USERNAME`` specified on command line => password read from the prompt
+* no credentials specified on the command line => use credentials file
+
+
 ## Synopsis
 
 ### ``auth-cli``
