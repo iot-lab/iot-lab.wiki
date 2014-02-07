@@ -1,11 +1,17 @@
-The command-line tools leverage the [[REST API]] and provide 4 operations:
+## Overview
 
-* ``auth-cli`` : store account credentials
+The command-line tools leverage the [REST API](https://devgrenoble.senslab.info/dev-center/rest-api-docs/) and provide the following operations:
 
-* ``experiment-cli`` : managing experiments
-	
-* ``node-cli`` : commands on sensor nodes
-	
-* ``profile-cli`` : managing profiles experimentation.
+* ``auth-cli`` : configure account credentials
+* ``experiment-cli`` : start, stop, query experiments
+* ``node-cli`` : start, stop, reset nodes
+* ``profile-cli`` : manage nodes configurations
 
-See [[CLI Tools Installation]] for setup instructions.
+Installation instructions are available [here](CLI Tools Installation).
+
+## Synopsis
+
+### ``auth-cli``
+### ``experiment-cli``
+### ``node-cli``
+### ``profile-cli``
