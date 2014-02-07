@@ -11,6 +11,7 @@ Installation instructions are available [here](CLI Tools Installation).
 
 Commands are self-documented, use ``--help``.
 
+Examples of commands usage are available [here](CLI Tools Examples).
 
 ## Authentication
 
@@ -104,17 +105,4 @@ optional arguments:
   -u USERNAME, --user USERNAME
   -p PASSWORD, --password PASSWORD
 
-```
-
-## Examples
-
-```
-node-cli:
-
-    * all sensor nodes experiment
-       $ node-cli --update /home/tp.hex
-    * commmand list : site_name,nodeid_list
-       $ node-cli --reset -a grenoble,1-34+72
-    * command with several experiments with state Running
-       $ node-cli -i <expid> --reset
 ```
