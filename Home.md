@@ -24,4 +24,4 @@ IoT-LAB software is available at https://github.com/iot-lab/iot-lab/
 
 Hardware schematics and software are available under the terms defined in [[License]].
 
-IoT-LAB schematics are [[/Images/licence-cc.png]], software is [[/Images/licence-cecill.png]].
+IoT-LAB schematics are [[/Images/licence-cc.png]], software is [[/Images/licence-cecill.png|height=31px]].
