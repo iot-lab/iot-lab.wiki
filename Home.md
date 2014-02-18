@@ -1,4 +1,4 @@
-# [[/Images/img_3254s.jpg|width=150px]] Welcome to the IoT-LAB wiki! 
+# [[/Images/img_3254s.jpg|width=150px]]  The IoT-LAB wiki
 
 Pages on this site provide technical documentation for the IoT-LAB platform. 
 
