@@ -1,0 +1,13 @@
+[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [Riot](Riot-support) | [TinyOS](TinyOS-support) | [Linux](Linux support)
+
+Support for operating systems is provided separate projects, usually forked under ``IoT-lab``.
+
+The following OS-es are supported:
+
+OS                             | versions
+------------------------------ | --------
+[FreeRTOS](FreeRTOS support)   | 7.0.1
+[Contiki](Contiki support)     | 2.7
+[Riot](Riot support)           | 
+[TinyOS](TinyOS support)       | 2.1.1
+[Linux](Linux support)         | 
