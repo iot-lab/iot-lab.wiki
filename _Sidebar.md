@@ -6,6 +6,7 @@
   * [[M3|Hardware_M3-node]]
   * [[WSN430|Hardware_Wsn430-node]]
 * [[Software Home]]
+  * [[Operating Systems]]
   * [[CLI Tools]]
   * [[Libraries]]
   * [[REST API]]
