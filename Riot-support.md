@@ -1,0 +1,9 @@
+Riot is supported on WSN430 and M3 nodes, through two different dev environment.
+On M3 nodes, use RIOT-OS third-party  boards repo.
+On WSN430 nodes, support is provided directly in-tree. 
+
+Node type       |  Dev env
+-----------     |  ----------
+ M3             |  [RIOT-OS](RIOT-OS/thirdparty_boards/tree/master/iot-lab_M3)
+ WSN430 (1.3b)  |  [riot](/iot-lab/riot/tree/master/boards/wsn430-v1_3b)
+ WSN430 (1.4)   |  [riot](/iot-lab/riot/tree/master/boards/wsn430-v1_4)
