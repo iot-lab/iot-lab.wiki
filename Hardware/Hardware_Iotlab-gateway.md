@@ -17,5 +17,3 @@ The detailed architecture of the host-node is illustrated below :
 
 The complete schematics is avaible  [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/gateway-iotlab-schematics.pdf)
 
-Schematics: [ [[/Images/pdf.jpg]] ](/Docs/gateway-iotlab-schematics.pdf)
-
