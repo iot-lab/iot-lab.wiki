@@ -1,4 +1,3 @@
-
 ## Introduction
 
 The pack of libraries gives a good starting point for writing applications. As a part of them or simply as an examples to develop completely new things.  It can be found in directory TBD.
@@ -61,3 +60,8 @@ The goal is to simply route messages from specific nodes which can be mobiles to
  1. A level two is created by attaching to nodes at level one and so on for other levels.
  1. When a mobile node want to communicate with the sink, it’s broadcast its message and all anchors able to receive the message are sending the message to a node in the upper level in the tree.
  1. Hop by hop the message finally arrive to the sink.
+
+## GPS Synchronization Library
+
+[[Lib-gps]]
+
