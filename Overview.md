@@ -8,10 +8,10 @@ github project | description
 -------------- | ----------------------------------------------------
  iot-lab       | federative project: doc, dev env install (this project)
  openlab       | a FreeRTOS-extended dev env for IoT-LAB devices (M3)
- contiki-os    | a port of Contiki to IoT-LAB devices (M3, WSN430)
+ contiki       | a port of Contiki to IoT-LAB devices (M3, WSN430)
  riot          | a port of RiotOS to IoT-LAB devices (M3, WSN430)
  linux         | embedded linux image build recipes (A8 device)
- WSN430        | a multi-OS dev env for legacy senslab devices 
+ wsn430        | a multi-OS dev env for legacy senslab devices 
 
 
 
