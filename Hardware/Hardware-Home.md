@@ -8,3 +8,5 @@ Open nodes come in three different flavours:
 There are two generations of gateways: 
  * [Senslab gateway](Hardware_Senslab-gateway): operates WSN430 open node 
  * [Iotlab gateway](Hardware_Iotlab-gateway): operates M3 and A8 open node 
+
+Hardware schematics are available in pdf format in individual pages and are subject to the terms of the [[License]].
