@@ -2,26 +2,13 @@
 
 Pages on this site provide technical documentation for the IoT-LAB platform. 
 
-General information about the project is available at www.iot-lab.info
+General information about the project is available at www.iot-lab.info.
 
-## Hardware
+General information about the IoT-LAB github is provided in page [[Overview]].
 
-Documentation for hardware is available at [[Hardware Home]]
+Documentation, schematics and software are subject to the terms defined in [[License]].
 
-IoT-LAB schematics are available in directory ``Docs/`` in this wiki,<br>
-and linked in the documentation pages.
-
-
-## Software
-
-Documentation for software and tools is available at [[Software Home]]
-
-IoT-LAB software is available at https://github.com/iot-lab/iot-lab/
-
-
-
-## License 
-
-Hardware schematics and software are available under the terms defined in [[License]].
-
-IoT-LAB schematics are [[/Images/licence-cc.png]], software is [[/Images/licence-cecill.png|height=31px]].
+            |  Documentation      |  License
+----------  |  -------------      |  -------
+Hardware    |  [[Hardware Home]]  |  [[/Images/licence-cc.png]]
+Software    |  [[Software Home]]  |  [[/Images/licence-cecill.png|height=31px]]
