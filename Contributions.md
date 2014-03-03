@@ -3,4 +3,4 @@ Contributed work is formally featured on [this page](http://www.iot-lab.info/con
 
 * [[Experimental Evaluation of RPL routing protocol]]
 * [[Building TinyOS on MacOSX]]
-* [[RIOT support for WSN430]]
+* [[HOWTO - Get Started with RIOT]]
