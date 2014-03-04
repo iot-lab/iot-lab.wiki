@@ -8,14 +8,14 @@ Ubuntu:
 ```
  sudo apt-get install python-argparse python-pip curl
  sudo pip install requests
- curl -s http://wiki.senslab.info/_media/documentation/senslabcli-1.1.tar.gz | tar xz
- cd senslabcli-1.1 && sudo python setup.py install
+ curl -sL https://github.com/iot-lab/cli-tools/archive/v1.1.tar.gz | tar xz
+ cd cli-tools-1.1 && sudo python setup.py install
 ```
 
 Fedora:
 ```
  yum install python-argparse python-pip curl
  pip-python install requests
- curl -s http://wiki.senslab.info/_media/documentation/senslabcli-1.1.tar.gz | tar xz
- cd senslabcli-1.1 && python setup.py install
+ curl -sL https://github.com/iot-lab/cli-tools/archive/v1.1.tar.gz | tar xz
+ cd cli-tools-1.1 && python setup.py install
 ```
