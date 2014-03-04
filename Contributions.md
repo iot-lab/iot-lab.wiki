@@ -1,5 +1,6 @@
 IoT-LAB users are welcome to contribute papers, tutorials or experiments reports.
-Contributed work is formally featured on [this page](http://devgrenoble.senslab.info/contributions).
+Contributed papers are formally featured on [this page](http://devgrenoble.senslab.info/contributions).
+Contributed technical documents are listed below.
 
 * [[Experimental Evaluation of RPL routing protocol]]
 * [[HOWTO - Building TinyOS on MacOSX]]
