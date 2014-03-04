@@ -1,6 +1,8 @@
 * [[Home]]
   * [[Overview]]
   * [[License]]
+  * [[Tutorials]]
+  * [[Contributions]]
 * [[Hardware Home]]
   * [[A8|Hardware_A8-node]]
   * [[M3|Hardware_M3-node]]
@@ -10,4 +12,3 @@
   * [[CLI Tools]]
   * [[Libraries]]
   * [[REST API]]
-* [[Tutorials]]
