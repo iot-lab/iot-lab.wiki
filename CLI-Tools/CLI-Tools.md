@@ -20,8 +20,8 @@ Commands are self-documented, use e.g. ``node-cli --help`` or ``profile-cli add 
 usage: auth-cli [-h] -u USERNAME [-p PASSWORD]
 
 auth-cli command-line store your credentials.
-It creates a file .senslabrc in your home directory with username and password
-options.
+It creates a file .iotlabrc in your home directory
+with username and password options.
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -41,9 +41,9 @@ positional arguments:
   {submit,stop,get,load,info}
     submit              submit user experiment
     stop                stop user experiment
-    get                 get user experiment
+    get                 get user's experiment
     load                load and submit user experiment
-    info                testbed information for experiment submission
+    info                resource's description list
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -55,7 +55,7 @@ optional arguments:
 
 ```
 usage: node-cli [-h] [-u USERNAME] [-p PASSWORD] [-i EXPERIMENT_ID]
-                [-a COMMAND_LIST] [-b]
+                [-l COMMAND_LIST] [-b]
                 (--start | --stop | --reset | --update PATH_FILE)
 
 optional arguments:
@@ -64,7 +64,7 @@ optional arguments:
   -p PASSWORD, --password PASSWORD
   -i EXPERIMENT_ID, --id EXPERIMENT_ID
                         experiment id submission
-  -a COMMAND_LIST, --append COMMAND_LIST
+  -l COMMAND_LIST, --list COMMAND_LIST
                         nodes list
   -b, --battery         battery mode for start command (dc mode by default)
   --start               start command
@@ -76,14 +76,18 @@ optional arguments:
 ### ``profile-cli``
 
 ```
-usage: profile-cli [-h] [-u USERNAME] [-p PASSWORD] {add,del,get,load} ...
+usage: profile-cli [-h] [-u USERNAME] [-p PASSWORD]
+                   {addwsn430,addm3,del,get,load} ...
 
-profile-cli command-line manage profiles experimentation : store you favourite sensor nodes configuration
-with combination of a power supply mode and an automatic measure configuration (e.g. polling).
+profile-cli command-line manage profiles experimentation :
+store you favourite resources configuration with combination
+of a power supply mode and an automatic measure configuration
+(e.g. consumption, radio, ...)
 
 positional arguments:
-  {add,del,get,load}
-    add                 add user profile
+  {addwsn430,addm3,del,get,load}
+    addwsn430           add wsn430 user profile
+    addm3               add m3 user profile
     del                 delete user profile
     get                 get user's profile
     load                load user profile
@@ -92,5 +96,4 @@ optional arguments:
   -h, --help            show this help message and exit
   -u USERNAME, --user USERNAME
   -p PASSWORD, --password PASSWORD
-
 ```
