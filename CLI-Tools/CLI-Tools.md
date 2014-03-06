@@ -7,8 +7,7 @@ The command-line tools leverage the [[REST API]] and provide the following opera
 ``node-cli``       | start, stop, reset nodes
 ``profile-cli``    | manage nodes configurations
 
-Commands are self-documented, and usually have sub-commands which are also self-documented.
-Use e.g. ``node-cli --help``, ``profile-cli add --help``.
+Commands are self-documented, use e.g. ``node-cli --help`` or ``profile-cli add --help``.
 
 | [[CLI Tools Installation]] | [[CLI Tools Examples]] | [[CLI Tools Authentication]] |
 
