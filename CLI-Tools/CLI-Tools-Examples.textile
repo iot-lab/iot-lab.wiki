@@ -27,7 +27,9 @@ $ experiment-cli submit -d 30 -a grenoble,1-6+12+20 -a rennes,1-50
 
  Submit the same experiment with alias type :
 
-$ experiment-cli submit -d 30 -a 8,archi=wsn430:cc1101+site=grenoble -a 50,archi=wsn430:cc2420+site=rennes
+$ experiment-cli submit -d 30 \
+      -a 8,archi=wsn430:cc1101+site=grenoble \
+      -a 50,archi=wsn430:cc2420+site=rennes
 
  Submit experiment with associated profile ''profile_cc2420'':
 
