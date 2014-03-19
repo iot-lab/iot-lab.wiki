@@ -1,5 +1,5 @@
 IoT-LAB gateway nodes can be accessed using ssh via one of the 6 ssh-frontends.
-For easy, direct access to gateway nodes, put the following in file ``.ssh/config``:
+For easy, direct access to gateway nodes, put the following in file ``~/.ssh/config``:
  
 ```
 Host fit-gre
