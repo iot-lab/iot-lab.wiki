@@ -1,4 +1,4 @@
-WSN430 drivers and examples have been developed for mspgcc3 and are compatible with mspgcc4. On the frontend SSH servers, msp430-gcc version 3.2.3 is installed, and we use .  
+WSN430 drivers and examples have been developed for mspgcc3 and are compatible with mspgcc4. On the frontend SSH servers, msp430-gcc version 3.2.3 is installed ([Zolertia archive](http://sourceforge.net/projects/zolertia/files/Toolchain/msp430-z1.tar.gz))
 
 The new uniarch version changed and moved some of the files so the drivers do not compile anymore.
 
