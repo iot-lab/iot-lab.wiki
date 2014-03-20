@@ -3,6 +3,7 @@ WSN430 drivers and examples have been developed for mspgcc3 and are compatible w
 The new uniarch version changed and moved some of the files so the drivers do not compile anymore.
 
 ### mspgcc uniarch beta support
+***
 
 So either than giving two versions for the drivers, a hack has been added to allow support for all the versions. When using the uniarch version, the included headers should be the ones found in the wsn430-drivers-v1.8/gcc-uniarch/ folder.
 
@@ -17,7 +18,8 @@ For the moment, only the os-free and the FreeRTOS Makefiles have been updated, i
 
 It has been tested on all the wsn430-lib, the drivers and the FreeRTOS examples but there may still be some support missing. If you get a problem, please report on senslab-user mailing list.
 
-# Note on mspgcc versions
+### Note on mspgcc versions
+***
 
 mspgcc versions and the given headers have changed with time and not all versions are natively supported. Source : mspgcc wiki
 
