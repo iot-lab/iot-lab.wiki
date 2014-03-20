@@ -16,7 +16,7 @@ CC = msp430-gcc
 # by
 CC = msp430-gcc -I$(WSN430_DRIVERS_PATH)/gcc_uniarch</pre>
 
-It has been tested on all the wsn430-lib, the drivers and the FreeRTOS examples but there may still be some support missing. If you get a problem, please report on iot-lab-user mailing list.
+It has been tested on all the wsn430-lib, the drivers and the FreeRTOS examples but there may still be some support missing. If you get a problem, please report on iot-lab user mailing list.
 
 ### Note on mspgcc versions
 ***
