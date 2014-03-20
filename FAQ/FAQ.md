@@ -1,1 +1,1 @@
-* [Which msp-gcc versions is supported](Mspgcc versions) ?
+* [Which msp-gcc versions is supported](FAQ Mspgcc versions) ?
