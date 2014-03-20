@@ -11,10 +11,10 @@ The Makefile architecture has been modified to use a Makefile.common found in th
 
 For the moment, only the os-free and the FreeRTOS Makefiles have been updated, if you need to use the new gcc versions other OS’s or compilation toolchain, the trick is to include the patch folder at first, a way is to do
 
-> replace
-> CC = msp430-gcc
-> by
-> CC = msp430-gcc -I$(WSN430_DRIVERS_PATH)/gcc_uniarch
+\# replace
+CC = msp430-gcc
+\# by
+CC = msp430-gcc -I$(WSN430_DRIVERS_PATH)/gcc_uniarch
 
 It has been tested on all the wsn430-lib, the drivers and the FreeRTOS examples but there may still be some support missing. If you get a problem, please report on senslab-user mailing list.
 
