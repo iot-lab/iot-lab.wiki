@@ -1,17 +1,16 @@
-IoT-LAB gateway nodes can be accessed using ssh via one of the 6 ssh-frontends.
-For easy, direct access to gateway nodes, put the following in file ``~/.ssh/config``:
- 
-```
-Host fit-gre
-    Hostname fit3-dev.inrialpes.fr
-    Port 2222
-    User root
+IoT-LAB nodes are managed per-site and can be accessed via their respective site ssh-frontend.  Each of the 6 sites ssh-frontends expose their M3 & A8 nodes serial ports, and provide ssh proxy for A8 nodes.
+For easy, direct ssh access to A8 nodes and for serial port access, put the following in file ``~/.ssh/config``:
 
-Host a8-* m3-* node-a8-*
-  HostName %h
+```
+# IoT-LAB ssh frontends
+Host grenoble rennes euratech strasbourg
+    Hostname %h.iot-lab.info
+    User <LOGIN>
+
+# IoT-LAB A8 nodes ssh access (grenoble)
+Host a8-*
+  HostName node-%h
   User root
-  ProxyCommand ssh fit-gre -W %h:%p
+  ProxyCommand ssh grenoble -W %h:%p
   StrictHostKeyChecking no
 ```
-
-Note: example above is for nodes located in Grenoble.
