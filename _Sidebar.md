@@ -12,3 +12,4 @@
   * [[CLI Tools]]
   * [[Libraries]]
   * [[REST API]]
+* [[FAQ]]

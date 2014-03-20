@@ -16,21 +16,21 @@ CC = msp430-gcc
 # by
 CC = msp430-gcc -I$(WSN430_DRIVERS_PATH)/gcc_uniarch</pre>
 
-It has been tested on all the wsn430-lib, the drivers and the FreeRTOS examples but there may still be some support missing. If you get a problem, please report on senslab-user mailing list.
+It has been tested on all the wsn430-lib, the drivers and the FreeRTOS examples but there may still be some support missing. If you get a problem, please report on iot-lab-user mailing list.
 
 ### Note on mspgcc versions
 ***
 
 mspgcc versions and the given headers have changed with time and not all versions are natively supported. Source : mspgcc wiki
 
-mspgcc3
+**mspgcc3**
 
 The original development by Dmitry Diky and Chris Liechti among others. Version stopped at 3.2.3
 
-mspgcc4
+**mspgcc4**
 
 mspgcc4 forked to provide MSP430 support on newer versions of the GNU toolchain when mspgcc3 was stuck at gcc 3.2.3 for several years. Versions ≤ 4.4.5
 
-uniarch
+**uniarch**
 
 Uniarch continued the work of mspgcc4, returning those contributions to the mspgcc project and generalizing the infrastructure to support all 300+ variants of the MSP430 microcontroller. The name “uniarch” is no longer used: the project is again simply “mspgcc“. Versions ≥ 4.5.X
