@@ -1,1 +1,1 @@
-[REST API documentation](https://devgrenoble.senslab.info/dev-center/rest-api-docs/)
+[REST API documentation](https://www.iot-lab.info/dev-center/rest-api-docs/)
