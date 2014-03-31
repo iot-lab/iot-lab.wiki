@@ -14,7 +14,7 @@ experiment-cli:
  Submit a physical experiment type on Grenoble site
  with name test_cc1101, duration of 30 minutes and five nodes :
 
-$ experiment-cli submit -n test_cc1101 -d 30 -a grenoble,1-4+5
+$ experiment-cli submit -n test_cc1101 -d 30 -l grenoble,wsn430,1-4+5
 
 
  Submit the same experiment with alias type :
