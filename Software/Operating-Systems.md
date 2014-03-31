@@ -11,3 +11,4 @@ OS                             | versions
 [Riot](Riot support)           | 
 [TinyOS](TinyOS support)       | 2.1.1
 [Linux](Linux support)         | 3.11
+[OpenWSN](OpenWSN support)     | 
