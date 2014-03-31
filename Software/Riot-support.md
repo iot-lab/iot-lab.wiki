@@ -1,4 +1,4 @@
-[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | **[Riot](Riot-support)** | [TinyOS](TinyOS-support) | [Linux](Linux support)
+[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | **[Riot](Riot-support)** | [TinyOS](TinyOS-support) | [Linux](Linux support)
 
 Riot support for WSN430 and M3 nodes is provided directly by the RIOT project on github, through two different dev environment.
 On M3 nodes, use RIOT-OS third-party  boards repo.
