@@ -19,33 +19,33 @@ $ experiment-cli submit -n test_cc1101 -d 30 -l grenoble,wsn430,1-4+5
 
  Submit the same experiment with alias type :
 
-$ experiment-cli submit -n test_cc1101 -d 30 -a 5,archi=wsn430:cc1101+site=grenoble
+$ experiment-cli submit -n test_cc1101 -d 30 -l 5,archi=wsn430:cc1101+site=grenoble
 
  Submit a physical experiment type with two sites Grenoble and Rennes :
 
-$ experiment-cli submit -d 30 -a grenoble,1-6+12+20 -a rennes,1-50
+$ experiment-cli submit -d 30 -l grenoble,wsn430,1-6+12+20 -l rennes,wsn430,1-50
 
  Submit the same experiment with alias type :
 
 $ experiment-cli submit -d 30 \
-      -a 8,archi=wsn430:cc1101+site=grenoble \
-      -a 50,archi=wsn430:cc2420+site=rennes
+      -l 8,archi=wsn430:cc1101+site=grenoble \
+      -l 50,archi=wsn430:cc2420+site=rennes
 
  Submit experiment with associated profile ''profile_cc2420'':
 
-$ experiment-cli submit -d 30 -a grenoble,1-3+4,/home/user/tp.hex,profile_cc2420
+$ experiment-cli submit -d 30 -l grenoble,wsn430,1-3+4,/home/user/tp.hex,profile_cc2420
 
  Only firmware relative path file
 
-$ experiment-cli submit -d 30 -a grenoble,1-3+4,tp.ihex
+$ experiment-cli submit -d 30 -l grenoble,wsn430,1-3+4,tp.ihex
 
  Only profile name profile_cc2420
 
-$ experiment-cli submit -d 30 -a grenoble,1-3+4,,profile_cc2420
+$ experiment-cli submit -d 30 -l grenoble,wsn430,1-3+4,,profile_cc2420
 
  Sumbit your experiment with a scheduled date (e.g. 20 Sep 2012 14:00:00) : 
 
-$ experiment-cli submit -n schedule_experiment -d 20 -a grenoble,1-100 \
+$ experiment-cli submit -n schedule_experiment -d 20 -l grenoble,wsn430,1-100 \
     -r $(date +%s -d "20 Sep 2012 14:00:00 UTC")
 
 ```
