@@ -8,9 +8,11 @@ We use the MSP430 USB-DEBUG-Interface [MSP-FET430UIF](http://www.ti.com/tool/msp
 
 ## Dock board
 
-There is two version of the dock board :
+There are two versions of the dock board :
   * Version 1 'WSN430 JTAG adapter' with 3 connectors : serial, JTAG, external power (+5v)
   * Version 2 'Senstools WSN430' with 4 connectors : USB, JTAG, external power (+5v)
+
+TBD: Need to find the schematics of the Version1.
 
 For the dock board Version 2 [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-dock.pdf)  verify that the hardware patches [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-dock-patch.pdf) have been applied. 
 
