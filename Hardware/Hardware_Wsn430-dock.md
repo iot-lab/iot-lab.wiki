@@ -14,7 +14,7 @@ There is two version of the dock board :
 
 For the dock baord Version 2 [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-doc.pdf)  verify that the hardware patches [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-doc-patch.pdf) have been applied. 
 
-[ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schema.pdf
+[ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schema.pdf)
 
 Concerning the external power, it is mandatory on the Version 1 and due to a hardware bug, the WSN430 battery must be connected. For the Version 2, the power can be bring by the USB link.
 
