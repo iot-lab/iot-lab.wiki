@@ -12,7 +12,7 @@ There is two version of the dock board :
   * Version 1 'WSN430 JTAG adapter' with 3 connectors : serial, JTAG, external power (+5v)
   * Version 2 'Senstools WSN430' with 4 connectors : USB, JTAG, external power (+5v)
 
-For the dock baord Version 2 [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-dock.pdf)  verify that the hardware patches [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-dock-patch.pdf) have been applied. 
+For the dock board Version 2 [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-dock.pdf)  verify that the hardware patches [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/wsn430-dock-patch.pdf) have been applied. 
 
 Concerning the external power, it is mandatory on the Version 1 and due to a hardware bug, the WSN430 battery must be connected. For the Version 2, the power can be bring by the USB link.
 
