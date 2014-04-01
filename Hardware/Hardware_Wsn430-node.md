@@ -37,7 +37,7 @@ Here are the two WSN430 schematics, one for each of the radio chips:
 
 ## Dock
 
-The WSN430 can be used stand-alone using an additional board called "Dock" which allows to program and debug software on the WSN430. More details on [[Hardware_Wsn430 dock]]
+The WSN430 can be used stand-alone using an additional board called "Dock" and a JTAG programmer which allows to program and debug software on the WSN430. More details on [[Hardware_Wsn430 dock]]
 
 ## Bugs
 
