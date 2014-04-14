@@ -14,7 +14,7 @@ For the moment, only the os-free and the FreeRTOS Makefiles have been updated, i
 <pre># replace
 CC = msp430-gcc
 # by
-CC = msp430-gcc -I_path-wsn430-drivers-folder_/gcc_uniarch</pre>
+CC = msp430-gcc -Imypath_wsn430_drivers_folder/gcc_uniarch</pre>
 
 It has been tested on all the wsn430-lib, the drivers and the FreeRTOS examples but there may still be some support missing. If you get a problem, please report on iot-lab user mailing list.
 
