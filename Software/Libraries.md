@@ -65,3 +65,6 @@ The goal is to simply route messages from specific nodes which can be mobiles to
 
 [[Lib-gps]]
 
+## Unique IDs Library
+
+[[Lib-iotlab_uid]]
