@@ -17,3 +17,7 @@ Fedora:
  wget -qO - https://github.com/iot-lab/cli-tools/archive/v1.3.tar.gz | tar xz
  cd cli-tools-1.3 && python setup.py install
 ```
+
+Note: CLI tools currently require python2 and will fail to install with python3.
+For systems with default python = python3, please explicitly specify python2 and
+install using e.g. ``sudo python2.7 setup.py install``.
