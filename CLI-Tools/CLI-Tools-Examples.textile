@@ -60,7 +60,7 @@ $ node-cli --update /home/cc1101.hex
 
  Flash only some of the nodes:
 
-$ node-cli -a grenoble,1-34 --update /home/cc1101.hex
+$ node-cli --update /home/cc1101.hex -l grenoble,wsn430,2+9
 
  Flash nodes belonging to a specific experiment:
 
