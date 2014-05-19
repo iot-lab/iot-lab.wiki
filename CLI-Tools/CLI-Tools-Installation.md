@@ -1,8 +1,8 @@
 [[CLI Tools]] > Installation
 
-The CLI tools come as an installable python package and require module ``python-setuptools``.  Install the required python dependency, download and unpack the CLI Tools package, then proceed to the python package install.
+The CLI tools come as an installable python package and require module ``python-setuptools``.  Install the required python dependency, download and unpack the CLI Tools package, then proceed to the python package install.  Tools are installed in `/usr/local/bin/`.
 
-The following commands show the complete install procedure for Ubuntu and Fedora.  Tools are installed in `/usr/local/bin/`.
+The following commands show the complete install procedure for Ubuntu and Fedora.
 
 Ubuntu:
 ```
