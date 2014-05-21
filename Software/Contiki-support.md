@@ -1,8 +1,6 @@
 [FreeRTOS](FreeRTOS-support) | **[Contiki](Contiki-support)** | [OpenWSN](OpenWSN-support) | [Riot](Riot-support) | [TinyOS](TinyOS-support) | [Linux](Linux support)
 
-Contiki is supported on WSN430 and M3 nodes through two different contiki dev environment: 2.5 and 2.7
-
-A8 nodes feature an embedded M3 node that is also supported. 
+Contiki is supported on WSN430 and M3 nodes through two different dev environment, respectively: contiki 2.5 and contiki 2.7. For A8 nodes, the embedded M3 node is also supported, through contiki 2.7. 
 
 Node type  |  Dev env
 -----------|----------
