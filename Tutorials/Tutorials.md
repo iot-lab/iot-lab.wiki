@@ -1,3 +1,9 @@
 IoT-LAB tutorials come in 2 flavours:
-* **showcase**: individual pages on the main [IoT-LAB website](https://www.iot-lab.info/dev-center/tutorials/)
-* **contributed**: tutorial pages in this wiki 
+* **showcase**: individual pages on [iot-lab.info/tutorials](https://www.iot-lab.info/dev-center/tutorials/)
+* **contributed**: tutorial pages in this wiki, in github repos, or elsewhere
+
+Tutorials and documented or educational projects related to IoT-LAB are listed below.
+
+* [IPv6 Sensors](https://github.com/iot-lab/contiki/blob/master/examples/iotlab/04-ipv6-sensors/README.md
+)
+* [Big Red Button Demo](https://github.com/iot-lab/contiki/blob/master/examples/openlab/big-red-button/README.md)
