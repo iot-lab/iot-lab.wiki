@@ -1,3 +1,9 @@
 * [Which msp-gcc versions is supported](FAQ Mspgcc versions) ?
 
 * [Which gcc arm embedded versions is supported](FAQ_Gcc_arm_versions) ?
+
+* [Topology for Grenoble M3 nodes](Topology-M3-Grenoble)
+
+* [UIDs for Grenoble M3 nodes](M3-GRE-iotlab-uid)
+
+* [IPv6 for Grenoble M3 nodes](M3-GRE-iotlab-ipv6)
