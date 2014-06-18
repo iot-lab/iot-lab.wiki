@@ -2,6 +2,7 @@
   * [[Overview]]
   * [[License]]
   * [[Tutorials]]
+  * [[Education]]
   * [[Contributions]]
 * [[Hardware Home]]
   * [[A8|Hardware_A8-node]]
