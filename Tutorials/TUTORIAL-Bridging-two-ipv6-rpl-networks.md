@@ -7,10 +7,10 @@ The gist of it: ``echo 1 > /proc/sys/net/ipv6/conf/all/forwarding``
 Setup:
 ------
 
-- 2x2 nodes (avoid radio overlap: 4+5 and 301+303)
+- 2x2 nodes (avoid radio overlap, use e.g. nodes: 4+5 and 301+303)
 - 2 tunslip on PC (tun0, tun1)
-- 2 border-router (4 + 301)
-- 2 red-button-modified (5 + 303)
+- 2 border-router (nodes 4 and 301)
+- 2 red-button-modified (nodes 5 and 303)
 
 
 Warmup:
