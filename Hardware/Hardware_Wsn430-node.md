@@ -1,10 +1,10 @@
 The WSN430 open node is a WSN430 node based on a low power MSP430-based platform, with a fully functional ISM radio interface and a set of standard sensors. Concerning the radio, two versions are developed: Version 1.3b presents an open 868MHz radio interface while version 1.4 has an IEEE 802.15.4 radio interface at 2.4GHz. 
 
-[[/Images/ArchiOpenWSN.png | WSN430 architecture]]
+[[/Images/archiopenwsn.png | WSN430 architecture]]
 
 ## Schematics and Datasheets
 
-[[/Images/WSN430.png | A WSN430 board]]
+[[/Images/wsn430.png | A WSN430 board]]
 
 In details, the hardware components are :
 
