@@ -8,7 +8,9 @@ Foren6 performs its analysis either on pcap files or 'snif' realtime streams. IO
 This firmware can be found [in the openlab github project.](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near your experiment. 
 
 ### Linking the sniffer and the gui
-Once the above sniffer is running on one or more nodes, their serial line will output a binary Stream with some 'SNIF' text headers : 
+Once the above sniffer is running on one or more nodes, their serial line will output a binary stream with some 'SNIF' text headers. This serial line output can be read on an ethernet socket (port 20000) on the Gateway of the corresponding node. You can tunnel this Stream from the iot-lab frontend to your desktop by running :  
+`ssh -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2000:m3-140:20000` 
+(in this example m3-140 is the node on which the sniffer firmware has been flashed.
 
 > nturro@adlerVB:~/FIT$ nc 127.0.0.1 2001
 
@@ -16,6 +18,7 @@ Once the above sniffer is running on one or more nodes, their serial line will o
 
 > ...
 
+You
 ### Typical setup and results
 
 
