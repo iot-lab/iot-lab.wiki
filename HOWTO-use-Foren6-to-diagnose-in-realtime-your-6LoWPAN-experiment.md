@@ -10,9 +10,9 @@ This firmware can be found [in the openlab github project.](https://github.com/i
 ### Linking the sniffer and the gui
 Once the above sniffer is running on one or more nodes, their serial line will output a binary Stream with some 'SNIF' text headers : 
 
-`nturro@adlerVB:~/FIT$ nc 127.0.0.1 2001`
-`SNIFA�~ͫ��Cy(E#A(:���#E(yC��Cp#E(yC���SNIFfa��ͫCvE#CbE`
-`...`
+> nturro@adlerVB:~/FIT$ nc 127.0.0.1 2001
+> SNIFA�~ͫ��Cy(E#A(:���#E(yC��Cp#E(yC���SNIFfa��ͫCvE#CbE
+> ...
 
 ### Typical setup and results
 
