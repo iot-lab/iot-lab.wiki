@@ -8,9 +8,11 @@ Foren6 performs its analysis either on pcap files or 'snif' realtime streams. IO
 This firmware can be found [in the openlab github project.](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near your experiment. 
 
 ### Linking the sniffer and the gui
-Once the above sniffer is running on one or more nodes, their serial line will output a binary stream with some 'SNIF' text headers. This serial line output can be read on an ethernet socket (port 20000) on the Gateway of the corresponding node. You can tunnel this Stream from the iot-lab frontend to your desktop by running :  
-`ssh -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2000:m3-140:20000` 
-(in this example m3-140 is the node on which the sniffer firmware has been flashed.
+Once the above sniffer is running on one or more nodes, their serial line will output a binary stream with some 'SNIF' text headers. This serial line output can be read on an ethernet socket (port 20000) on the Gateway of the corresponding node. You can tunnel this stream from the iot-lab frontend to your desktop by running :  
+
+`ssh -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2001:m3-140:20000` 
+
+(in this example m3-140 is the node on which the sniffer firmware has been flashed). Then the local port 2000 of your machine can be used to read the data captured by the sniffer.
 
 > nturro@adlerVB:~/FIT$ nc 127.0.0.1 2001
 
@@ -18,7 +20,16 @@ Once the above sniffer is running on one or more nodes, their serial line will o
 
 > ...
 
-You
+The next step consists in linking this stream to a pseudo tty, thanks to this socat command : 
+
+`nturro@adlerVB:~/FIT$ socat TCP4:127.0.0.1:2001 pty,link=/tmp/mytty1,raw`
+
+Then, the file /tmp/mytty1 can be used by foren6 as a capture interface :
+
+
+
+
+
 ### Typical setup and results
 
 
