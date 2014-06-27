@@ -14,4 +14,4 @@ and are listed below.
 * [[Experimental Evaluation of RPL routing protocol]]
 * [[HOWTO - Building TinyOS on MacOSX]]
 * [[HOWTO - Get Started with RIOT]]
-* [[HOWTO use Foren6 to diagnose in realtime your experiment]]
+* [[HOWTO use Foren6 to diagnose in realtime your 6LoWPAN experiment]]
