@@ -9,8 +9,10 @@ This firmware can be found [in the openlab github project.](https://github.com/i
 
 ### Linking the sniffer and the gui
 Once the above sniffer is running on one or more nodes, their serial line will output a binary Stream with some 'SNIF' text headers : 
+
 `nturro@adlerVB:~/FIT$ nc 127.0.0.1 2001
-SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`A�~ͫ��Cy(E#A`(:���#E(yC��Cp#E(yC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`AȚͫ��CrE#A`(:���#ErC��e~#ErC���SNIF`A��ͫ��C�'E#A`(:���#E'�C��E`#E'�C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���SNIF`AȚͫ��C`#E#A`(:���#E#`C��O�#E#`C���
+SNIFA�~ͫ��Cy(E#A(:���#E(yC��Cp#E(yC���SNIFfa��ͫCvE#CbE
+...
 `
 
 ### Typical setup and results
