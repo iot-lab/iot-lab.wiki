@@ -9,6 +9,5 @@ Openlab provides two separate APIs, one for each type of flash, both available i
 
 Below are code examples showing how to use the relevant APIs.
 
-* external flash API example: https://github.com/iot-lab/openlab/blob/master/appli/iotlab_examples/nvram/main.c
-
-* on-chip flash API example: https://github.com/iot-lab/contiki/tree/master/examples/openlab/stm32-flash
+* [external flash API example](https://github.com/iot-lab/openlab/blob/master/appli/iotlab_examples/nvram/main.c)
+* [on-chip flash API example](https://github.com/iot-lab/contiki/blob/master/examples/openlab/stm32-flash/stm32-flash.c)
