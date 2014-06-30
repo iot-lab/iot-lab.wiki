@@ -7,3 +7,5 @@
 * [UIDs for Grenoble M3 nodes](M3-GRE-iotlab-uid)
 
 * [IPv6 for Grenoble M3 nodes](M3-GRE-iotlab-ipv6)
+
+* [[Using on-chip or external flash memory]]
