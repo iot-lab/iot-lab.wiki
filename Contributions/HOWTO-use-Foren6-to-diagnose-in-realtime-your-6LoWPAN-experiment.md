@@ -31,5 +31,11 @@ Then, the file /tmp/mytty1 can be used by foren6 as a capture interface :
 
 
 ### Typical setup and results
+Let's start an experiment with about 40 nodes :+1: 
+
+> experiment-cli submit -d 200 -l grenoble,m3,102+105-106+109+114-118+122-125+129-136+139-142+146-147+151-152+155+157-162+167+169+171+174-175+178
+
+
+
 
 
