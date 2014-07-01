@@ -56,7 +56,7 @@ Since the physical layout of those nodes is a line, it's wise to flash the sniff
 ![Sniffer config](Contributions/Images/Manage2Sniffers.png)
 node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l grenoble,m3,125+162
 
-** RPL experiment setup **
+**RPL experiment setup**
 
 * flash the http-client firmware on all nodes 
 ````
@@ -70,6 +70,11 @@ node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l g
 ````
 > node-cli --update border-router.iotlab-m3 -l grenoble,m3,140
 ````
+* setup tunslip interface : 
+````
+sudo ./tunslip6 aaaa::1/64 -L -a localhost -p 2000
+````
+
 
 
 
