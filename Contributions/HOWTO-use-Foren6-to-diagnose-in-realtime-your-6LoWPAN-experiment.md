@@ -31,9 +31,12 @@ Then, the file /tmp/mytty1 can be used by foren6 as a capture interface :
 
 
 ### Typical setup and results
-Let's start an experiment with about 40 nodes :+1: 
+Let's start an experiment with about 40 nodes in one of the grenoble corridor :
 
 > experiment-cli submit -d 200 -l grenoble,m3,102+105-106+109+114-118+122-125+129-136+139-142+146-147+151-152+155+157-162+167+169+171+174-175+178
+
+Since the physical layout of those nodes is a line, it's wise to flash the sniffer firmware at one third and two third of the layout, and we will setup the border router in the middle :
+
 
 
 
