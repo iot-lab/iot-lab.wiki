@@ -52,6 +52,7 @@ Since the physical layout of those nodes is a line, it's wise to flash the sniff
 > socat TCP4:127.0.0.1:2002 pty,link=/tmp/mytty2,raw &
 ````
 * start foren6 ( make run ) and configure two source sniffer like this :
+
 ![Sniffer config](Contributions/Images/Manage2Sniffers.png)
 
 
