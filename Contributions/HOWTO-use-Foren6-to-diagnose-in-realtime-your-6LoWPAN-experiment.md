@@ -26,7 +26,7 @@ The next step consists in linking this stream to a pseudo tty, thanks to this so
 
 Then, the file /tmp/mytty1 can be used by foren6 as a capture interface :
 
-![Sniffer config](Images/ManageSniffers.png)
+![Sniffer config](Contributions/Images/ManageSniffers.png)
 
 
 
