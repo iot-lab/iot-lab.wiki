@@ -40,12 +40,17 @@ Let's start an experiment with about 40 nodes in one of the grenoble corridor :
 Since the physical layout of those nodes is a line, it's wise to flash the sniffer firmware at one third (m3-125) and two third (m3-165) of the layout, and we will setup the border router in the middle :
 
 **sniffers setup** 
+
 1. open two port forwarding from sniffer nodes to your desktop : 
 ```
 > ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2001:m3-125:20000 &
 > ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2002:m3-165:20000 &
 ```
-
+2. connect them to two pseudo tty files :
+```
+> socat TCP4:127.0.0.1:2001 pty,link=/tmp/mytty1,raw &
+> socat TCP4:127.0.0.1:2002 pty,link=/tmp/mytty2,raw &
+``` 
 
 
 
