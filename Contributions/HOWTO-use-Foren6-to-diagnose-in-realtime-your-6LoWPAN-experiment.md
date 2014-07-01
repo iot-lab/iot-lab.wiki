@@ -54,6 +54,24 @@ Since the physical layout of those nodes is a line, it's wise to flash the sniff
 * start foren6 ( make run ) and configure two source sniffer like this :
 
 ![Sniffer config](Contributions/Images/Manage2Sniffers.png)
+node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l grenoble,m3,125+162
+
+** RPL experiment setup **
+
+* flash the http-client firmware on all nodes 
+````
+> node-cli --update FIT/http-server.iotlab-m3
+````
+* start serial port redirection to the selected border router :
+````
+> ssh -i ~/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info  -L 2000:m3-140:20000
+````
+* flash the border router firmware to this node : 
+````
+> node-cli --update border-router.iotlab-m3 -l grenoble,m3,140
+````
+
+
 
 
 
