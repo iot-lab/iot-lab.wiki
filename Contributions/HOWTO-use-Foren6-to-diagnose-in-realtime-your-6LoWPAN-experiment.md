@@ -39,7 +39,7 @@ Since the physical layout of those nodes is a line, it's wise to flash the sniff
 
 **sniffers setup** 
 1. open two port forwarding from sniffer nodes to your desktop : 
-> \> ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2001:m3-125:20000 &
+> \> ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2001:m3-125:20000 & \n
 > \> ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2001:m3-165:20000 &
 
 
