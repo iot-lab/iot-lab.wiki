@@ -5,7 +5,7 @@ Foren6 is open source and can be downloaded from [github](https://github.com/cet
 
 ## The sniffer
 Foren6 performs its analysis either on pcap files or 'snif' realtime streams. IOTLab provides a mote firmware whose purpose is to capture radio traffic around an IOTLab node and stream it on its serial line.
-This firmware can be found [in the openlab github project.](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near your experiment. 
+This firmware can be found [in the openlab github project.](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near your experiment. If you experience some difficulties compiling the firmware, a compiled version can be found [here](http://github.com/iot-lab/iot-lab/wiki/Contributions/Firmwares/foren6_sniffer.elf)
 
 ## Linking the sniffer and the gui
 Once the above sniffer is running on one or more nodes, their serial line will output a binary stream with some 'SNIF' text headers. This serial line output can be read on an ethernet socket (port 20000) on the Gateway of the corresponding node. You can tunnel this stream from the iot-lab frontend to your desktop by running :  
@@ -33,7 +33,7 @@ Then, the file /tmp/mytty1 can be used by foren6 as a capture interface :
 
 
 ## Typical setup and results
-We will monitore here a 6lowpan RPL experiment with about 40 nodes in one of the grenoble corridor.  The basics of this experiment are described in this [tutorial](https://www.iot-lab.info/tutorials/contiki-ipv6-stack-and-tools/) . Be sure you have the [sniffer](Contributions/foren6_sniffer.elf)sniffer, [border router](https://www.iot-lab.info/wp-content/uploads/2014/05/border-router.iotlab-m3) and [node http-server firmware](https://www.iot-lab.info/wp-content/uploads/2014/05/http-server.iotlab-m3) on hand.
+We will monitore here a 6lowpan RPL experiment with about 40 nodes in one of the grenoble corridor.  The basics of this experiment are described in this [tutorial](https://www.iot-lab.info/tutorials/contiki-ipv6-stack-and-tools/) . Be sure you have the [sniffer](https://github.com/iot-lab/iot-lab/wiki/Contributions/Firmwares/foren6_sniffer.elf), [border router](https://www.iot-lab.info/wp-content/uploads/2014/05/border-router.iotlab-m3) and [node http-server firmware](https://www.iot-lab.info/wp-content/uploads/2014/05/http-server.iotlab-m3) on hand.
 
 ```
 > experiment-cli submit -d 200 -l grenoble,m3,102+105-106+109+114-118+122-125+129-136+139-142+146-147+151-152+155+157-162+167+169+171+174-175+178
