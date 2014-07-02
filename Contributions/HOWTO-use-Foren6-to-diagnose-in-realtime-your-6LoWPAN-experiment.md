@@ -82,7 +82,7 @@ node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l g
 
 In order to reset and visualize the RPL DODAG construction, you can reset all the nodes at once : 
 ````
-node-cli --reset 
+> node-cli --reset 
 ````
 
 You might end up with a graph like this one : 
