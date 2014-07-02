@@ -87,7 +87,7 @@ node-cli --reset
 
 You might end up with a graph like this one : 
 
-![Foren6 screenshot](Contribution/Images/foren6.png)
+![Foren6 screenshot](Contributions/Images/foren6.png)
 
 You can observe that 'edge' nodes never joined the DODAG, and that nodes 129 and 152 are greyed-out since they are configured as sniffer and don't participate in the RPL process.
 
