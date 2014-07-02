@@ -38,24 +38,6 @@ Let's start an experiment with about 40 nodes in one of the grenoble corridor :
 > experiment-cli submit -d 200 -l grenoble,m3,102+105-106+109+114-118+122-125+129-136+139-142+146-147+151-152+155+157-162+167+169+171+174-175+178
 ```
 Since the physical layout of those nodes is a line, it's wise to flash the sniffer firmware at one third (m3-125) and two third (m3-162) of the layout, and we will setup the border router in the middle :
-
-**sniffers setup** 
-
-* open two port forwarding from sniffer nodes to your desktop : 
-````
-> ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2001:m3-125:20000 &
-> ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2002:m3-162:20000 &
-````
-* connect them to two pseudo tty files :
-````
-> socat TCP4:127.0.0.1:2001 pty,link=/tmp/mytty1,raw &
-> socat TCP4:127.0.0.1:2002 pty,link=/tmp/mytty2,raw &
-````
-* start foren6 ( make run ) and configure two source sniffer like this :
-
-![Sniffer config](Contributions/Images/Manage2Sniffers.png)
-node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l grenoble,m3,125+162
-
 **RPL experiment setup**
 
 * flash the http-client firmware on all nodes 
@@ -74,6 +56,25 @@ node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l g
 ````
 sudo ./tunslip6 aaaa::1/64 -L -a localhost -p 2000
 ````
+
+**sniffers setup** 
+
+* open two port forwarding from sniffer nodes to your desktop : 
+````
+> ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2001:m3-125:20000 &
+> ssh -N  -i /home/nturro/.ssh/id_rsa_iotlab turro@grenoble.iot-lab.info -L 2002:m3-162:20000 &
+````
+* connect them to two pseudo tty files :
+````
+> socat TCP4:127.0.0.1:2001 pty,link=/tmp/mytty1,raw &
+> socat TCP4:127.0.0.1:2002 pty,link=/tmp/mytty2,raw &
+````
+* start foren6 ( make run ) and configure two source sniffer like this :
+
+![Sniffer config](Contributions/Images/Manage2Sniffers.png)
+node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l grenoble,m3,125+162
+
+
 
 
 
