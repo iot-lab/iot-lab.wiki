@@ -1,13 +1,13 @@
 [Foren6](http://cetic.github.io/foren6) is non-intrusive 6LowPan network analysis tool provided by the Belgian research center CETIC. This HOWTO explains how to use it on the FIT-IOTLab Platform.
 
-### The graphical user interface
+## The graphical user interface
 Foren6 is open source and can be downloaded from [github](https://github.com/cetic/foren6). Compile it on your desktop, no modification is required
 
-### The sniffer
+## The sniffer
 Foren6 performs its analysis either on pcap files or 'snif' realtime streams. IOTLab provides a mote firmware whose purpose is to capture radio traffic around an IOTLab node and stream it on its serial line.
 This firmware can be found [in the openlab github project.](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near your experiment. 
 
-### Linking the sniffer and the gui
+## Linking the sniffer and the gui
 Once the above sniffer is running on one or more nodes, their serial line will output a binary stream with some 'SNIF' text headers. This serial line output can be read on an ethernet socket (port 20000) on the Gateway of the corresponding node. You can tunnel this stream from the iot-lab frontend to your desktop by running :  
 
 ```
@@ -32,8 +32,9 @@ Then, the file /tmp/mytty1 can be used by foren6 as a capture interface :
 
 
 
-### Typical setup and results
-Let's start an experiment with about 40 nodes in one of the grenoble corridor :
+## Typical setup and results
+We will monitore here a 6lowpan RPL experiment with about 40 nodes in one of the grenoble corridor.  The basics of this experiment are described in this [tutorial](https://www.iot-lab.info/tutorials/contiki-ipv6-stack-and-tools/) . Be sure you have the sniffer, [border router](https://www.iot-lab.info/wp-content/uploads/2014/05/border-router.iotlab-m3) and [node http-server firmware](https://www.iot-lab.info/wp-content/uploads/2014/05/http-server.iotlab-m3) on hand.
+
 ```
 > experiment-cli submit -d 200 -l grenoble,m3,102+105-106+109+114-118+122-125+129-136+139-142+146-147+151-152+155+157-162+167+169+171+174-175+178
 ```
@@ -80,10 +81,17 @@ node-cli --update GIT/iot-lab/parts/openlab/build.m3/bin/foren6_sniffer.elf -l g
 ![Sniffer config](Contributions/Images/Manage2Sniffers.png)
 
 
-In order to reset and visualize the RPL dodag constuction, you can reset all the nodes at once : 
+In order to reset and visualize the RPL DODAG construction, you can reset all the nodes at once : 
 ````
-node-cli --reset 
+> node-cli --reset 
 ````
+
+You might end up with a graph like this one : 
+
+![Foren6 screenshot](Contributions/Images/foren6.png)
+
+You can observe that 'edge' nodes never joined the DODAG, and that nodes 129 and 152 are greyed-out since they are configured as sniffer and don't participate in the RPL process.
+
 
 
 
