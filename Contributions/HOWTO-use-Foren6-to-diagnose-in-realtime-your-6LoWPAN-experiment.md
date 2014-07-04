@@ -5,7 +5,7 @@ Foren6 is open source and can be downloaded from [github](https://github.com/cet
 
 ## The sniffer
 Foren6 performs its analysis either on pcap files or 'snif' real-time streams. IOTLab provides a mote firmware whose purpose is to capture radio traffic around an IOTLab node and stream it on its serial line.
-This firmware can be found [in the openlab github project.](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near your experiment. If you experience some difficulties compiling the firmware, a compiled version can be found [here](http://github.com/iot-lab/iot-lab/wiki/Contributions/Firmwares/foren6_sniffer.elf)
+This firmware can be found [in the openlab github project.](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near your experiment. If you experience some difficulties compiling the firmware, a compiled version can be found [here](http://github.com/iot-lab/iot-lab/wiki/Contributions/Firmwares/foren6_sniffer.elf). This firmware listen to one 802.15.4 radio channel which must be the same than the one used in your experiment. It can be configured in the 
 
 ## Linking the sniffer and the gui
 Once the above sniffer is running on one or more nodes, their serial line will output a binary stream with some 'SNIF' text headers. This serial line output can be read on an ethernet socket (port 20000) on the Gateway of the corresponding node. You can tunnel this stream from the iot-lab front-end to your desktop by running :  
@@ -90,9 +90,7 @@ You might end up with a graph like this one :
 
 ![Foren6 screen-shot](Contributions/Images/foren6.png)
 
-You can observe that 'edge' nodes never joined the DODAG, and that nodes 129 and 152 are grayed-out since they are configured as sniffer and don't participate in the RPL process.
-
-
+You can observe that 'edge' nodes never seem to have joined the DODAG. Nodes 129 and 152 are grayed-out since they are configured as sniffer and don't participate in the RPL process, and the two sniffer nodes may not be sufficient to capture the whole traffic : in this case, some node might be actually reachable (in the ping6 sense), despite not being graphically part of the tree in the foren6 gui.
 
 
 
