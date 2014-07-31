@@ -33,7 +33,7 @@ The SensLAB node hardware is described in details in an ANR report [ [[/Images/p
 
 Here are the two WSN430 schematics, one for each of the radio chips:
   * WSN430V1.3B schematics (CC1101 radio): [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.3b-schema.pdf)
-  * WSN430V1.4 schematics (CC2420 radio): [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-WSN430-V1.4-schema.pdf) 
+  * WSN430V1.4 schematics (CC2420 radio): [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/3-wsn430-v1.4-schema.pdf) 
 
 ## Dock
 
