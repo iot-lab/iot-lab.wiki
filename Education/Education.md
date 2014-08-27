@@ -1,4 +1,4 @@
-You are welcome, in this section, to describe the use of Io-LAB for educational purpose by Universities or Engineering Schools.
+You are welcome, in this section, to describe the use of IoT-LAB for educational purpose by Universities or Engineering Schools.
 
 
 ## Polytech Grenoble / RCIM - 2010
