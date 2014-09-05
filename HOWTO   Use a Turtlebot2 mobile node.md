@@ -5,7 +5,9 @@ The user interaction is the similar for a fixed or mobile node. The use of a mob
 
 This chapter gives some usefull information on the architecture of a mobile node. It provides also details on the use on each site (Strasbourg, Lille, Grenoble).
 
-A mobile node is a node embedded on a robot [Turtlebot2](http://www.turtlebot.com/) with predefined trajectories. It is constituted by a Turtlebot2 wich is a mobile robot with a notebook and a kinect which embbeds 
+It is constituted by a [Turtlebot2](http://www.turtlebot.com/) which is a mobile robot with a notebook and a kinect. The mobile robot embeds a complete IoT-LAB node.
+
+%% Figure : IoT-LAB Turtlebot2 
 
 ### Use-case principle
 
