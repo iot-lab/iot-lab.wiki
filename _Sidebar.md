@@ -1,7 +1,7 @@
 * [[Home]]
   * [[Overview]]
   * [[License]]
-  * [Tutorials](wiki/Tutorials)
+  * [Tutorials](Tutorials)
   * [Education](Education)
   * [Contributions](Contributions)
 * [[Hardware Home]]
