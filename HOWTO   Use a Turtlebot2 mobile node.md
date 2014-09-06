@@ -16,9 +16,9 @@ From the user point of view, the way to interact to a mobile open node is the sa
 
 %% Figure2 : IoT-LAB Turtlebot2 Architecture
 
-### Use-case principle
+### Mobile node behavior
 
-The behavior of the mobile node is predefined. The mobile node can be booked only if it is docked. When it is booked, it moves along a predefined circuit trajectory (choosed on the configuration panel). When the experimentation is terminated, the mobile node go back to the docking station. The docking station allows the mobile node to charge and run continuously on the platform.
+The behavior of the mobile node is predefined. The mobile node can be booked only if it is docked. When it is booked, it moves along a predefined circuit trajectory (choosed on the configuration panel). During its motion, the mobile can avoid autonomously obstacle. When the experimentation is terminated, the mobile node go back to the docking station. The docking station allows the mobile node to charge and run continuously on the platform.
 
 In order to ensure the robot safety, the mobile node can not be booked if its battery is not sufficiently charged (under 50% of the full charge). During the experimentation, the mobile can interrupt its course to join the docking station to reload its battery (under 30% of the full charge).
 
@@ -26,11 +26,18 @@ The mobile node behavior is illustrated below by a state-chart.
 
 %% Figure3 : IoT-LAB Turtlebot2 behavior
 
-### Predifined trajectories on each site
+### Predefined trajectories on each site
 
-Currently there is only one mobile node per site. It is planned to add more mobile nodes. The 
+Currently there is only one mobile node per site, it is planned to add more mobile nodes. Each site gives complementary testbed with different node types, topologies and environments. So, configuration for  mobile nodes in  Grenoble, Lille and Strasbourg are different. Each mobile has a docking station dedicated and different predefined circuit trajectories. The 2D information trajectories are detailled below.
 
 #### Grenoble
+
+In Grenoble, the mobile node `m3-381` is located in the corridor J. It can follows three circuits:
+  * circuit1:
+  * circuit2:
+  * circuit3:  
+
+%% Figure4 : Grenoble mobile node trajectory
 
 #### Lille
 
