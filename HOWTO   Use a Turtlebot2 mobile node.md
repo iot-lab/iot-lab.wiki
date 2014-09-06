@@ -39,6 +39,10 @@ In Grenoble, the mobile node `m3-381` is located in the corridor J. It can follo
 
 %% Figure4 : Grenoble mobile node trajectory
 
+This movie illustrates the use of mobile node in the Grenoble corridor.
+
+%% Figure5 : photo and movie
+
 #### Lille
 
 #### Strasbourg
