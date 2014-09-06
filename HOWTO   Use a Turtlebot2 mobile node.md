@@ -22,13 +22,13 @@ The behavior of the mobile node is predefined. The mobile node can be booked onl
 
 In order to ensure the robot safety, the mobile node can not be booked if its battery is not sufficiently charged (under 50% of the full charge). During the experimentation, the mobile can interrupt its course to join the docking station to reload its battery (under 30% of the full charge).
 
-The mobile node behavior is illustrated below by a state-chart: 
+The mobile node behavior is illustrated below by a state-chart.
 
 %% Figure3 : IoT-LAB Turtlebot2 behavior
 
 ### Predifined trajectories on each site
 
-%% Intro.
+Currently there is only one mobile node per site. It is planned to add more mobile nodes. The 
 
 #### Grenoble
 
