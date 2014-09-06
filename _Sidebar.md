@@ -2,8 +2,8 @@
   * [[Overview]]
   * [[License]]
   * [[Tutorials|Tutorials]]
-  * [Education](Education)
-  * [Contributions](Contributions)
+  * [[Education|Education]]
+  * [[Contributions|Contributions]]
 * [[Hardware Home]]
   * [[A8|Hardware_A8-node]]
   * [[M3|Hardware_M3-node]]
