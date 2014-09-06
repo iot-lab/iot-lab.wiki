@@ -1,1 +1,1 @@
-&copy; 2014 FIT/IoT-LAB - ABOUT US - CONTACT US
+&copy; [2014 FIT/IoT-LAB](https://www.iot-lab.info/about-us/) - ABOUT US - CONTACT US
