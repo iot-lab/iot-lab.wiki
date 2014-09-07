@@ -6,15 +6,15 @@ The user interaction is similar for a fixed or a mobile node. The use of a mobil
 This page gives some usefull information on the architecture of a mobile node. It provides also details on the use on each site (Strasbourg, Lille, Grenoble).
 
 It is constituted by a [Turtlebot2](http://www.turtlebot.com/) which is a mobile robot with a notebook and a kinect. The mobile robot embeds a complete IoT-LAB node.
-
-%% Figure1 : IoT-LAB Turtlebot2 
+ 
+[[/Images/turtlebot2-description.png |IoT-LAB Turtlebot2]]
 
 The notebook communicates with the IoT-LAB infrastructure through a dedicated wifi link and 
 it controls the physical robot using [ROS](http://www.ros.org/). The IoT-LAB node embedded is accessible like a fixed node through the API rest.
 
 From the user point of view, the way to interact to a mobile open node is the same than the fixed open node.
 
-%% Figure2 : IoT-LAB Turtlebot2 Architecture
+[[/Images/turtlebot2-archi.png |IoT-LAB Turtlebot2 Architecture]]
 
 ### Mobile node behavior
 
@@ -24,7 +24,7 @@ In order to ensure the robot safety, the mobile node can not be booked if its ba
 
 The mobile node behavior is illustrated below by a state-chart.
 
-%% Figure3 : IoT-LAB Turtlebot2 behavior
+[[/Images/turtlebot2-behavior.png |IoT-LAB mobile node behavior]]
 
 ### Predefined trajectories on each site
 
@@ -37,11 +37,11 @@ In Grenoble, the mobile node `m3-381` is located in the corridor J. It can follo
   * circuit2: second half of the corridor (point3 - point2 - point3)
   * circuit3: all the corridor (point0 - point1 - point3 - point2 - point0)
 
-%% Figure4 : Grenoble mobile node trajectory
+[[/Images/plan-grenoble.png |Grenoble plan]]
 
 This movie illustrates the use of mobile node in the Grenoble corridor.
 
-%% Figure5 : photo and movie
+[[/Images/plan-grenoble.png |Grenoble building]]
 
 #### Lille
 
