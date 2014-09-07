@@ -18,11 +18,15 @@ it controls the physical robot using [ROS](http://www.ros.org/). The IoT-LAB nod
 
 The behavior of the mobile node is predefined. The mobile node can be booked only if it is docked. When it is booked, it moves along a predefined circuit trajectory (chose on the configuration panel). During its motion, the mobile can avoid autonomously obstacle. When the experimentation is terminated, the mobile node goes back to the docking station. The docking station allows the mobile node to charge and run continuously on the platform.
 
-In order to ensure the robot safety, the mobile node can not be booked if its battery is not sufficiently charged (under 50% of the full charge). During the experimentation, the mobile can interrupt its course to join the docking station to reload its battery (under 30% of the full charge).
+In order to ensure the robot safety, the mobile node can not be booked if its battery is not sufficiently charged (under 70% of the full charge). During the experimentation, the mobile can interrupt its course to join the docking station to reload its battery (under 30% of the full charge).
 
 The mobile node behavior is illustrated below by a state-chart.
 
 [[/Images/turtlebot2-behavior.png |IoT-LAB mobile node behavior]]
+
+### Monitoring
+
+To be implemented
 
 ### Predefined trajectories on each site
 
