@@ -12,8 +12,6 @@ It is constituted by a [Turtlebot2](http://www.turtlebot.com/) which is a mobile
 The notebook communicates with the IoT-LAB infrastructure through a dedicated wifi link and 
 it controls the physical robot using [ROS](http://www.ros.org/). The IoT-LAB node embedded is accessible like a fixed node through the API rest.
 
-From the user point of view, the way to interact to a mobile open node is the same than the fixed open node.
-
 [[/Images/turtlebot2-archi.png |IoT-LAB Turtlebot2 Architecture]]
 
 ### Mobile node behavior
