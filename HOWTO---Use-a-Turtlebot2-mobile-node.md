@@ -6,7 +6,9 @@ The user interaction is similar for a fixed or a mobile node. The use of a mobil
 This page gives some usefull information on the architecture of a mobile node. It provides also details on the use on each site (Strasbourg, Lille, Grenoble).
 
 It is constituted by a [Turtlebot2](http://www.turtlebot.com/) which is a mobile robot with a notebook and a kinect. The mobile robot embeds a complete IoT-LAB node.
- 
+
+![IoT-LAB Turtlebot2](/Images/turtlebot2-description.png)
+
 [[/Images/turtlebot2-description.png |IoT-LAB Turtlebot2]]
 
 The notebook communicates with the IoT-LAB infrastructure through a dedicated wifi link and 
