@@ -35,9 +35,9 @@ Currently there is only one mobile node per site, it is planned to add more mobi
 #### Grenoble
 
 In Grenoble, the mobile node `m3-381` is located in the corridor J. It can follows three circuits:
-  * circuit1: first half of the corridor (point0 - point1 - point0)
-  * circuit2: second half of the corridor (point3 - point2 - point3)
-  * circuit3: all the corridor (point0 - point1 - point3 - point2 - point0)
+  * circuit1: first half of the corridor (point1 - point2 - point1)
+  * circuit2: second half of the corridor (point3 - point4 - point3)
+  * circuit3: all the corridor (point3 - point4 - point3 - point1 - point2 - point3)
 
 [[/Images/plan-grenoble.png |Grenoble plan]]
 
