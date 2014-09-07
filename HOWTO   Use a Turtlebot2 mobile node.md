@@ -45,6 +45,6 @@ This movie illustrates the use of mobile node in the Grenoble corridor.
 
 #### Lille
 
-[[/Images/turtlebot2-lille.png |The mobile nodes in Lille]]
+[[/Images/turtlebot2-lille.jpg |The mobile nodes in Lille]]
 
 #### Strasbourg
