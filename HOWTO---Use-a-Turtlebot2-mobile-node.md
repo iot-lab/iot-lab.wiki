@@ -30,7 +30,7 @@ To be implemented
 
 ### Predefined trajectories on each site
 
-Currently there is only one mobile node per site, it is planned to add more mobile nodes. Configuration for  mobile nodes in  Grenoble, Lille and Strasbourg are different. Each site gives complementary testbed with different node types, topologies and environments. S Each mobile has a docking station dedicated and different predefined circuit trajectories. The 2D information trajectories are detailled below.
+Currently there is only one mobile node per site, it is planned to add more mobile nodes. Configuration for  mobile nodes in  Grenoble, Lille and Strasbourg are different. Each site gives complementary testbed with different node types, topologies and environments. Each mobile has a docking station dedicated and different predefined circuit trajectories. The 2D information trajectories are detailled below.
 
 #### Grenoble
 
