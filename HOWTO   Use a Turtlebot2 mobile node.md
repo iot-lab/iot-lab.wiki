@@ -45,6 +45,7 @@ In Grenoble, the mobile node is `m3-381`; it is located in corridor J and can fo
 
 [[/Images/plan-grenoble.png |Grenoble plan]]
 
+
 A [movie](https://www.youtube.com/watch?v=4uqjI89k81E) illustrates the use of mobile node in the Grenoble corridor.
 
 [[/Images/turtlebot2-corridor.png |The mobile node in Grenoble corridor]]
