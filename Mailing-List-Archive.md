@@ -1,0 +1,1 @@
+The IoT-LAB users' mailing-list users@iot-lab.info is archived [here]( http://lists.gforge.inria.fr/cgi-bin/mailman/private/senslab-users/ ).  Authentication is required; use the initial password that was supplied when your iot-lab account was registered.
