@@ -4,5 +4,6 @@
 * [Topology for Grenoble M3 nodes](Topology-M3-Grenoble)
 * [UIDs for Grenoble M3 nodes](M3-GRE-iotlab-uid)
 * [IPv6 for Grenoble M3 nodes](M3-GRE-iotlab-ipv6)
+* [IPv6 for Lille M3 nodes](M3-LILLE-iotlab-ipv6)
 * [[Using on-chip or external flash memory]]
 * [[Getting precise 3D coordinates for IoT LAB nodes]]
