@@ -10,5 +10,5 @@ OS                             | versions
 [Contiki](Contiki support)     | 2.7
 [Riot](Riot support)           | 
 [TinyOS](TinyOS support)       | 2.1.1
-[Linux](Linux support)         | 3.11
+[Linux](Linux support)         | Yocto
 [OpenWSN](OpenWSN support)     | 
