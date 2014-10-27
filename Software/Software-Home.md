@@ -7,6 +7,7 @@ Components addressing embedded software dev e.g. operating systems, IoT-LAB libr
 Documentation for software components is provided directly in each project repository or wiki.  Overall IoT-LAB software documentation is provided in the following pages.
 
 * [[Operating Systems]]
+* [[Open A8 support|Open A8 software support]]
 * [[Libraries]]
 * [[CLI Tools]]
 * [[REST API]]
