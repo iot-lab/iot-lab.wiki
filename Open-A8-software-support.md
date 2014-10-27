@@ -9,3 +9,12 @@ Open A8 software support
 * Accessing the Open A8 board is done by using `ssh root@node-a8-<id>.<site>.iot-lab.info` from the `<site>` frontend.
 * Your ssh-frontend public key and your platform registered keys have already been added to the `authorized_keys` of the board `root` account
 
+* Node management script based on `openocd` are installed on the node:
+    ```
+root@node-a8-1:~# find /usr/bin/*_a8_m3
+/usr/bin/debug_a8_m3
+/usr/bin/flash_a8_m3
+/usr/bin/reset_a8_m3
+```
+
+
