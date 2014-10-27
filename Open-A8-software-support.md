@@ -1,7 +1,7 @@
 Open A8 software support
 ========================
 
-* The Open A8 are running a customized OpenEmbedded - Yocto Daisy Linux distribution.
+* The Open A8 are running a customized `OpenEmbedded - Yocto Daisy` Linux distribution.
 * Open A8 boards mount their file-system using NFS.
 * The same file-system is shared on all the A8 boards of an experiment.
 * The `~/A8` directory is shared with the ssh-frontend `~/A8` directory and mounted with your user permissions.
