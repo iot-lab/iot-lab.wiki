@@ -1,7 +1,11 @@
 Open A8 software support
 ========================
 
-* Your ssh-frontend public key has already been added to the `authorized_keys` of the board `root` account
+* The Open A8 are running a customized OpenEmbedded - Yocto Daisy Linux distribution.
 * Open A8 boards mount their file-system using NFS.
 * The same file-system is shared on all the A8 boards of an experiment.
 * The `~/A8` directory is shared with the ssh-frontend `~/A8` directory and mounted with your user permissions.
+
+* Accessing the Open A8 board is done by using `ssh root@node-a8-<id>.<site>.iot-lab.info` from the `<site>` frontend.
+* Your ssh-frontend public key and your platform registered keys have already been added to the `authorized_keys` of the board `root` account
+
