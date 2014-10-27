@@ -10,7 +10,7 @@
   * [[WSN430|Hardware_Wsn430-node]]
 * [[Software Home]]
   * [[Operating Systems]]
-  * [[Open A8 software support]]
+  * [[Open A8 support|Open A8 software support]]
   * [[CLI Tools]]
   * [[Libraries]]
   * [[REST API]]
