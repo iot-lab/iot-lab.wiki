@@ -364,7 +364,7 @@ Copy/paste in your local ``/etc/hosts``, possibly changing prefix.
 ::323:4501:4171:343       m3-359.grenoble.iot-lab.info
 ::323:4501:3360:243       m3-360.grenoble.iot-lab.info
 ::323:4501:667:343        m3-361.grenoble.iot-lab.info
-::DEAD                    m3-362.grenoble.iot-lab.info
+::323:4501:2654:243       m3-362.grenoble.iot-lab.info
 ::323:4501:3883:343       m3-363.grenoble.iot-lab.info
 ::323:4501:1661:243       m3-364.grenoble.iot-lab.info
 ::323:4501:3561:243       m3-365.grenoble.iot-lab.info
