@@ -204,7 +204,7 @@ Copy/paste in your local ``/etc/hosts``, possibly changing prefix.
 ::323:4501:4081:343       m3-210.grenoble.iot-lab.info
 ::323:4501:875:343        m3-211.grenoble.iot-lab.info
 ::323:4501:3280:343       m3-212.grenoble.iot-lab.info
-�::323:4501:3280:343      m3-212.grenoble.iot-lab.info
+::323:4501:3280:343       m3-212.grenoble.iot-lab.info
 ::323:4501:472:343        m3-213.grenoble.iot-lab.info
 ::323:4501:1567:343       m3-214.grenoble.iot-lab.info
 ::323:4501:1175:343       m3-215.grenoble.iot-lab.info
@@ -349,7 +349,7 @@ Copy/paste in your local ``/etc/hosts``, possibly changing prefix.
 ::323:4501:4171:343       m3-359.grenoble.iot-lab.info
 ::323:4501:3360:243       m3-360.grenoble.iot-lab.info
 ::323:4501:667:343        m3-361.grenoble.iot-lab.info
-                          m3-362.grenoble.iot-lab.info
+::DEAD                    m3-362.grenoble.iot-lab.info
 ::323:4501:3883:343       m3-363.grenoble.iot-lab.info
 ::323:4501:1661:243       m3-364.grenoble.iot-lab.info
 ::323:4501:3561:243       m3-365.grenoble.iot-lab.info
