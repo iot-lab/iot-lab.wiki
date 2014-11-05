@@ -50,8 +50,8 @@ A [movie](https://www.youtube.com/watch?v=4uqjI89k81E) illustrates the use of mo
 
 [[/Images/turtlebot2-corridor.png |The mobile node in Grenoble J corridor]]
 
-#### Lille
-
-[[/Images/turtlebot2-lille.jpg |The mobile nodes in Lille]]
-
 #### Strasbourg
+
+[[/Images/turtlebot2-lille.jpg |The mobile nodes in Strasbourg]]
+
+#### Lille
