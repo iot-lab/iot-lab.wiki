@@ -19,9 +19,29 @@ Some users have found that their anti-virus software interferes with the running
 # Create the virtual machine (VM)
 
 ## Create a new machine
+Start VirtualBox and click on the New button in the top-left corner of the VirtualBox Manager. This will open the **Create Virtual Machine** dialog box.
 
+Name and operating system:
+* **Name**: mymachine_Xubuntu-14-04;
+* **Type**: select Linux from the drop-down menu;
+* **Version**: Ubuntu should be automatically selected.
 
-## Start the newly-created VM
+Press **Next**.
+
+Memory size:
+
+Move the slider as far to the right in the green band that you can - you want your machine to run as fast as possible without taking too much memory from the host operating system.
+
+Press **Next**.
+
+Hard drive:
+
+ * Select the Use an existing virtual hard drive radio button.
+
+ * Select the VDI file (Xubuntu 14.04 disk image) downloaded on our local disk.
+
+ * Press **Create**.
+
 
 adminuser/adminuser
 
