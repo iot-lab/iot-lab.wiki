@@ -61,13 +61,13 @@ If you are not familar with IoT-LAB you can use this VM to perform [IoT-LAB tuto
 
 The "Guest Additions" are software add-ons to the guest VM (i.e. the one we've just installed) that make it run smoothly on the host machine (your Windows machine). It is usefull, for example, if you want the VM use the fully screen of our computer.
 
-First, download the "Guest Additions" [here]()
+First, download the "Guest Additions" [here](http://download.virtualbox.org/virtualbox/4.3.18/Oracle_VM_VirtualBox_Extension_Pack-4.3.18-96516.vbox-extpack)
 
 Then we need to virtually insert the "Guest Additions" installation CD. To do this, open the Devices menu in the VM window and select the Insert Guest Additions CD image... item. The CD will automatically mount (load up).
 
- * `cd /media/adminuser/VBOXADDITIONS_[version number]/`
+ * `cd /media/adminuser/VBOXADDITIONS_4.3.18/`
  * `sudo sh ./VBoxLinuxAdditions.run`
 
- When the installation is done, shut down the VM.
+When the installation is done, shut down the VM.
 
 
