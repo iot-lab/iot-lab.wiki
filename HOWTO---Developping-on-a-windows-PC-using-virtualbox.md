@@ -1,4 +1,5 @@
 # Introduction
+It is possible to developp on IoT-LAB with a PC under Windows using a Virtual Machine (VM). This HOWTO is a guideline to install and run a VM customized for IoT-LAB on a Windows PC.
 
 # Installation
 
