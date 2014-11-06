@@ -43,8 +43,17 @@ Hard drive:
  * Press **Create**.
 
 
-adminuser/adminuser
-
-## ssh connection to IoT-LAB
-
 Now, you are ready to use the platform !
+
+## Start the Xubuntu Virtual-machine
+
+# Start and login
+login: adminuser / adminuser
+
+# Configure our ssh connection for IoT-LAB
+ssh connection to IoT-LAB
+
+## The Guest Additions
+
+
+
