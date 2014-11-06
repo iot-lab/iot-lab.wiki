@@ -13,7 +13,7 @@ You need a file archiver for a next step. If it is not the case, you can install
 
 ## Download the Xubuntu 14.04 disk image
 We have customized a Xubuntu 14.04 disk image from [virtualboximages.com](http://virtualboximages.com/).
-The disk image can be downloaded [here]() 
+The disk image can be downloaded here (_link to be defined_)
 
 ## Disable your anti-virus software
 Some users have found that their anti-virus software interferes with the running of Virtual Machines. While installing and setting up the VM, disable your anti-virus software if you run into errors from VirtualBox.
