@@ -46,14 +46,19 @@ Hard drive:
 Now, you are ready to use the platform !
 
 # Start the Xubuntu Virtual-machine
+Select the VM in the Oracle VM VirtualBox Manager and press **Start**. This will start the VM running. 
 
 ## Start and login
-login: adminuser / adminuser
+You are connected with login `adminuser`. The passwd is `adminuser` and can be also used for the `sudo` command.
 
 ## Configure our ssh connection for IoT-LAB
-ssh connection to IoT-LAB
+
+The first step before to use IoT-LAB is to [configure the ssh-access](https://www.iot-lab.info/tutorials).
+
+If you are not familar with IoT-LAB you can use this VM to perform [IoT-LAB tutorials](https://www.iot-lab.info/tutorials/).
 
 # The Guest Additions
 
+The "Guest Additions" are software add-ons to the guest VM (i.e. the one we've just installed) that make it run smoothly on the host machine (your Windows machine). In particular,
 
 
