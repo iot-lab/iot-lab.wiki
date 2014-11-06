@@ -56,7 +56,7 @@ You are connected with login `adminuser`. The passwd is `adminuser` and can be a
 
 The first step before to use IoT-LAB is to [configure the ssh-access](https://www.iot-lab.info/tutorials).
 
-If you are not familar with IoT-LAB you can use this VM to perform [IoT-LAB tutorials](https://www.iot-lab.info/tutorials/).
+If you are not familiar with IoT-LAB you can use this VM to perform [IoT-LAB tutorials](https://www.iot-lab.info/tutorials/).
 
 # The Guest Additions
 
