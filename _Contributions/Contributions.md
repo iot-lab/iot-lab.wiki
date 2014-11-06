@@ -15,4 +15,5 @@ and are listed below.
 * [[HOWTO - Building TinyOS on MacOSX]]
 * [[HOWTO - Get Started with RIOT]]
 * [[HOWTO use Foren6 to diagnose in realtime your 6LoWPAN experiment]]
+* [[HOWTO - Developping on a windows PC using virtualbox]]
 * [[HOWTO - Use a Turtlebot2 mobile node]]
