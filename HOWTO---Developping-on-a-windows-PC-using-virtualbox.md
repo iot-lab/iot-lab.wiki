@@ -20,7 +20,7 @@ Some users have found that their anti-virus software interferes with the running
 # Create the virtual machine (VM)
 
 ## Create a new machine
-Start VirtualBox and click on the New button in the top-left corner of the VirtualBox Manager. This will open the **Create Virtual Machine** dialog box.
+Start VirtualBox and click on the **New button** in the top-left corner of the VirtualBox Manager. This will open the **Create Virtual Machine** dialog box.
 
 Name and operating system:
 * **Name**: mymachine_Xubuntu-14-04;
