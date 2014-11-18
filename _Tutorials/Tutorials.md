@@ -8,3 +8,6 @@ Tutorials and documented or educational projects related to IoT-LAB are listed b
 )
 * [Big Red Button Demo](https://github.com/iot-lab/contiki/blob/master/examples/openlab/big-red-button/README.md)
 * [Bridging two RPL networks](TUTORIAL-Bridging-two-ipv6-rpl-networks)
+* [[Using Foren6 to diagnose in realtime your 6LoWPAN experiment]]
+* [[Developping on a windows PC using virtualbox]]
+* [[Setting up your SSH config]]
