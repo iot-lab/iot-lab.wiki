@@ -7,17 +7,15 @@ The following commands show the complete install procedure for Ubuntu and Fedora
 Ubuntu:
 ```
  sudo apt-get install python-setuptools
- wget -qO - https://github.com/iot-lab/cli-tools/archive/v1.3.2.tar.gz | tar xz
- cd cli-tools-1.3.2 && sudo python setup.py install
+ wget -qO - https://github.com/iot-lab/cli-tools/archive/v1.4.0.tar.gz | tar xz
+ cd cli-tools-1.4.0 && sudo python setup.py install
 ```
 
 Fedora:
 ```
  yum install python-setuptools
- wget -qO - https://github.com/iot-lab/cli-tools/archive/v1.3.2.tar.gz | tar xz
- cd cli-tools-1.3.2 && python setup.py install
+ wget -qO - https://github.com/iot-lab/cli-tools/archive/v1.4.0.tar.gz | tar xz
+ cd cli-tools-1.4.0 && python setup.py install
 ```
 
-Note: CLI tools currently require python2 and will fail to install with python3.
-For systems with default python = python3, please explicitly specify python2 and
-install using e.g. ``sudo python2.7 setup.py install``.
+Note: CLI tools is compatible with python2 and python3.
