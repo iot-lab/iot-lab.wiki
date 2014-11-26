@@ -1,6 +1,4 @@
-ZEP SNIFFER with GPS SYNCED timestamps
-======================================
-
+This page shows how to use the openlab/appli/iotlab_example/gps_synced_sniffer
 
 Overview
 --------
