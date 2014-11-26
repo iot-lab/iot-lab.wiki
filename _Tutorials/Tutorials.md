@@ -8,7 +8,7 @@ Tutorials and documented or educational projects related to IoT-LAB are listed b
 * [[Developping on a windows PC using virtualbox]]
 * [[Setting up your SSH config]]
 * [Bridging two RPL networks](TUTORIAL-Bridging-two-ipv6-rpl-networks)
-* [[Using-a-GPS-Synced-Sniffer-on-A8-nodes]]
+* [[Using a GPS Synced Sniffer on A8 nodes]]
 * [IPv6 Sensors](https://github.com/iot-lab/contiki/blob/master/examples/iotlab/04-ipv6-sensors/README.md
 )
 * [Big Red Button Demo](https://github.com/iot-lab/contiki/blob/master/examples/openlab/big-red-button/README.md)
