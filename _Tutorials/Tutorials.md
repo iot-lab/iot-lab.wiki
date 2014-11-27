@@ -5,7 +5,6 @@ IoT-LAB tutorials come in 2 flavours:
 Tutorials and documented or educational projects related to IoT-LAB are listed below.
 
 * [[Using Foren6 to diagnose in realtime your 6LoWPAN experiment]]
-* [[Developping on a windows PC using virtualbox]]
 * [[Setting up your SSH config]]
 * [Bridging two RPL networks](TUTORIAL-Bridging-two-ipv6-rpl-networks)
 * [[Using a GPS Synced Sniffer on A8 nodes]]
