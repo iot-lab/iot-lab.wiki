@@ -49,6 +49,9 @@ Check that both nodes have booted
 <login>@rocquencourt:~$ ping node-a8-2
 <login>@rocquencourt:~$ ping node-a8-3
 
+saintmar@rocquencourt:~/openlab/build.a8$ cp bin/gps_synced_sniffer.elf /senslab/users/saintmar/A8/
+saintmar@rocquencourt:~/openlab/build.a8$ cp bin/tutorial_a8_m3.elf ~/A8/
+saintmar@rocquencourt:~/openlab/build.a8$ cp ../appli/iotlab_examples//gps_synced_sniffer/serial2loopback.py ~/A8
 
 <login>@rocquencourt:~$ scp bin/gps_synced_sniffer.elf root@node-a8-2:
 <login>@rocquencourt:~$ scp bin/tutorial_a8_m3.elf root@node-a8-3:
@@ -57,7 +60,9 @@ Check that both nodes have booted
 setup sniffer node:
 
 ssh root@node-a8-2
+root@node-a8-2:~# flash_a8_m3 A8/gps_synced_sniffer.elf
 flash_a8_m3 gps_synced_sniffer.elf
+root@node-a8-2:~# ~/A8/serial2loopback.py & tcpdump -vvv -i lo
 ./serial2loopback.py &
 tcpdump -vvv -i lo
 
@@ -65,6 +70,10 @@ in another terminal, send a packet from emitter:
 
 ssh rocquencourt.iot-lab.info
 ssh root@node-a8-3
+root@node-a8-3:~# flash_a8_m3 ~/A8/tutorial_a8_m3.elf
+
+
+
 flash_a8_m3 tutorial_a8_m3.elf
 miniterm.py --echo /dev/ttyA8_M3 500000
 <type return to stop help screen>
@@ -72,6 +81,16 @@ miniterm.py --echo /dev/ttyA8_M3 500000
 <type crtl-] to exit>
 
 check the raw tcpdump output
+
+root@node-a8-2:~# ~/A8/serial2loopback.py & tcpdump -vvv -i lo
+[1] 1417
+tcpdump: listening on lo, link-type EN10MB (Ethernet), capture size 65535 bytes
+.+13:39:19.520046 IP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto UDP (17), length 82)
+    localhost.localdomain.33421 > localhost.localdomain.17754: [bad udp cksum 0xfe51 -> 0xe6c3!] UDP, length 54
+.+13:39:20.653285 IP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto UDP (17), length 82)
+    localhost.localdomain.33421 > localhost.localdomain.17754: [bad udp cksum 0xfe51 -> 0x91e0!] UDP, length 54
+.+13:39:23.631435 IP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto UDP (17), length 82)
+
 
 
 To inspect sniffer packets using wireshark from your PC:
