@@ -32,7 +32,7 @@ Full trace of demo
 ssh <login>@rocquencourt.iot-lab.info
 
 Submit experiment 
-
+-----------------
 <login>@rocquencourt:~$experiment-cli submit -d 10 -l rocquencourt,a8,2+3
 
 (use auth-cli if this is a first time init)
