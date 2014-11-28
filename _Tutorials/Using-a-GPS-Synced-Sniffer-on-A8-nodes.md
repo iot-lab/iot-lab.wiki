@@ -53,7 +53,7 @@ Copy firmwares and scripts on A8 nodes
 --------------------------------------
 <login>@rocquencourt:~/openlab/build.a8$ cp bin/gps_synced_sniffer.elf ~/A8/
 <login>@rocquencourt:~/openlab/build.a8$ cp bin/tutorial_a8_m3.elf ~/A8/
-<login>@rocquencourt:~/openlab/build.a8$ cp ../appli/iotlab_examples//gps_synced_sniffer/serial2loopback.py ~/A8
+<login>@rocquencourt:~/openlab/build.a8$ cp ../appli/iotlab_examples/gps_synced_sniffer/serial2loopback.py ~/A8/
 
 Setup sniffer node
 ------------------
