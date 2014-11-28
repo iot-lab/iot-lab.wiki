@@ -101,10 +101,10 @@ Host node-a8-*.rocquencourt.iot-lab.info
 
 ssh node-a8-2.rocquencourt.iot-lab.info tcpdump -vvv -i lo -w - | wireshark -i -k -
 
+Send packets from emitter
+-------------------------
 
-back to the "emitter" terminal:
+Send enough packets for wireshark to kick in (approx 18 small packets)
 
-send enough packets for wireshark to kick in (approx 18 small packets)
-
-see timestamp, sequence number (UDP packets)
+See timestamp, sequence number (UDP packets)
 ```
