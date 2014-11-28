@@ -86,7 +86,7 @@ tcpdump: listening on lo, link-type EN10MB (Ethernet), capture size 65535 bytes
 Inspect sniffer packets using wireshark from your PC
 ----------------------------------------------------
 
-make sure you have wireshark installed on your PC
+make sure you have wireshark installed on your PC and stop tcpdump command on A8 node 
 make sure you have ~/.ssh/config configured as follows:
 
 Host roc-iot-lab
