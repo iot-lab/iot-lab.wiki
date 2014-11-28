@@ -37,15 +37,18 @@ Submit experiment
 
 (use auth-cli if this is a first time init)
 
+Compile firmwares
+-----------------
 <login>@rocquencourt:~$ git clone https://github.com/iot-lab/openlab.git
 <login>@rocquencourt:~$ cd openlab/ && mkdir build.a8
 <login>@rocquencourt:~$ cd build.a8/ && cmake .. -DPLATFORM=iotlab-a8-m3
 <login>@rocquencourt:~$ make tutorial_a8_m3 gps_synced_sniffer
 
-Check that both nodes have booted :
-
+Check that both nodes have booted
+---------------------------------
 <login>@rocquencourt:~$ ping node-a8-2
 <login>@rocquencourt:~$ ping node-a8-3
+
 
 <login>@rocquencourt:~$ scp bin/gps_synced_sniffer.elf root@node-a8-2:
 <login>@rocquencourt:~$ scp bin/tutorial_a8_m3.elf root@node-a8-3:
