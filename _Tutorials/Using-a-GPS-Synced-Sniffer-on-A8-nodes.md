@@ -29,8 +29,8 @@ nodes need to be in range radio-wize
 Full trace of demo
 ------------------
 ```
-ssh rocquencourt.iot-lab.info
-experiment-cli submit -d 10 -l rocquencourt,a8,2+3
+ssh <login>@rocquencourt.iot-lab.info
+<login>@rocquencourt:~$experiment-cli submit -d 10 -l rocquencourt,a8,2+3
 
 (use auth-cli if this is a first time init)
 
