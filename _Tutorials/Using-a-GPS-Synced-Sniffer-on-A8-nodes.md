@@ -72,7 +72,8 @@ root@node-a8-3:~# miniterm.py --echo /dev/ttyA8_M3 500000
 <type 's' to send radio packet>
 <type crtl-] to exit>
 
-check the raw tcpdump output
+Check the raw tcpdump output
+----------------------------
 
 root@node-a8-2:~# tcpdump -vvv -i lo
 tcpdump: listening on lo, link-type EN10MB (Ethernet), capture size 65535 bytes
@@ -98,9 +99,7 @@ Host node-a8-*.rocquencourt.iot-lab.info
    ProxyCommand ssh roc-iot-lab -W %h:%p
    StrictHostKeyChecking no
 
-ssh node-a8-2.rocquencourt.iot-lab.info tcpdump -vvv -i lo -w - | wireshark -i -
-
-click "start" in the wireshark interface.
+ssh node-a8-2.rocquencourt.iot-lab.info tcpdump -vvv -i lo -w - | wireshark -i -k -
 
 
 back to the "emitter" terminal:
