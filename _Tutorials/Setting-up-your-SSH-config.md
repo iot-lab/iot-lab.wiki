@@ -3,7 +3,7 @@ For easy, direct ssh access to A8 nodes and for serial port access, put the foll
 
 ```
 # IoT-LAB ssh frontends
-Host grenoble rennes euratech strasbourg
+Host euratech grenoble lille rennes rocquencourt strasbourg
     Hostname %h.iot-lab.info
     User <LOGIN>
 
