@@ -5,9 +5,8 @@ IoT-LAB tutorials come in 2 flavours:
 Tutorials and documented or educational projects related to IoT-LAB are listed below.
 
 * [[Using Foren6 to diagnose in realtime your 6LoWPAN experiment]]
-* [[Setting up your SSH config]]
-* [Bridging two RPL networks](TUTORIAL-Bridging-two-ipv6-rpl-networks)
 * [[Using a GPS Synced Sniffer on A8 nodes]]
+* [Bridging two RPL networks](TUTORIAL-Bridging-two-ipv6-rpl-networks)
 * [IPv6 Sensors](https://github.com/iot-lab/contiki/blob/master/examples/iotlab/04-ipv6-sensors/README.md
 )
 * [Big Red Button Demo](https://github.com/iot-lab/contiki/blob/master/examples/openlab/big-red-button/README.md)
