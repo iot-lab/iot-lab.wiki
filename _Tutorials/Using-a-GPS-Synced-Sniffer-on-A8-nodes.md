@@ -89,15 +89,16 @@ Inspect sniffer packets using wireshark from your PC
 make sure you have wireshark installed on your PC and stop tcpdump command on A8 node 
 make sure you have ~/.ssh/config configured as follows:
 
-Host roc-iot-lab
-   User <login>
-   Port 22
-   Hostname rocquencourt.iot-lab.info
+# IoT-LAB ssh frontends
+Host rocquencourt
+  Hostname %h.iot-lab.info
+  User <login>
 
+# IoT-LAB A8 nodes ssh access 
 Host node-a8-*.rocquencourt.iot-lab.info
-   User root
-   ProxyCommand ssh roc-iot-lab -W %h:%p
-   StrictHostKeyChecking no
+  User root
+  ProxyCommand ssh rocquencourt -W %h:%p
+  StrictHostKeyChecking no
 
 ssh node-a8-2.rocquencourt.iot-lab.info tcpdump -vvv -i lo -w - | wireshark -i -k -
 
