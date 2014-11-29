@@ -1,6 +1,7 @@
 * [Where is the users' mailing list archive](Mailing List Archive) ?
 * [Which msp-gcc versions is supported](FAQ Mspgcc versions) ?
 * [Which gcc arm embedded versions is supported](FAQ_Gcc_arm_versions) ?
+* [[Setting up your SSH config]]
 * [Topology for Grenoble M3 nodes](Topology-M3-Grenoble)
 * [UIDs for Grenoble M3 nodes](M3-GRE-iotlab-uid)
 * [IPv6 for Grenoble M3 nodes](M3-GRE-iotlab-ipv6)
