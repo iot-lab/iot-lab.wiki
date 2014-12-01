@@ -1,5 +1,3 @@
-LIBRARY TO BE IMPLEMENTED
-
 This library concerns iot-lab node equipped with a A8 open node with
 the GPS option : 200 nodes on Rocquencourt site and 16 on Grenoble
 site. Both sites are equipped with an internal repeater GPS
