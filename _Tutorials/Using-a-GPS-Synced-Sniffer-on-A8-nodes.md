@@ -100,12 +100,14 @@ Host node-a8-*.rocquencourt.iot-lab.info
   ProxyCommand ssh rocquencourt -W %h:%p
   StrictHostKeyChecking no
 
-ssh node-a8-2.rocquencourt.iot-lab.info tcpdump -vvv -i lo -w - | wireshark -i -k -
+ssh node-a8-2.rocquencourt.iot-lab.info tcpdump -vvv -i lo -w - | wireshark -k -i -
 
 Send packets from emitter
 -------------------------
 
-Send enough packets for wireshark to kick in (approx 18 small packets)
+Send enough packets for wireshark to kick in (approx 40 small packets)
 
 See timestamp, sequence number (UDP packets)
 ```
+
+Note : If you have wireshark GTK error with ubuntu 14.04 you can type $ export LIBOVERLAY_SCROLLBAR=0 before wireshark command
