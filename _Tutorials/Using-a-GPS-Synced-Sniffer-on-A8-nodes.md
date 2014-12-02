@@ -110,4 +110,5 @@ Send enough packets for wireshark to kick in (approx 40 small packets)
 See timestamp, sequence number (UDP packets)
 ```
 
-Note : If you have wireshark GTK error with ubuntu 14.04 you can type $ export LIBOVERLAY_SCROLLBAR=0 before wireshark command
+Note : If you have wireshark GTK error with ubuntu 14.04 you can type before wireshark command 
+```$ export LIBOVERLAY_SCROLLBAR=0``` 
