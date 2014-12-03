@@ -9,3 +9,5 @@ Node type    |  Sources
 
 
 See [RIOT Quick Start Guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) in the RIOT wiki.
+
+See the [RIoT-LAB tutorial](http://www.riot-os.org/files/riotlab-tutorial.pdf).
