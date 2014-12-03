@@ -27,4 +27,4 @@ Recipe
 Web-view archi
 --------------
 
-[[Images/web-view_archi.png]]
+[[/Images/web-view_archi.png]]
