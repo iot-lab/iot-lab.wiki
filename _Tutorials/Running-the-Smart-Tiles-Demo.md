@@ -22,8 +22,17 @@ Recipe
 9. save node-set to e.g. 'tiles' ('save' button)
 10. run ``tiles.sh tiles`` in a separate terminal
 11. ask or wait for some-one to walk on the tiles
-12. check the webcam (password required, ask admins)
-
+12. see the blue "splash" on the screen as steps are detected
+13. see also the trace in the terminal where ``tiles.sh tiles`` runs
+14. check the webcam (password required, ask admins)
+15. de-select nodes ('clear' button)
+16. select one of the nodes and flash it with radio_pinger.elf
+17. see the yellow "circles" on the screen indicating received radio ping
+18. flash the selected node back to smart_tiles.elf
+19. see the "circles" disappear
+20. fire-off a robot (use experiment-cli, specify circuit)
+21. see the pink "splash" on the screen as the robot is detected (check with webcam)
+22. select the robot node and flash it with radio_pinger.elf ('update' button)
 
 Web-view archi
 --------------
