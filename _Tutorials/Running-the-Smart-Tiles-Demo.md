@@ -4,7 +4,8 @@ Pre-requisites
 --------------
 
 - CLI Tools up and running on your PC
-- web-view up and working on your PC
+- gcc-arm toolchain to compile firmwares
+  (you may as well use your iot-lab hosted env)
 
 
 Recipe
