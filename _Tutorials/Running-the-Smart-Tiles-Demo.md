@@ -28,3 +28,5 @@ Web-view archi
 --------------
 
 [[/Images/web-view_archi.png]]
+
+[diagram src](https://github.com/iot-lab/iot-lab/blob/master/web-view/web-view%20archi.odg)
