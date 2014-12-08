@@ -6,6 +6,8 @@ Pre-requisites
 - CLI Tools up and running on your PC
 - gcc-arm toolchain to compile firmwares
   (you may as well use your iot-lab hosted env)
+- install package python simplejson
+   * sudo apt-get install python-simplejson
 
 
 Recipe
