@@ -1,4 +1,4 @@
-This page shows how to run the Smart Tiles demo
+This page shows how to run the Smart Tiles demo on your PC
 
 Pre-requisites
 --------------
