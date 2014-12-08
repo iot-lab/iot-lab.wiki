@@ -3,7 +3,9 @@ This page shows how to run the Smart Tiles demo
 Pre-requisites
 --------------
 
+- Use Firefox 
 - CLI Tools up and running on your PC
+- Serial Aggregator script on your SSH frontend home (~/serial_aggregator.py )
 - gcc-arm toolchain to compile firmwares
   (you may as well use your iot-lab hosted env)
 - install package python simplejson
