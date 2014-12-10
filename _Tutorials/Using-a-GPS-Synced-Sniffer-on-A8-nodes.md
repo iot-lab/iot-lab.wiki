@@ -2,15 +2,15 @@ This example shows how to use the  GPS Synced Sniffer software on A8 open-nodes:
 
 Some A8 open-nodes are provided with GPS allowing a precise time synchronization. The hardware architecture is presented at https://github.com/iot-lab/iot-lab/wiki/Lib-gps. **This type of node is mandatory for this example**.
 
-
 Overview
 --------
 
-4 components:
+The software is divided in 4 components:
 - radio sniffer outputing zep on serial line
-- gps timestamping lib
-- `control_node_i2c` lib to get current time
+- gps timestamping library
+- `control_node_i2c` library to get current time
 - serial2loopback.py script wrapping zep as udp
+
 
 Running a demo
 --------------
