@@ -1,4 +1,7 @@
-This page shows how to use the openlab/appli/iotlab_example/gps_synced_sniffer
+This example shows how to use the  GPS Synced Sniffer software on A8 open-nodes: https://github.com/iot-lab/openlab/tree/master/appli/iotlab_examples/gps_synced_sniffer.
+
+Some A8 open-nodes are provided with GPS allowing a precise time synchronization. The hardware architecture is presented at https://github.com/iot-lab/iot-lab/wiki/Lib-gps. **This type of node is mandatory for this example**.
+
 
 Overview
 --------
