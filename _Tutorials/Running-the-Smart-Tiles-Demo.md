@@ -35,7 +35,7 @@ Recipe
 19. see the "circles" disappear
 20. fire-off a robot (use experiment-cli, specify circuit, see [tutorial](https://www.iot-lab.info/tutorials/submit-an-experiment-with-a-mobile-m3-nodes-using-the-web-portal/))
 21. see the pink "splash" on the screen as the robot is detected (check with webcam)
-22. select the robot node and flash it with radio_pinger.elf ('update' button)
+22. select the robot node and flash it with  ``radio_pinger.elf`` ('update' button)
 
 Movie
 -----
