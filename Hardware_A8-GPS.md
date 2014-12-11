@@ -1,4 +1,4 @@
-Some iot-lab node are equipped with a A8 open node with
+Some iot-lab nodes are equipped with a A8 open node with
 the GPS option : 200 nodes on Rocquencourt site and 16 on Grenoble
 site. Both sites are equipped with an internal repeater GPS
 antenna. The GPS signal reception on each node allows the GPS clock
