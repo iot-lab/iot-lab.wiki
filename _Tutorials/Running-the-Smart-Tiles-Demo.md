@@ -14,9 +14,9 @@ Pre-requisites
 Recipe
 ------
 
-1. checkout web-view (web gui)
+1. checkout web-view ([web gui](https://github.com/iot-lab/iot-lab/tree/master/web-view))
 2. checkout openlab (firmwares)
-3. compile smart_tiles and radio_pinger firmwares
+3. compile [smart_tiles](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_examples/smart_tiles) and [radio_pinger]() firmwares
 4. add references to compiled firmwares to web-view/firmwares.json
 5. run httpd.py (web-view server)
 6. browse to http://localhost:8000/
@@ -27,7 +27,7 @@ Recipe
 11. ask or wait for some-one to walk on the tiles
 12. see the blue "splash" on the screen as steps are detected
 13. see also the trace in the terminal where ``tiles.sh tiles`` runs
-14. check the webcam (password required, ask admins)
+14. check the [webcam](http://webcam-grenoble.iot-lab.info/) (password required, ask admins)
 15. de-select nodes ('clear' button)
 16. select one of the nodes and flash it with radio_pinger.elf
 17. see the yellow "circles" on the screen indicating received radio ping
