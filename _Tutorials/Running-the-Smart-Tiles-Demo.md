@@ -21,7 +21,7 @@ Recipe
 5. run httpd.py (web-view server)
 6. browse with firefox to http://localhost:8000/
 7. grab some nodes on Grenoble (select nodes and click 'grab')
-8. flash nodes with smart_tiles.elf ('update' button)
+8. flash nodes with ``smart_tiles.elf`` ('update' button)
 9. save node-set to e.g. 'tiles' ('save' button)
 10. run ``tiles.sh tiles`` in a separate terminal
 11. ask or wait for some-one to walk on the tiles
@@ -29,11 +29,11 @@ Recipe
 13. see also the trace in the terminal where ``tiles.sh tiles`` runs
 14. check the [webcam](http://webcam-grenoble.iot-lab.info/) (password required, ask admins)
 15. de-select nodes ('clear' button)
-16. select one of the nodes and flash it with radio_pinger.elf
+16. select one of the nodes and flash it with ``radio_pinger.elf``
 17. see the yellow "circles" on the screen indicating received radio ping
-18. flash the selected node back to smart_tiles.elf
+18. flash the selected node back to ``smart_tiles.elf``
 19. see the "circles" disappear
-20. fire-off a robot (use experiment-cli, specify circuit)
+20. fire-off a robot (use experiment-cli, specify circuit, see [tutorial](https://www.iot-lab.info/tutorials/submit-an-experiment-with-a-mobile-m3-nodes-using-the-web-portal/))
 21. see the pink "splash" on the screen as the robot is detected (check with webcam)
 22. select the robot node and flash it with radio_pinger.elf ('update' button)
 
