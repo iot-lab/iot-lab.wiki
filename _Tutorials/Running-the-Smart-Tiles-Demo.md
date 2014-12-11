@@ -37,10 +37,6 @@ Recipe
 21. see the pink "splash" on the screen as the robot is detected (check with webcam)
 22. select the robot node and flash it with  ``radio_pinger.elf`` ('update' button)
 
-Movie
------
-[Movie Demonstration](https://www.youtube.com/watch?v=IPxTfgNBjsI) of using tiles equiped with IoT-LAB nodes detecting a mobile node (turtlebot2) or human steps. The detection is done using accelerometers (for human detection) or magnetometers (for robot detection) on IoT-LAB node tiles.
-
 Web-view archi
 --------------
 
