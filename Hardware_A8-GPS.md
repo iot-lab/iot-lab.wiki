@@ -13,6 +13,6 @@ second. This local precise M3 timer can be also synchronizated with the NTP
 An example is provided allowing a [GPS Synced Sniffer on A8 open-nodes](https://github.com/iot-lab/openlab/blob/master/appli/iotlab_examples/gps_synced_sniffer/README.md). It assumes that all radio packet sniffed
 on all open-nodes equipped with GPS are precily time synchronized.
 
-The architecture diagram illustrates the library :
+The hardware architecture diagram  :
 
 [[/Images/libtimesynchro.png |Time synchro. architecture]]
