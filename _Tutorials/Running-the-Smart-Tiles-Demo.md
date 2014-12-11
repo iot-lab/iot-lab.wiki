@@ -27,7 +27,7 @@ Recipe
 11. ask or wait for some-one to walk on the tiles
 12. see the blue "splash" on the screen as steps are detected
 13. see also the trace in the terminal where ``tiles.sh tiles`` runs
-14. check the [webcam](http://webcam-grenoble.iot-lab.info/) (password required, ask admins)
+14. check the webcam ('V:OFF/V:ON' button, password required, ask admins)
 15. de-select nodes ('clear' button)
 16. select one of the nodes and flash it with ``radio_pinger.elf``
 17. see the yellow "circles" on the screen indicating received radio ping
