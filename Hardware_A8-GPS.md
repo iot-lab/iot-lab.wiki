@@ -7,7 +7,7 @@ use for a precise time synchronization.
 The M3 control node and the M3 associated to the A8 open node can read
 by interruption the GPS PPS (Pulse Per Second) signal. This PPS
 acquisition can be used to counterbalance the clock M3 drift very accurately each
-second.   This local precise M3 timercan be also synchronizated with the NTP 
+second. This local precise M3 timer can be also synchronizated with the NTP 
 (Network Time Protocol) on the A8 through the uart link. 
 
 An example is provided allowing a [GPS Synced Sniffer on A8 open-nodes](https://github.com/iot-lab/openlab/blob/master/appli/iotlab_examples/gps_synced_sniffer/README.md). It assumes that all radio packet sniffed
