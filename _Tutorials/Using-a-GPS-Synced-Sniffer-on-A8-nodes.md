@@ -110,7 +110,7 @@ Host node-a8-*.rocquencourt.iot-lab.info
 
 then, in another terminal, on your PC:
 
-*Start remote tcpdump and pipe output to local wireshark*
+**Start remote tcpdump and pipe output to local wireshark**
 ```
 ssh node-a8-2.rocquencourt.iot-lab.info tcpdump -U -i lo -w - | wireshark -k -i -
 ```
