@@ -5,8 +5,7 @@ Pre-requisites
 
 - Use Firefox 
 - CLI Tools up and running on your PC (see [tutorial](https://www.iot-lab.info/tutorials/install-cli-tools/))
-- gcc-arm toolchain to compile firmwares (see [tutorial](https://www.iot-lab.info/tutorials/get-compile-a-m3-firmware-code/))
-  (you may as well use your iot-lab hosted env)
+- gcc-arm toolchain to compile firmwares (see [tutorial](https://www.iot-lab.info/tutorials/get-compile-a-m3-firmware-code/), you may as well use your iot-lab hosted env)
 - install python package simplejson
   ``sudo apt-get install python-simplejson``
 
