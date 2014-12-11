@@ -16,7 +16,7 @@ Recipe
 
 1. checkout web-view ([web gui](https://github.com/iot-lab/iot-lab/tree/master/web-view))
 2. checkout openlab (firmwares)
-3. compile [smart_tiles](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_examples/smart_tiles) and [radio_pinger]() firmwares
+3. compile smart_tiles] and radio_pinger firmwares (see [code](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_examples/smart_tiles))
 4. add references to compiled firmwares to web-view/firmwares.json
 5. run httpd.py (web-view server)
 6. browse to http://localhost:8000/
