@@ -8,7 +8,7 @@ Prerequisites
 -------------
 
 - Tutorial : Submit an experiment with A8 nodes using the web portal
-- Tutorial : [[Get and compile a M3 Firmware code][https://www.iot-lab.info/tutorials/get-compile-a-m3-firmware-code/]]
+- Tutorial : [Get and compile a M3 Firmware code](https://www.iot-lab.info/tutorials/get-compile-a-m3-firmware-code/)
 
 Overview
 --------
