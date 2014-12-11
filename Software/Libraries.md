@@ -63,7 +63,9 @@ The goal is to simply route messages from specific nodes which can be mobiles to
 
 ## GPS Synchronization Library
 
-[[Lib-gps]]
+This library illustrated in an example shows how to use the [GPS Synced Sniffer software on A8 open-nodes](https://github.com/iot-lab/openlab/blob/master/appli/iotlab_examples/gps_synced_sniffer/README.md). 
+
+The next step is to integrate this functionnality in the control-node sniffer.
 
 ## Unique IDs Library
 
