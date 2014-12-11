@@ -17,9 +17,9 @@ Recipe
 1. checkout web-view ([web gui](https://github.com/iot-lab/iot-lab/tree/master/web-view))
 2. checkout openlab (firmwares)
 3. compile smart_tiles] and radio_pinger firmwares (see [code](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_examples/smart_tiles))
-4. add references to compiled firmwares to web-view/firmwares.json
+4. add references to compiled firmwares to [web-view/firmwares.json](https://github.com/iot-lab/iot-lab/blob/master/web-view/firmwares.json)
 5. run httpd.py (web-view server)
-6. browse to http://localhost:8000/
+6. browse with firefox to http://localhost:8000/
 7. grab some nodes on Grenoble (select nodes and click 'grab')
 8. flash nodes with smart_tiles.elf ('update' button)
 9. save node-set to e.g. 'tiles' ('save' button)
@@ -36,6 +36,10 @@ Recipe
 20. fire-off a robot (use experiment-cli, specify circuit)
 21. see the pink "splash" on the screen as the robot is detected (check with webcam)
 22. select the robot node and flash it with radio_pinger.elf ('update' button)
+
+Movie
+-----
+[Movie Demonstration](https://www.youtube.com/watch?v=IPxTfgNBjsI) of using tiles equiped with IoT-LAB nodes detecting a mobile node (turtlebot2) or human steps. The detection is done using accelerometers (for human detection) or magnetometers (for robot detection) on IoT-LAB node tiles.
 
 Web-view archi
 --------------
