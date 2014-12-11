@@ -68,14 +68,14 @@ Note: use auth-cli if this is a first time init
 <login>@rocquencourt:~$ ping node-a8-3
 ```
 
-## 4. Copy firmwares and scripts on A8 nodes 
+### 4. Copy firmwares and scripts on A8 nodes 
 ```
 <login>@rocquencourt:~/openlab/build.a8$ cp bin/gps_synced_sniffer.elf ~/A8/
 <login>@rocquencourt:~/openlab/build.a8$ cp bin/tutorial_a8_m3.elf ~/A8/
 <login>@rocquencourt:~/openlab/build.a8$ cp ../appli/iotlab_examples/gps_synced_sniffer/serial2loopback.py ~/A8/
 ```
 
-## Setup sniffer node
+### Setup sniffer node
 ```
 ssh root@node-a8-2
 root@node-a8-2:~# flash_a8_m3 ~/A8/gps_synced_sniffer.elf
