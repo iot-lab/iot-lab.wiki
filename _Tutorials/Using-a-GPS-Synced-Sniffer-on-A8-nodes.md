@@ -23,33 +23,21 @@ The software is divided in 4 components:
 
 
 Running a demo
---------------
+------------------
 
 0 . grab two A8 nodes in rocquencourt - all have GPS:
    - 1 sniffer node (M3 on A8 and A8 with GPS required)
    - 1 emitter node (M3 only required)
 
 nodes need to be in range radio-wize
-
-1. build M3 firmware files and copy to nodes
-2. copy serial2loopback.py to sniffer node
-3. flash sniffer and emitter M3's
-4. run ./serial2loopback.py on sniffer node
-5. run tcpdump -vvv -i lo on sniffer node
-6. send packet from emitter node
-7. check sniffer node's tcpdump output to see zep packet
-
-Full trace of demo
-------------------
-```
-ssh <login>@rocquencourt.iot-lab.info
-
-Submit experiment 
------------------
-<login>@rocquencourt:~$experiment-cli submit -d 30 -l rocquencourt,a8,2+3
-
 (use auth-cli if this is a first time init)
 
+```
+ssh rocquencourt.iot-lab.info
+experiment-cli submit -d 15 -l rocquencourt,a8,2+3
+```
+
+```
 Compile firmwares
 -----------------
 <login>@rocquencourt:~$ git clone https://github.com/iot-lab/openlab.git
