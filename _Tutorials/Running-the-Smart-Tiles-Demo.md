@@ -1,4 +1,4 @@
-This page shows how to run the Smart Tiles demo on your PC. It is a demonstration of using tiles equiped with IoT-LAB nodes detecting a mobile node (turtlebot2) or human steps. The detection is done using accelerometers (for human detection) or magnetometers (for robot detection) on IoT-LAB node tiles. See the [video](https://www.youtube.com/watch?v=IPxTfgNBjsI)
+This page shows how to run the Smart Tiles demo on your PC. It is a demonstration of using tiles equiped with IoT-LAB nodes detecting a mobile node (turtlebot2) or human steps. The detection is done using accelerometers (for human detection) or magnetometers (for robot detection) or radio on IoT-LAB node tiles. See the [video](https://www.youtube.com/watch?v=IPxTfgNBjsI)
 
 
 Pre-requisites
