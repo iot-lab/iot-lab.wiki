@@ -6,3 +6,5 @@ Node type  |  Dev env
 -----------|----------
  M3        |  [openwsn-fw](/openwsn-berkeley/openwsn-fw)
  WSN430    |  [openwsn-fw](/openwsn-berkeley/openwsn-fw)
+
+See [[Running openwsn on A8 nodes]]
