@@ -30,6 +30,8 @@ The implementation provides user-defined number of send retries before dropping 
 The Time Division Multiple Access (TDMA) MAC implementation defines the network as one coordinator node, and several end nodes. Time is divided in slots, managed by the coordinator. Slots may be allocated to the nodes by the coordinator, thus they will use this defined time duration to send packets to the coordinator.
 This type of network is useful to handle a large number of nodes (>10) on a same channel while offering an interesting throughput from the nodes to the coordinator.
 
+An example of use for [M3 nodes](https://github.com/iot-lab/openlab/blob/master/appli/examples/tdma/README.md) or [WSN nodes](https://github.com/iot-lab/wsn430/tree/master/lib/mac/tdma).
+
 #### XMAC: the low-power way
 
 The XMAC protocol is a preamble-sampling low-power duty-cycled MAC protocol. It is especially suited for low traffic networks.
