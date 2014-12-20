@@ -3,6 +3,7 @@ openwsn comes in two parts:
 - client side (openwsn-sw)
 
 the firmware side supports iot-lab M3 and iot-lab A8-M3 nodes architectures
+([a8-m3-pull-req](https://github.com/openwsn-berkeley/openwsn-fw/pull/135))
 
 to run the client side (openwsn-sw) on A8:
 
