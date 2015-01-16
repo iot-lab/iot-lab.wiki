@@ -18,6 +18,20 @@ git clone git://github.com/RIOT-OS/RIOT.git
 
 **Compiling RIOT** 
 
+######1 On the frontend of IoT-LAB: 
+For the IoT-LAB users, IoT-LAB provides the toolchain to compile RIOT, so we can easily use it.
+
+`<login>@<site>:~/iot-lab$ make setup-riot`
+`make setup-riot`
+
+`git clone https://github.com/RIOT-OS/RIOT.git parts/RIOT`
+
+`Cloning into 'parts/RIOT'...`
+...
+
+`<login>@<site>:~/iot-lab$ cd parts/RIOT`
+
+######2 On your computer:
 Depending on the hardware you want to use, you need to first install a corresponding toolchain.
 The toolchains needed for RIOT for different platforms are available [here] (https://github.com/RIOT-OS/RIOT/wiki/RIOT-Platforms). 
 For this tutorial, we compile RIOT for the M3 IoT-LAB boards. We need the GCC compiler for ARM.
@@ -57,13 +71,13 @@ Now we run our example using the IoT-LAB platform with the following setting:
 - Select `6 M3 nodes` from `Grenoble site`
 - Experiment duration is 120 minutes for instance
 
-![Run Experiment](figures/experiment.png)
+![Run Experiment](Images/experiment.png)
 - Then click `Next`
 - Upload the firmware `default.elf`
 - Select M3 nodes, the profile you want to associate to your experiment if any, and the firmware
 - Click on Submit to submit your experiment
 
-![Upload Firmware](figures/experiment2.png)
+![Upload Firmware](Images/experiment2.png)
 
 **Monitor the experiment**
 * Connect to the SSH frontend of the experiment site: open two terminals and type on each of them:
@@ -251,10 +265,10 @@ Foren6 performs its analysis either on pcap files or 'snif' real-time streams. W
 	foren6/$ make run
 	```
      * We should set the Foren6 interface to the files /tmp/mytty1, /tmp/mytty2 and /tmp/mytty3:
-	![Foren6 setting](figures/foren6-setting.png)
+	![Foren6 setting](Images/foren6-setting.png)
 
     * Now, we can see the RPL tree on Foren6 interface. 
-	![RPL Tree](figures/tree.png)
+	![RPL Tree](Images/tree.png)
  
 	Notice that some nodes are not yet connected to the tree. 
 
