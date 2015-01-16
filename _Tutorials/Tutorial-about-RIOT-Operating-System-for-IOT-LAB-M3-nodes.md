@@ -71,7 +71,7 @@ Now we run our example using the IoT-LAB platform with the following setting:
 - Select `6 M3 nodes` from `Grenoble site`
 - Experiment duration is 120 minutes for instance
 
-![Run Experiment](Images/experiment.png)
+![Run Experiment](_Tutorials/RIOT-Images/experiment.png)
 - Then click `Next`
 - Upload the firmware `default.elf`
 - Select M3 nodes, the profile you want to associate to your experiment if any, and the firmware
