@@ -171,6 +171,8 @@ RIOT provides an implementation of the RPL routing protocol. An example is also 
 ```
 [PATH TO RIOT]/examples/rpl_udp/$BOARD=iot-lab_M3 make all
 ```
+(Note: as of 16 january 2015, compilation may block, see [Fix RPL Compilation][] below for a fix)
+
 This will generate an `.elf` file:
 ```
 [PATH TO RIOT]/examples/rpl_udp/bin/iot-lab_M3/rpl_udp.elf
@@ -293,3 +295,9 @@ This tutorial is based on the materials on the following links:
 (http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
 
 * [Using Foren6 for IoT-LAB Experiment] (https://github.com/iot-lab/iot-lab/wiki/Using-Foren6-to-diagnose-in-realtime-your-6LoWPAN-experiment)
+
+-----
+
+### Fix RPL Compilation ###
+
+Note: as of 16 january 2015, compilation may block
