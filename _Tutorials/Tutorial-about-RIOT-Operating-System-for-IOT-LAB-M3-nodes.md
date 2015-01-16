@@ -171,7 +171,7 @@ RIOT provides an implementation of the RPL routing protocol. An example is also 
 ```
 [PATH TO RIOT]/examples/rpl_udp/$BOARD=iot-lab_M3 make all
 ```
-(Note: as of 16 january 2015, compilation may block, see [section below](#Fix-RPL-Compilation) for a fix)
+(Note: as of 16 january 2015, compilation may block, see [section below](#fix-rpl-compilation) for a fix)
 
 This will generate an `.elf` file:
 ```
