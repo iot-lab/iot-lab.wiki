@@ -77,7 +77,7 @@ Now we run our example using the IoT-LAB platform with the following setting:
 - Select M3 nodes, the profile you want to associate to your experiment if any, and the firmware
 - Click on Submit to submit your experiment
 
-![Upload Firmware](Images/experiment2.png)
+![Upload Firmware](_Tutorials/RIOT-Images/experiment2.png)
 
 **Monitor the experiment**
 * Connect to the SSH frontend of the experiment site: open two terminals and type on each of them:
@@ -265,10 +265,10 @@ Foren6 performs its analysis either on pcap files or 'snif' real-time streams. W
 	foren6/$ make run
 	```
      * We should set the Foren6 interface to the files /tmp/mytty1, /tmp/mytty2 and /tmp/mytty3:
-	![Foren6 setting](Images/foren6-setting.png)
+	![Foren6 setting](_Tutorials/RIOT-Images/foren6-setting.png)
 
     * Now, we can see the RPL tree on Foren6 interface. 
-	![RPL Tree](Images/tree.png)
+	![RPL Tree](_Tutorials/RIOT-Images/tree.png)
  
 	Notice that some nodes are not yet connected to the tree. 
 
