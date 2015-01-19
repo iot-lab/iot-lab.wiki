@@ -7,14 +7,14 @@ The following commands show the complete install procedure for Ubuntu and Fedora
 Ubuntu:
 ```
  sudo apt-get install python-setuptools
- wget -qO - https://github.com/iot-lab/cli-tools/archive/v1.4.1.tar.gz | tar xz
+ wget -qO - https://github.com/iot-lab/cli-tools/archive/1.4.1.tar.gz | tar xz
  cd cli-tools-1.4.1 && sudo python setup.py install
 ```
 
 Fedora:
 ```
  yum install python-setuptools
- wget -qO - https://github.com/iot-lab/cli-tools/archive/v1.4.1.tar.gz | tar xz
+ wget -qO - https://github.com/iot-lab/cli-tools/archive/1.4.1.tar.gz | tar xz
  cd cli-tools-1.4.1 && python setup.py install
 ```
 
