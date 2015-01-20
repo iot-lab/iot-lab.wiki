@@ -17,5 +17,5 @@ You are connected on a a8 node  and you want to verify the GPS signal. In Rocque
 
 If the GPS is not valid, the cat result is empty and you will not receive NMEA sentences (see [NMEA doc](http://www.gpsinformation.org/dale/nmea.htm)). 
 
-You can also see if the GPS signal is correct. In our example, we can read that the extern antenna repeated in in-door see 12 sattelites ($GPGSV,3,2,12...)
+You can also see if the GPS signal is correct. In our example, we can read that the extern antenna repeated in in-door see 12 sattelites (''$GPGSV,3,2,12...'')
 
