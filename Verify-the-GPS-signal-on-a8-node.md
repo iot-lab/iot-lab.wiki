@@ -1,4 +1,6 @@
-You are connected on a a8 node  and you want to verify the GPS signal. In Rocquencourt all a8 nodes are equiped with a GPS chip and in Grenoble only 32 (see the [list node](https://github.com/iot-lab/iot-lab/wiki/Hardware_GPS_Gre))
+**You are connected on a a8 node  and you want to verify the GPS signal ?**
+
+In Rocquencourt all a8 nodes are equiped with a GPS chip and in Grenoble only 32 (see the [list node](https://github.com/iot-lab/iot-lab/wiki/Hardware_GPS_Gre))
 
 * **root@node-a8-1:~# stty -F /dev/ttyO1 -echo**
 * **root@node-a8-1:~# cat /dev/ttyO1**
