@@ -9,4 +9,4 @@
 * [[Using on-chip or external flash memory]]
 * [[Getting precise 3D coordinates for IoT LAB nodes]]
 * [[Setting the transmission power for M3 nodes]]
-* [[Verify on the GPS signal on a8-node]]
+* [[Verify the GPS signal on a8-node]]
