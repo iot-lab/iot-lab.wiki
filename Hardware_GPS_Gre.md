@@ -4,3 +4,6 @@ Some A8 nodes are equiped with a GPS chip. It allows to synchronize precisely da
 
 a8-1
 a8-2
+
+a8-10
+a8-20
