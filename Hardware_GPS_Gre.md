@@ -40,3 +40,6 @@ a8-143,
 a8-144,
 a8-147,
 a8-148
+
+
+There are located near the GPS antenna repeater at the corner of corridor J and F
