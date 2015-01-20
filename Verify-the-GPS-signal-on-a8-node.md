@@ -1,7 +1,7 @@
 You are connected on a a8 node  and you want to verify the GPS signal. In Rocquencourt all a8 nodes are equiped with a GPS chip and in Grenoble only 32 (see the [list node](https://github.com/iot-lab/iot-lab/wiki/Hardware_GPS_Gre))
 
-* root@node-a8-1:~# stty -F /dev/ttyO1 -echo
-* root@node-a8-1:~# cat /dev/ttyO1
+* **root@node-a8-1:~# stty -F /dev/ttyO1 -echo**
+* **root@node-a8-1:~# cat /dev/ttyO1**
 
     `$GPGSV,3,3,12,20,56,285,37,23,65,189,36,31,21,052,36,32,30,073,34*75`
     `$GPGLL,4513.11126,N,00548.41396,E,101911.00,A,A*66`
