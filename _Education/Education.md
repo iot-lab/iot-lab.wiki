@@ -1,7 +1,8 @@
 You are welcome, in this section, to describe the use of IoT-LAB for educational purpose by Universities or Engineering Schools.
 
-### METU – Middle East Technical University, CENG530 Computer Networks and Communications, 2014 ###
-Description: *The principles and techniques employed in computer and wireless ad hoc networks; the seven-layer protocol suite known as ISO model, concentrating on some aspects of physical, data link, network, and transport layers; performance evaluation of computer networks.
+### METU, CENG530 Computer Networks and Communications, 2014 ###
+
+**Description:** The principles and techniques employed in computer and wireless ad hoc networks; the seven-layer protocol suite known as ISO model, concentrating on some aspects of physical, data link, network, and transport layers; performance evaluation of computer networks.
 
 **Objectives:** At the end of this course, you will be able to
  * Describe the working principles of medium access control protocols for ad-hoc networks,
