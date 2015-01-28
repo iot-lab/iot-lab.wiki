@@ -1,4 +1,4 @@
-You are welcome, in this section, to describe the use of IoT-LAB for educational purpose by Universities or Engineering Schools.
+You are welcome, in this section, to describe the use of IoT-LAB for educational purpose by Universities or Engineering Schools. Courses are listed also on a [IoT-LAB web page](https://www.iot-lab.info/education/).
 
 ### METU, CENG530 Computer Networks and Communications, 2014 ###
 
