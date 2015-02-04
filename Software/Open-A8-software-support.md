@@ -21,6 +21,7 @@ Tools
 
 * Building toolchain is available on the boards.
 * Node management script based on `openocd` are installed on the node:
+
     ```
 root@node-a8-1:~# find /usr/bin/*_a8_m3
 /usr/bin/debug_a8_m3
