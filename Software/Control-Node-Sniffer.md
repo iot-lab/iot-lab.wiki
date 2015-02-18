@@ -44,7 +44,7 @@ PCAP saving can be done in two different ways:
  * 802.15.4 payload extracted and saved in a `802.15.4_link_layer` pcap file.
 
 The `pcap-ZEP` format keeps all informations on channel/LQI/timestamp,
-but some tools need the `pacp-802.15.4` format, for example `foren6`.
+but some tools need the `pcap-802.15.4` format, for example `foren6`.
 
 
 Implementation details
