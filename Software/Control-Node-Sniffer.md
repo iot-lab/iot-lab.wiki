@@ -38,7 +38,7 @@ The `sniffer_aggregator` is the sniffer version of the `serial_aggregator`.
 It allows connecting to all or several nodes sniffer port, parse the
 received data to extract ZEP packets and writes them as a `pcap` out file.
 
-Pacp saving can be done in two different ways:
+PCAP saving can be done in two different ways:
 
  * ZEP packet encapsulated in UDP packet to be recognized by `wireshark` as ZEP.
  * 802.15.4 payload extracted and saved in a `802.15.4_link_layer` pcap file.
