@@ -41,7 +41,7 @@ received data to extract ZEP packets and writes them as a `pcap` out file.
 PCAP saving can be done in two different ways:
 
  * ZEP packet encapsulated in UDP packet to be recognized by `wireshark` as ZEP.
- * 802.15.4 payload extracted and saved in a `802.15.4_link_layer` pcap file.
+ * 802.15.4 payload extracted and saved in a `802.15.4_link_layer` pcap file. (add the -r option)
 
 The `pcap-ZEP` format keeps all informations on channel/LQI/timestamp,
 but some tools need the `pcap-802.15.4` format, for example `foren6`.
