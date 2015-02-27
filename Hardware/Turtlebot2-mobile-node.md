@@ -51,7 +51,37 @@ A [movie](https://www.youtube.com/watch?v=4uqjI89k81E) illustrates the use of mo
 [[/Images/turtlebot2-corridor.png |The mobile node in Grenoble J corridor]]
 
 #### Strasbourg
+### Photos
+[[/Images/turtlebot2-strasbourg.jpg |The mobile nodes in Strasbourg]]
+### Circuits
 
-[[/Images/turtlebot2-lille.jpg |The mobile nodes in Strasbourg]]
+**Line1**
+
+[[/Images/robot_circuits/strasbourg_line1.png |Strasbourg line1 circuit]]
+
+**Line2**
+
+[[/Images/robot_circuits/strasbourg_line2.png |Strasbourg line2 circuit]]
+
+**Square**
+
+[[/Images/robot_circuits/strasbourg_square.png |Strasbourg square circuit]]
+
+**Triangle**
+
+[[/Images/robot_circuits/strasbourg_triangle.png |Strasbourg triangle circuit]]
 
 #### Lille
+
+### Photos
+Comming soon.
+
+### Circuits
+
+**Circuit1**
+
+[[/Images/robot_circuits/lille_circuit1.png |Lille circuit1 circuit]]
+
+**Circuit2**
+
+[[/Images/robot_circuits/lille_circuit2.png |Lille circuit2 circuit]]
