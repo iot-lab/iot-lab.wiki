@@ -7,10 +7,10 @@ IoT-LAB repositories:
 github project | description
 -------------- | ----------------------------------------------------
  iot-lab       | federative project: doc, dev env install (this project)
+aggregation-tools | Tools to aggregate iot-lab nodes tcp outputs
+cli-tools | Tools for managing IoT-LAB experiments from the command-line
  openlab       | a FreeRTOS-extended dev env for IoT-LAB devices (M3)
  contiki       | a port of Contiki to IoT-LAB devices (M3, WSN430)
- riot          | a port of RiotOS to IoT-LAB devices (M3, WSN430)
- linux         | embedded linux image build recipes (A8 device)
  wsn430        | a multi-OS dev env for legacy senslab devices 
 
 
