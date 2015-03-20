@@ -6,7 +6,7 @@ IoT-LAB repositories:
 
 github project | description
 -------------- | ----------------------------------------------------
- iot-lab       | federative project: doc, dev env install (this project)
+ [iot-lab](https://github.com/iot-lab/iot-lab)      | federative project: doc, dev env install (this project)
 aggregation-tools | Tools to aggregate iot-lab nodes tcp outputs
 cli-tools | Tools for managing IoT-LAB experiments from the command-line
  openlab       | a FreeRTOS-extended dev env for IoT-LAB devices (M3)
