@@ -10,4 +10,9 @@ Node type    |  Sources
 
 See [RIOT Quick Start Guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) in the RIOT wiki.
 
-See the [RIoT-LAB tutorial](http://www.riot-os.org/files/riotlab-tutorial.pdf).
+### Tutorials
+
+See the [RIoT-LAB tutorial](http://www.riot-os.org/files/riotlab-tutorial.pdf) and the tutorials on the [IoT-LAB page](https://www.iot-lab.info/tutorials/):
+ * [Get and compile one RIOT OS example for M3 nodes](https://www.iot-lab.info/tutorials/get-and-compile-riot-os-example-for-m3/)
+ * [RIOT default example for M3 nodes](https://www.iot-lab.info/tutorials/riot-os-example-for-m3/)
+ * [ Running RPL routing with RIOT on M3 nodes](https://www.iot-lab.info/tutorials/rpl-riot)
