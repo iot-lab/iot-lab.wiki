@@ -5,20 +5,17 @@ openwsn comes in two parts:
 the firmware side supports iot-lab M3 and iot-lab A8-M3 nodes architectures
 ([a8-m3-pull-req](https://github.com/openwsn-berkeley/openwsn-fw/pull/135))
 
-to run the client side (openwsn-sw) on A8:
+`openwsn-sw` dependencies are already installed on the Open-A8 (scons, bottle, PyDispatcher)
 
-- patch openwsn-sw to declare the /dev/ttyA8_M3 serial link [1]
+to run the client side (`openwsn-sw`) on A8:
 
-then, as per the doc, on the A8 node:
-
-- install scons [2]
-- pip install bottle
-- pip install PyDispatcher
-- scons runweb   [3]
+- patch `openwsn-sw` to declare the `/dev/ttyA8_M3` serial link [1]
+- `scons runweb`   [2]
 
 then, on your PC:
-- ssh -NT grenoble.iot-lab.info -L 8080:node-a8-1:8080
-- firefox http://localhost:8080
+
+- `ssh -NT grenoble.iot-lab.info -L 8080:node-a8-1:8080`
+- `firefox http://localhost:8080`
 
 then, flash the firmware on the A8's M3 (or other M3 in range),
 
@@ -46,21 +43,7 @@ glob.glob('/dev/ttyUSB*')]
 ```
 
 
-
-
-
-[2] install scons
-
-```
-# opkg install python-scons_2.3.0-r0_armv7a-vfp-neon.ipk
-```
-(build python-scons_2.3.0-r0_armv7a-vfp-neon.ipk or get it from Gaëtan)
-
-NB: scons should be integrated in the next A8 image, possibly along with bottle & PyDispatcher
-
-
-
-[3] run web interface
+[2] run web interface
 
 ```
 root@node-a8-1:~/A8/openwsn-sw/software/openvisualizer# scons runweb
@@ -74,4 +57,3 @@ scons: Reading SConscript files ...
 
 ...
 ```
-
