@@ -22,11 +22,6 @@ then, on your PC:
 
 then, flash the firmware on the A8's M3 (or other M3 in range),
 
-
-NB: no support (yet) for ipv6 on A8 nodes => reduced functionnality, no ping6
-
-
-
 ***
 
 [1] patch
