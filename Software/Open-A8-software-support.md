@@ -9,6 +9,23 @@ Linux Distribution
 * The same file-system is shared on all the A8 boards of an experiment.
 * The `~/A8` directory is shared with the ssh-frontend `~/A8` directory and mounted with your user permissions.
 
+Filesystem details
+------------------
+
+### Volatile Filesystem ###
+
+On an experiment submission, a reference filesystem is extracted and used for all the nodes of the experiment.
+It is volatile and will be deleted between two experiments, which means that you can damage it, your next experiment will still work.
+
+
+### Non-volatile directory ###
+
+A shared non-volatile directory is available in `~/A8/` it is also shared with the ssh frontend.
+So if you want to have programs/firmwares available for each experiment, this the place.
+
+Also, if you need a compiled program, compile it in the `~/A8/` directory so it will be available on any experiment.
+
+
 Access
 ------
 
