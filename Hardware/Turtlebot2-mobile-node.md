@@ -45,7 +45,7 @@ In Grenoble, two mobile nodes `m3-381` and `m3-382`, located in corridor J, can 
   * Fhall_n: first half (north) of the F corridor (loop between P3 to P4)
   * Fhall_s: second half (south) of the F corridor (loop between P4 to P5)
   * Fhall: all the F corridor (loop between P3 to P5)
-  * hall: all the building J,F,G corridors (loop between P1 to p7)
+  * hall: all the building J,F,G corridors (loop between P1 to P7)
 
 [[/Images/grenoble-map.png |Grenoble plan]]
 
