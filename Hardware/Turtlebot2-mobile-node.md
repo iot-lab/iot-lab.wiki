@@ -93,5 +93,5 @@ Comming soon.
 ### Advanced used
 
 * [3D Turtlebot trajectory view](https://github.com/iot-lab/iot-lab/blob/master/gazebo-view/README.md)
-* Distance between mobile and fixed node
+* [Compute distance between mobile and fixed nodes](Distance-mobile-fixed-nodes)
 
