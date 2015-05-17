@@ -39,13 +39,13 @@ Currently there is only one mobile node per site, it is planned to add more mobi
 #### Grenoble
 
 In Grenoble, two mobile nodes `m3-381` and `m3-382`, located in corridor J, can follow seven circuits:
-  * Jhall_w: first half (west) of the J corridor (loop between P1 to P2)
-  * Jhall_e: second half (east) of the J corridor (loop between P2 to P3)
-  * Jhall: all the J corridor (P1 to P3)
-  * Fhall_n: first half (north) of the F corridor (loop between P3 to P4)
-  * Fhall_s: second half (south) of the F corridor (loop between P4 to P5)
-  * Fhall: all the F corridor (loop between P3 to P5)
-  * hall: all the building J,F,G corridors (loop between P1 to P7)
+  * Jhall_w: first half (west) of the J corridor (loop between p1 to p2)
+  * Jhall_e: second half (east) of the J corridor (loop between p2 to p3)
+  * Jhall: all the J corridor (p1 to p3)
+  * Fhall_n: first half (north) of the F corridor (loop between p3 to p4)
+  * Fhall_s: second half (south) of the F corridor (loop between p4 to p5)
+  * Fhall: all the F corridor (loop between p3 to p5)
+  * hall: all the building J,F,G corridors (loop between p1 to p7)
 
 [[/Images/grenoble-map.png |Grenoble plan]]
 
