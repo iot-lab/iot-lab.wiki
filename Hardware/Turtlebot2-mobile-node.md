@@ -89,3 +89,9 @@ Comming soon.
 **Circuit2**
 
 [[/Images/robot_circuits/lille_circuit2.png |Lille circuit2 circuit]]
+
+### Advanced used
+
+* [3D Turtlebot trajectory view](https://github.com/iot-lab/iot-lab/blob/master/gazebo-view/README.md)
+* Distance between mobile and fixed node
+
