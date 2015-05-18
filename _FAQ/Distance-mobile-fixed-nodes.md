@@ -10,8 +10,7 @@ The mobile and fixed coordinates are not expressed in the same frame. For exampl
 
 A [python snippet](https://github.com/iot-lab/iot-lab/blob/master/tools_and_scripts/ex_oml_traj/plot_distance.py) illustrates how to compute and plot this distance.
 
-### Run the given example 
-
+**Run the given example**
 ```
 > git clone git@github.com:iot-lab/iot-lab.git
 > cd iot-lab/tools_and_scripts/ex_oml_traj
