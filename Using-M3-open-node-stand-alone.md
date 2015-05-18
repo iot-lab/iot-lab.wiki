@@ -2,13 +2,32 @@
  * gcc arm compiler : see this [FAQ](https://github.com/iot-lab/iot-lab/wiki/FAQ_Gcc_arm_versions)
  * openocd (on ubuntu/debian) : ```> apt-get install openocd```
 
-2 - To test the tools, you can take an example from openlab
-  
+2 - Plug the M3 node on our PC
+
  * Plug the M3 node on our PC through USB line, then you can see 2 Linux usb ports :
    * ```/dev/ttyUSB0``` for jtag programmation
    * ```/dev/ttyUSB1``` for printf debug on uart1 
 
-3 - Flash the node with our firmware
+ * Verify that the node is well configured (Manufacturer and Description). The expected output is the following: 
+
+```
+   > ./ftdi-devices-list
+   FTx232 devices lister by IoT-LAB
+   Listing FT2232 devices...
+   Found 1 device(s)
+   Device 0:
+        Manufacturer: IoT-LAB
+        Description: M3
+        Serial:
+   All done, success! 
+```
+
+2a - If the node is badly configured, you can reconfigure it.
+ * download and compile this [code](https://github.com/iot-lab/iot-lab/wiki/firmwares/iotlab-ftdi-utils.tar.gz).
+ * ```> ./ftdi-eeprom-config M3```
+ * and then plug/unplug the node
+
+3 - Flash an openlab example on the node 
  * clone [openlab](https://github.com/iot-lab/openlab)
  * [compile openlab](https://github.com/iot-lab/openlab/blob/master/README_COMPILING)
  * you can program and flash an openlab example :
@@ -18,6 +37,7 @@
 ```
  * if you want to reset the node : ```> make reset```
 
+That's it !
 
 4 - If you have firmware with uart interaction (printf,..), you should use minicom or
       ```miniterm.py``` on our PC.
