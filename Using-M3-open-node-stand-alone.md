@@ -22,12 +22,12 @@
    All done, success! 
 ```
 
-2a - If the node is badly configured, you can reconfigure it.
+3  - If the node is badly configured, you can reconfigure it, else goto 4
  * download and compile this [code](https://github.com/iot-lab/iot-lab/wiki/firmwares/iotlab-ftdi-utils.tar.gz).
  * ```> ./ftdi-eeprom-config M3```
  * and then plug/unplug the node
 
-3 - Flash an openlab example on the node 
+4 - Flash an openlab example on the node 
  * clone [openlab](https://github.com/iot-lab/openlab)
  * [compile openlab](https://github.com/iot-lab/openlab/blob/master/README_COMPILING)
  * you can program and flash an openlab example :
@@ -39,7 +39,7 @@
 
 That's it !
 
-4 - If you have firmware with uart interaction (printf,..), you should use minicom or
+5 - If you have firmware with uart interaction (printf,..), you should use minicom or
       ```miniterm.py``` on our PC.
 ```
       > miniterm.py /dev/ttyUSB1 500000
@@ -54,7 +54,7 @@ That's it !
         * Modem and Dialing : (A & B = null)
      ```
 
-5 - For debug :
+6 - For debug :
 ```
     > cd build.m3/
     > make debug
