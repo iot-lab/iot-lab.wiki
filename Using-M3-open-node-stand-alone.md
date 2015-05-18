@@ -1,6 +1,6 @@
 1 - on our computer, you need to install
-     * gcc arm compiler : see this [FAQ](https://github.com/iot-lab/iot-lab/wiki/FAQ_Gcc_arm_version)
-     * openocd (on ubuntu/debian) : ```> apt-get install openocd```
+ * gcc arm compiler : see this [FAQ](https://github.com/iot-lab/iot-lab/wiki/FAQ_Gcc_arm_version)
+ * openocd (on ubuntu/debian) : ```> apt-get install openocd```
 
 2 - To test the tools, you can take an example from openlab
     * clone [openlab](https://github.com/iot-lab/openlab)
