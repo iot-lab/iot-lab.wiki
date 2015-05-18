@@ -19,3 +19,5 @@ A [python snippet](https://github.com/iot-lab/iot-lab/blob/master/tools_and_scri
 > ./plot_distance.py
 ```
 
+[[/Images/grenoble-traj.png |Mobile node trajectory]]
+[[/Images/grenoble-distance.png |Distance between mobile and fixed nodes]]
