@@ -3,11 +3,14 @@
  * openocd (on ubuntu/debian) : ```> apt-get install openocd```
 
 2 - To test the tools, you can take an example from openlab
- * clone [openlab](https://github.com/iot-lab/openlab)
- * [compile openlab](https://github.com/iot-lab/openlab/blob/master/README_COMPILING) 
+  
  * Plug the M3 node on our PC through USB line, then you can see 2 Linux usb ports :
    * ```/dev/ttyUSB0``` for jtag programmation
    * ```/dev/ttyUSB1``` for printf debug on uart1 
+
+3 - Flash the node with our firmware
+ * clone [openlab](https://github.com/iot-lab/openlab)
+ * [compile openlab](https://github.com/iot-lab/openlab/blob/master/README_COMPILING)
  * you can program and flash an openlab example :
 ```
        > cd build.m3/
@@ -15,9 +18,8 @@
 ```
  * if you want to reset the node : ```> make reset```
 
-   That's it !
 
-3 - If you have firmware with uart interaction (printf,..), you should use minicom or
+4 - If you have firmware with uart interaction (printf,..), you should use minicom or
       ```miniterm.py``` on our PC.
 ```
       > miniterm.py /dev/ttyUSB1 500000
@@ -32,7 +34,7 @@
         * Modem and Dialing : (A & B = null)
      ```
 
-4 - For debug :
+5 - For debug :
 ```
     > cd build.m3/
     > make debug
