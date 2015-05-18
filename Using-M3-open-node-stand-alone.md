@@ -18,21 +18,22 @@
 
    That's it !
 
- 3- If you have firmware with uart interaction (printf,..) we must use minicom or
+3 - If you have firmware with uart interaction (printf,..) we must use minicom or
       ```miniterm.py``` on our PC.
 ```
       > miniterm.py /dev/ttyUSB1 500000
       To quit Ctrl+]
 ```
       You can also use minicom :
-     ``` minicom -s
+     ``` 
+        > minicom -s
         * Serial port setup (A) /dev/ttyUSB1
         * (E) 500 000
         * (F) Hardware Flow control NO
         * Modem and Dialing : (A & B = null)
      ```
 
-  4- For debug :
+4 - For debug :
 ```
     > cd build.m3/
     > make debug
