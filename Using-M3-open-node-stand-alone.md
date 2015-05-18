@@ -13,11 +13,11 @@
        > cd build.m3/
        > make flash_test_leds
 ```
- * reset the node : ```> make reset```
+ * if you want to reset the node : ```> make reset```
 
    That's it !
 
-3 - If you have firmware with uart interaction (printf,..) we must use minicom or
+3 - If you have firmware with uart interaction (printf,..), you should use minicom or
       ```miniterm.py``` on our PC.
 ```
       > miniterm.py /dev/ttyUSB1 500000
