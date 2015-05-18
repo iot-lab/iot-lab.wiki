@@ -3,18 +3,17 @@
  * openocd (on ubuntu/debian) : ```> apt-get install openocd```
 
 2 - To test the tools, you can take an example from openlab
-    * clone [openlab](https://github.com/iot-lab/openlab)
-    * [compile openlab](https://github.com/iot-lab/openlab/blob/master/README_COMPILING) 
-    * Plug the M3 node on our PC through USB line, then you can see
-         You can see 2 Linux usb ports :
-        * ```/dev/ttyUSB0``` for jtag programmation
-        * ```/dev/ttyUSB1``` for printf debug on uart1 
-   * you can program and flash an openlab example :
+ * clone [openlab](https://github.com/iot-lab/openlab)
+ * [compile openlab](https://github.com/iot-lab/openlab/blob/master/README_COMPILING) 
+ * Plug the M3 node on our PC through USB line, then you can see 2 Linux usb ports :
+   * ```/dev/ttyUSB0``` for jtag programmation
+   * ```/dev/ttyUSB1``` for printf debug on uart1 
+ * you can program and flash an openlab example :
 ```
        > cd build.m3/
        > make flash_test_leds
 ```
-   * reset the node : ```> make reset```
+ * reset the node : ```> make reset```
 
    That's it !
 
