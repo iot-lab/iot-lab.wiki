@@ -6,7 +6,7 @@ The precise 3D coordinates can be obtain using CLI-Tools command as it is explai
 
 The mobile node trajectory after an experiment is recorded in a oml file as explained in [robot tutorial](https://www.iot-lab.info/tutorials/submit-an-experiment-with-a-mobile-m3-nodes-using-the-web-portal/).
 
-The mobile and fixed coordinates are not expressed in the same frame. For example in Grenoble, there is an offset ```x_offset = 0.0 and y_offset = 0.0```. You need to take in account this offset to compute distance between fixed and mobile nodes.
+The mobile and fixed coordinates are not expressed in the same frame. For example in Grenoble, there is an offset ```x_offset = - 3.11 and y_offset = + 7.80```. You need to take in account this offset to compute distance between fixed and mobile nodes.
 
 A [python snippet](https://github.com/iot-lab/iot-lab/blob/master/tools_and_scripts/ex_oml_traj/plot_distance.py) illustrates how to compute and plot this distance.
 
