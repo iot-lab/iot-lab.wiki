@@ -14,9 +14,8 @@ A [python snippet](https://github.com/iot-lab/iot-lab/blob/master/tools_and_scri
 ```
 > git clone git@github.com:iot-lab/iot-lab.git
 > cd iot-lab/tools_and_scripts/ex_oml_traj
-> export PYTHONPATH=$PYTHONPATH:..:../../qualif/ge
-> ../plot_oml_traj.py -i m3-382-c2.oml -c circuits/grenoble/Jhall_w.json -m grenoble-map.txt
-> ./plot_distance.py
+> ../plot_oml_traj.py  -i m3-382-Jhall_w.oml  -c circuits/grenoble/Jhall_w.json  -m grenoble-map.txt
+> ./plot_distance.py  m3-382-Jhall_w.oml  30
 ```
 
 [[/Images/grenoble-traj.png |Mobile node trajectory]]
