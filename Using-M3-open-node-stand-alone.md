@@ -1,4 +1,4 @@
-1 - on our computer, you need to install
+1 - on your computer, you need to install
  * gcc arm compiler : see this [FAQ](https://github.com/iot-lab/iot-lab/wiki/FAQ_Gcc_arm_versions)
  * openocd (on ubuntu/debian) : ```> apt-get install openocd```
 
