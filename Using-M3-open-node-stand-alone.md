@@ -27,10 +27,16 @@ SUBSYSTEM=="usb", ATTR{idProduct}=="6010", ATTR{idVendor}=="0403", MODE="0664", 
  * Plug the M3 node on our PC through USB line, then you can see 2 Linux usb ports :
    * ```/dev/ttyUSB0``` for jtag programmation
    * ```/dev/ttyUSB1``` for printf debug on uart1 
+ * If the node is well configured you should also see:
    * ```/dev/ttyON_M3  ->  /dev/ttyUSB1 ``` for easier access.
 
- * Verify that the node is well configured (Manufacturer and Description). The expected output is the following: 
 
+
+4 - If you don't have the `/dev/ttyON_M3` the node is badly configured, you should reconfigure it, else goto 5
+ * download and compile this [code](https://github.com/iot-lab/iot-lab/wiki/firmwares/iotlab-ftdi-utils.tar.gz).
+ * To reconfigure it run ```> ./ftdi-eeprom-config M3```
+ * and then plug/unplug the node
+ * The expected output should now be the following: 
 ```
    > ./ftdi-devices-list
    FTx232 devices lister by IoT-LAB
@@ -42,13 +48,6 @@ SUBSYSTEM=="usb", ATTR{idProduct}=="6010", ATTR{idVendor}=="0403", MODE="0664", 
         Serial:
    All done, success! 
 ```
-
-
-4 - If the node is badly configured, you can reconfigure it, else goto 4
- * download and compile this [code](https://github.com/iot-lab/iot-lab/wiki/firmwares/iotlab-ftdi-utils.tar.gz).
- * ```> ./ftdi-eeprom-config M3```
- * and then plug/unplug the node
-
 
 
 5 - Flash an openlab example on the node 
