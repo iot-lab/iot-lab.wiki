@@ -27,6 +27,8 @@
  * ```> ./ftdi-eeprom-config M3```
  * and then plug/unplug the node
 
+
+
 4 - Flash an openlab example on the node 
  * clone [openlab](https://github.com/iot-lab/openlab)
  * [compile openlab](https://github.com/iot-lab/openlab/blob/master/README_COMPILING)
@@ -68,4 +70,20 @@ That's it !
     (gdb) c
     Reset the program to be restarted
      (gdb) monitor reset halt
+```
+
+
+7 - Accessing as regular user. Put yourself in the `dialout` group and write the following file `/etc/udev/rules.d/iot-lab-ftdi.rules`:
+
+```
+# Udev rules for iot-lab ftdi files
+
+# open nodes TTY
+SUBSYSTEM=="tty", SUBSYSTEMS=="usb", ENV{ID_SERIAL}=="IoT-LAB_M3",            ENV{ID_USB_INTERFACE_NUM}=="01",  SYMLINK+="ttyON_M3"
+
+
+# Allow accessing jtag as dialout group
+# idProduct and idVendor got with 'udevadm -a -n /dev/bus/usb/001/00[34]'
+# https://wiki.archlinux.org/index.php/Udev#Accessing_firmware_programmers_and_USB_virtual_comm_devices
+SUBSYSTEM=="usb", ATTR{idProduct}=="6010", ATTR{idVendor}=="0403", MODE="0664", GROUP="dialout"
 ```
