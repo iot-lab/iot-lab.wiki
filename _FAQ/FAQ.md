@@ -9,3 +9,4 @@
 * [[Setting the transmission power for M3 nodes]]
 * [[Verify the GPS signal on a8-node]]
 * [Compute distance between mobile and fixed nodes](Distance-mobile-fixed-nodes)
+* [[Using M3 open node stand alone]]
