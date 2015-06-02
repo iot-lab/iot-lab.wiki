@@ -24,7 +24,7 @@ SUBSYSTEM=="usb", ATTR{idProduct}=="6010", ATTR{idVendor}=="0403", MODE="0664", 
 
 3 - Plug the M3 node on your PC
 
- * Plug the M3 node on our PC through USB line, then you can see 2 Linux usb ports :
+ * Plug the M3 node on your PC through USB line, then you can see 2 Linux usb ports :
    * ```/dev/ttyUSB0``` for jtag programmation
    * ```/dev/ttyUSB1``` for printf debug on uart1 
  * If the node is well configured you should also see:
