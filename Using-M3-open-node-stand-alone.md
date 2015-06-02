@@ -22,7 +22,7 @@ SUBSYSTEM=="tty", SUBSYSTEMS=="usb", ENV{ID_SERIAL}=="IoT-LAB_M3", ENV{ID_USB_IN
 SUBSYSTEM=="usb", ATTR{idProduct}=="6010", ATTR{idVendor}=="0403", MODE="0664", GROUP="dialout"
 ```
 
-3 - Plug the M3 node on our PC
+3 - Plug the M3 node on your PC
 
  * Plug the M3 node on our PC through USB line, then you can see 2 Linux usb ports :
    * ```/dev/ttyUSB0``` for jtag programmation
