@@ -1,4 +1,6 @@
-To get the physical coordinates of nodes on a site, use [[CLI-Tools]] command ``experiment-cli info --site <site> -l``.  Pipe command output into utility ``parse_json.py`` (available [here](https://github.com/iot-lab/iot-lab/blob/master/tools_and_scripts/parse_json.py)) to format the json information as needed.
+To get attributes nodes on a site, use [[CLI-Tools]] command 
+
+``experiment-cli info --site <site> -l``.  
 
 The following command provides xyz coordinates for all nodes on the Grenoble site,
 together with node's short name, as a python array.
