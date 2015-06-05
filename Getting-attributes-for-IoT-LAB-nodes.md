@@ -1,4 +1,4 @@
-To get attributes nodes on a site, use [[CLI-Tools]] command 
+To get attributes nodes on a site, use [[CLI Tools]] command 
 
 ``experiment-cli info --site <site> -l``.  
 
