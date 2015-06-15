@@ -15,7 +15,7 @@ Fedora:
 ```
  yum install python-setuptools
  wget -qO - https://github.com/iot-lab/cli-tools/archive/1.6.0.tar.gz | tar xz
- cd cli-tools-1.6.0 && python setup.py install
+ cd cli-tools-1.6.0 && sudo python setup.py install
 ```
 
 Note: CLI tools is compatible with python2 and python3.
