@@ -10,4 +10,4 @@
 * [[Verify the GPS signal on a8-node]]
 * [Compute distance between mobile and fixed nodes](Distance-mobile-fixed-nodes)
 * [[Using M3 open node stand alone]]
-* [[Limit nodes connectivity to increase number of radio hops]]
+* [[Limit nodes connectivity to increase number of radio hops]](Limit-nodes-connectivity)
