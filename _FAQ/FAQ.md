@@ -6,7 +6,6 @@
 * [IPv6 addresses for M3/A8-M3 nodes](Get-the-M3-and-A8-nodes-node-id-ip-address-match)
 * [[Using on-chip or external flash memory]]
 * [[Getting attributes for IoT LAB nodes]]
-* [[Setting the transmission power for M3 nodes]]
 * [[Verify the GPS signal on a8-node]]
 * [Compute distance between mobile and fixed nodes](Distance-mobile-fixed-nodes)
 * [[Using M3 open node stand alone]]
