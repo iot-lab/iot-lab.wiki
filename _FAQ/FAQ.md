@@ -8,5 +8,5 @@
 * [[Getting attributes for IoT LAB nodes]]
 * [[Verify the GPS signal on a8-node]]
 * [Compute distance between mobile and fixed nodes](Distance-mobile-fixed-nodes)
-* [[Using M3 open node stand alone]]
+* [[Using M3 open node standalone]]
 * [Limit nodes connectivity for multi-hop topology](Limit-nodes-connectivity)
