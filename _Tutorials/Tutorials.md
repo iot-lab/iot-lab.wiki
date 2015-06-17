@@ -13,5 +13,5 @@ Tutorials and documented or educational projects related to IoT-LAB are listed b
 * [[Running the Smart Tiles Demo]]
 * [[Tutorial about RIOT Operating System for IOT LAB M3 nodes]]
 * [3D Turtlebot trajectory view](https://github.com/iot-lab/iot-lab/blob/master/gazebo-view/README.md)
-* [[Using M3 open node stand-alone]]
+* [[Using M3 open node standalone]]
 
