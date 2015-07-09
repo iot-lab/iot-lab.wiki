@@ -1,4 +1,4 @@
-### Mobile node architecture description
+## Mobile node architecture description
 
 IoT-LAB testbed offers some mobile nodes. They move on the ground in the space that contains the fixed nodes.
 The user interaction with the mobile open-node is similar to that of a fixed node. The use of a mobile node is explained in the tutorial [Submit an experiment with a mobile M3 nodes using the web portal](https://www.iot-lab.info/tutorials/submit-an-experiment-with-a-mobile-m3-nodes-using-the-web-portal/).
@@ -16,7 +16,7 @@ it controls the physical robot using [ROS](http://www.ros.org/). The IoT-LAB nod
 
 [[/Images/turtlebot2-archi.png |IoT-LAB Turtlebot2 Architecture]]
 
-### Mobile node behaviour
+## Mobile node behaviour
 
 The behaviour of the mobile node is predefined. The mobile node can be booked only if it is docked, and it un-docks as soon as it is booked.  When booked, the mobile node moves along a predefined circuit trajectory, as chosen on the configuration panel.  The circuit is repeated as many times as needed to cover the duration of the experiment. 
 
@@ -28,15 +28,16 @@ The mobile node behaviour is illustrated below by a state-chart.
 
 [[/Images/turtlebot2-behavior.png |IoT-LAB mobile node behaviour]]
 
-### Monitoring
+## Monitoring
 
 To be implemented
 
-### Predefined trajectories on each site
+## Predefined trajectories on each site
 
 Currently there is only one mobile node per site, it is planned to add more mobile nodes. Configuration for  mobile nodes in  Grenoble, Lille and Strasbourg are different. Each site provides complementary testbed with different node types, topologies and environments. Each mobile has a dedicated docking station and various predefined circuit trajectories. The 2D information trajectories are detailed below.
 
-#### Grenoble
+### Grenoble
+#### Circuits
 
 In Grenoble, two mobile nodes `m3-381` and `m3-382`, located in corridor J, can follow seven circuits:
   * **Jhall_w**: first half (west) of the J corridor (loop between p1 to p2)
@@ -54,10 +55,10 @@ A [movie](https://www.youtube.com/watch?v=4uqjI89k81E) illustrates the use of mo
 
 [[/Images/turtlebot2-corridor.png |The mobile node in Grenoble J corridor]]
 
-#### Strasbourg
-### Photos
+### Strasbourg
+#### Photos
 [[/Images/turtlebot2-strasbourg.jpg |The mobile nodes in Strasbourg]]
-### Circuits
+#### Circuits
 
 **Line1**
 
@@ -75,12 +76,12 @@ A [movie](https://www.youtube.com/watch?v=4uqjI89k81E) illustrates the use of mo
 
 [[/Images/robot_circuits/strasbourg_triangle.png |Strasbourg triangle circuit]]
 
-#### Lille
+### Lille
 
-### Photos
+#### Photos
 Comming soon.
 
-### Circuits
+#### Circuits
 
 **Circuit1**
 
