@@ -4,7 +4,7 @@ RIOT support for WSN430 and M3 nodes is provided directly by the RIOT project on
 
 Node type    |  Sources
 -----------     |  ----------
- M3             |  [RIOT/boards/iot-lab_M3](/RIOT-OS/RIOT/tree/master/boards/iot-lab_M3)
+ M3             |  [RIOT/boards/iotlab-m3](/RIOT-OS/RIOT/tree/master/boards/iotlab-m3)
  WSN430     |  [RIOT/boards/wsn430 (1.3b)](/RIOT-OS/RIOT/tree/master/boards/wsn430-v1_3b), [RIOT/boards/wsn430 (1.4)](/RIOT-OS/RIOT/tree/master/boards/wsn430-v1_4)
 
 
