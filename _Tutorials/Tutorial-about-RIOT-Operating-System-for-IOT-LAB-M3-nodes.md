@@ -57,11 +57,11 @@ The first example we consider is provided with RIOT repository: RIOT/examples/de
 **Compile the example** 
 To compile this example: 
 ```
-[PATH to RIOT]/RIOT/examples/default$BOARD=iot-lab_M3 make all
+[PATH to RIOT]/RIOT/examples/default$BOARD=iotlab-m3 make all
 ```
 The generated ".elf" file is: 
 ```
-[PATH to RIOT]/RIOT/examples/default/bin/iot-lab_M3/default.elf
+[PATH to RIOT]/RIOT/examples/default/bin/iotlab-m3/default.elf
 ```
 **Launch the experiment**
 
@@ -175,7 +175,7 @@ RIOT provides an implementation of the RPL routing protocol. An example is also 
 
 This will generate an `.elf` file:
 ```
-[PATH TO RIOT]/examples/rpl_udp/bin/iot-lab_M3/rpl_udp.elf
+[PATH TO RIOT]/examples/rpl_udp/bin/iotlab-m3/rpl_udp.elf
 ```
 * We now submit an experiment using M3 IoT-LAB nodes and flash nodes with the generated firmware.
 * In RPL, two types of nodes are used: simple router nodes and root nodes (the root of the DAG). We can initialize node type by typing:
