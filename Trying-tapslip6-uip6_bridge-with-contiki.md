@@ -14,6 +14,8 @@ Compilation
 
 * `tapslip6.c`
     * Allow baudrate 500000
+    * Switch from 'ifconfig' to 'ip', issues with some commands
+        * It forced to put addresses and put interfaces up manualy
 
 Running
 -------
@@ -27,31 +29,46 @@ Flash firmware
 
 THEN run tapslip6
 
-    ./tapslip6 -s /dev/ttyA8_M3 -B 500000 -p aaaa::/64 -v
+    root@node-a8-1:~/A8/tapslip# ./tapslip6 -s /dev/ttyA8_M3 -B 500000 -p aaaa::/64 -vvv
     slip started on ``/dev/ttyA8_M3''
     opening: tap0
     opened device ``/dev/tap0''
     Setting sniffer mode to 0.
-    *** Gateway's MAC address: 02:00:00:00:00:00:a4:61
-    ifconfig tap0 down
-    ifconfig tap0 hw ether 02:00:00:00:a4:61
-    ifconfig tap0 inet6 up                           # ERRORS
-    ifconfig: bad address 'inet6'                    # ERRORS
-    ifconfig tap0 inet6 add aaaa::200:0:0:a461/64    # ERRORS - should change this
-    ifconfig: bad address 'inet6'
+    *** Gateway's MAC address: 02:00:00:00:00:00:b5:64
+    ip link set dev tap0 down
+    ip link set dev tap0 addr 02:00:00:00:b5:64
+    ip link set dev tap0 up
+    ip addr add aaaa::200:0:0:b564/64 dev tap0
     sysctl -w net.ipv6.conf.all.forwarding=1
     net.ipv6.conf.all.forwarding = 1
-    ifconfig tap0
+    ip addr show tap0
 
-    tap0      Link encap:Ethernet  HWaddr 02:00:00:00:A4:61  
-          BROADCAST MULTICAST  MTU:1500  Metric:1
-          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
-          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
-          collisions:0 txqueuelen:500 
-          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
-
+    13: tap0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 500
+        link/ether 02:00:00:00:b5:64 brd ff:ff:ff:ff:ff:ff
+        inet6 aaaa::200:0:0:b564/64 scope global tentative 
+           valid_lft forever preferred_lft forever
+        inet6 fe80::ff:fe00:b564/64 scope link tentative 
+           valid_lft forever preferred_lft forever
     Sending our MAC.
+    Writing to serial  len: 90
+    Writing to serial  len: 90
+    Writing to serial  len: 130
+    Writing to serial  len: 78
 
 
-IP address setup
-    ip addr add aaaa::
+Testing
+-------
+
+    ping6 aaaa::200:0:0:a461
+    PING aaaa::200:0:0:a461 (aaaa::200:0:0:a461): 56 data bytes
+    64 bytes from aaaa::200:0:0:a461: seq=0 ttl=64 time=112.426 ms
+    64 bytes from aaaa::200:0:0:a461: seq=1 ttl=64 time=103.485 ms
+    64 bytes from aaaa::200:0:0:a461: seq=2 ttl=64 time=111.298 ms
+    64 bytes from aaaa::200:0:0:a461: seq=3 ttl=64 time=110.352 ms
+
+
+Improvements
+------------
+
+* Find why there is this "200:" in the ip address, is that a problem?
+* Use this with wireshark on the side to check compression, for the moment there is None
