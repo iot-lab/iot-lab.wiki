@@ -1,3 +1,9 @@
+Code is on 'contiki/uip6_bridge_iotlab' branch.
+I may rebase it.
+
+https://github.com/iot-lab/contiki/tree/uip6_bridge_iotlab/tools/iotlab
+
+
 Compilation
 -----------
 
