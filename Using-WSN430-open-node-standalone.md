@@ -10,7 +10,7 @@ sudo usermod -a -G dialout $USER
 ```
 
 3 - Plug the WSN430 node and [MSP430-JTAG-TINY-V2](https://www.olimex.com/Products/MSP430/JTAG/MSP430-JTAG-TINY-V2/) on your PC
-*  For hardware connections see [openwsn](https://openwsn.atlassian.net/wiki/plugins/gliffy/viewer.action?inline=false&pageId=688171&attachmentId=33980429&name=wsn430_connections&lastPage=%2Fpages%2Fviewpage.action%3FpageId%3D688171)
+*  For hardware connections see [openwsn](https://openwsn.atlassian.net/wiki/pages/viewpage.action?pageId=688171#WSN430-ConnecttheHardware)
 * Plug the jtag on your PC through USB lines then you can see 1 Linux usb port :
     ```/dev/ttyACM0``` for jtag programming
 
