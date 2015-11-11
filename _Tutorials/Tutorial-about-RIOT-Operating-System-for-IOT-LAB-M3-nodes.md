@@ -252,6 +252,9 @@ Foren6 performs its analysis either on pcap files or 'snif' real-time streams. W
 	Notice that some nodes are not yet connected to the tree. 
 
 
+# More Information
+* [Tutorial: RIOT and Multi Hop Routing with RPL](https://github.com/RIOT-OS/RIOT/wiki/Tutorial%3A-RIOT-and-Multi-Hop-Routing-with-RPL)
+
 # References
 
 This tutorial is based on the materials on the following links:
@@ -272,39 +275,3 @@ This tutorial is based on the materials on the following links:
 (http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
 
 * [Using Foren6 for IoT-LAB Experiment] (https://github.com/iot-lab/iot-lab/wiki/Using-Foren6-to-diagnose-in-realtime-your-6LoWPAN-experiment)
-
------
-
-### Fix RPL Compilation ###
-
-Note: as of 16 january 2015, compilation may block, Gaëtan Harter proposed the following change in
-the file `examples/rpl_udp/Makefile`:
-
-```
-harter@devgrenoble:~/iot-lab/parts/RIOT/examples/rpl_udp$ git diff
-diff --git a/examples/rpl_udp/Makefile b/examples/rpl_udp/Makefile
-index 2ab05c8..b24478b 100644
---- a/examples/rpl_udp/Makefile
-+++ b/examples/rpl_udp/Makefile
-@@ -27,13 +27,13 @@ CFLAGS += -DDEVELHELP
-# Change this to 0 show compiler invocation lines by default:
-QUIET ?= 1
-
--# get rid of the mandatory RPL warning
--ifeq ($(shell $(CC) -Wno-cpp -E - 2>/dev/null >/dev/null dev/null ; echo $$?),0)
--       ifeq ($(shell LANG=C $(CC) -Wno-cpp -E - 2>&1 1>/dev/null dev/null | grep warning: | grep -- -Wno-cpp),)
--               CFLAGS += -Wno-cpp
--       endif
--endif
--
-+#     # get rid of the mandatory RPL warning
-+#     ifeq ($(shell $(CC) -Wno-cpp -E - 2>/dev/null >/dev/null dev/null ; echo $$?),0)
-+#      ifeq ($(shell LANG=C $(CC) -Wno-cpp -E - 2>&1 1>/dev/null dev/null | grep warning: | grep -- -Wno-cpp),)
-+#              CFLAGS += -Wno-cpp
-+#      endif
-+#     endif
-+
-BOARD_INSUFFICIENT_RAM := chronos msb-430h redbee-econotag telosb wsn430-v1_3b wsn430-v1_4 z1 samr21-xpro
-
-# arduino-mega2560: time.h missing from avr-libc
-```
