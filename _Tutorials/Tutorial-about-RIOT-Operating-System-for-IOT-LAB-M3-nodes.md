@@ -126,7 +126,6 @@ Iface  4   HWaddr: 7c:2a  Channel: 26  NID: 0x23  TX-Power: 0dBm  State: IDLE CS
 
 ```
 > txtsnd 4 7c:2a Hello!!
-
 ```
 ```
 > PKTDUMP: data received:
@@ -137,7 +136,6 @@ if_pid: 4  rssi: 44  lqi: 192
 src_l2addr: 9d:12
 dst_l2addr: 7c:2a
 ~~ PKT    -  2 snips, total size:  19 byte
-
 ```
 * Notice that we can access serial port directly from the local computer: 
 ```
