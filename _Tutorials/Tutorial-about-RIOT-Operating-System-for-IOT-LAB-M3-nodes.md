@@ -189,7 +189,6 @@ by issueing `ifconfig`.
 > rpl
 instance table:  [X]
 parent table:    [X]     [ ]     [ ]
-
 instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
  dodag [dead:beef::1 | R: 512 | OP: Router | CL: 0s | TR(I=[8,20], k=10, c=1, TC=lus, TI=lus)]
          parent [addr: fe80::3432:4833:46d4:7c2a | rank: 256 | lifetime: 94s]
@@ -200,7 +199,6 @@ instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
 > rpl
 instance table:  [X]
 parent table:    [ ]     [ ]     [ ]
-
 instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
  dodag [dead:beef::1 | R: 256 | OP: Router | CL: 0s | TR(I=[8,20], k=10, c=2, TC=lus, TI=lus)]
 
