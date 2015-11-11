@@ -213,6 +213,8 @@ dead:beef::3432:4833:46d5:9d12   0x0000 H fe80::3432:4833:46d5:9d12   0x0001 115
 dead:beef::3432:4833:46d4:8e2a   0x0000 H fe80::3432:4833:46d4:8e2a   0x0001 118.6036067
 ```
 
+* The reachability to any of the destinations reported by `fibroute` can be verified by using the `ping6` command. Type `ping6` to get more help about.
+
 # Use Foren6 to visualize the network
 At this part, we explain how to use the Foren6 tool to analyse the network.
 [Foren6](http://cetic.github.io/foren6/) is non-intrusive 6LowPan network analysis tool provided by the Belgian research center CETIC. Foren6 uses sniffers to capture 6LoWPAN traffic and renders the network state in a graphical user interface. 
