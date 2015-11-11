@@ -158,13 +158,14 @@ RIOT provides an implementation of the RPL routing protocol. An example is also 
 
 This will generate an `.elf` file:
 ```
-[PATH TO RIOT]/examples/gnrc_networking/bin/iotlab-m3/rpl_udp.elf
+[PATH TO RIOT]/examples/gnrc_networking/bin/iotlab-m3/gnrc_networking.elf
 ```
 * We now submit an experiment using M3 IoT-LAB nodes and flash nodes with the generated firmware.
 * In RPL, two types of nodes are used: simple router nodes and root nodes (the root of the DAG). To initialize RPL, type for all nodes `rpl init 7`. `7` is the interface id and can be looked up
 by issueing `ifconfig`.
  
-    * 	```
+    * 	initialize rpl
+        ```
 	rpl init 7
 	> rpl init 7
 	successfully initialized RPL on interface 7
