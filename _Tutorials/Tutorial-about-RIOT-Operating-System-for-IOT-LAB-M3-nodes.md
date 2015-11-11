@@ -185,6 +185,7 @@ by issueing `ifconfig`.
 `1` is the RPL instance id and `dead:beef::1` (the configured global IPv6 address) is the DODAG id
 
 * To show the dodag at any node, we can use the `rpl` command:
+
 ```
 > rpl
 instance table:  [X]
@@ -193,7 +194,9 @@ instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
  dodag [dead:beef::1 | R: 512 | OP: Router | CL: 0s | TR(I=[8,20], k=10, c=1, TC=lus, TI=lus)]
          parent [addr: fe80::3432:4833:46d4:7c2a | rank: 256 | lifetime: 94s]
 ```
+
 * At node 1 (the root), this command returns:
+
 ```
 > rpl
 instance table:  [X]
