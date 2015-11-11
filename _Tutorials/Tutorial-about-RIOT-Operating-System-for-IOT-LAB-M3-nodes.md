@@ -211,7 +211,7 @@ dead:beef::3432:4833:46d5:9d12   0x0000 H fe80::3432:4833:46d5:9d12   0x0001 115
 dead:beef::3432:4833:46d4:8e2a   0x0000 H fe80::3432:4833:46d4:8e2a   0x0001 118.6036067
 ```
 
-* The reachability to any of the destinations reported by `fibroute` can be verified by using the `ping6` command. Type `ping6` to get more help about.
+* The reachability to any of the destinations reported by `fibroute` can be verified by using the `ping6` command. Type `ping6` for more help.
 
 # Use Foren6 to visualize the network
 At this part, we explain how to use the Foren6 tool to analyse the network.
