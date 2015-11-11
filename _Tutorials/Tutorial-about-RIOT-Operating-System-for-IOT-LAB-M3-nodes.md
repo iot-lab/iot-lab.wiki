@@ -174,11 +174,11 @@ by issueing `ifconfig`.
         success: added dead:beef::1/64 to interface 7
 	```
     * now the DODAG can be built by typing the following at the same node:
-        ```
+	```
         rpl root 1 dead:beef::1
         > rpl root 1 dead:beef::1
         successfully added a new RPL DODAG
-        ```
+	```
 `1` is the RPL instance id and `dead:beef::1` (the configured global IPv6 address) is the DODAG id
 
 * To show the dodag at any node, we can use the `rpl` command:
