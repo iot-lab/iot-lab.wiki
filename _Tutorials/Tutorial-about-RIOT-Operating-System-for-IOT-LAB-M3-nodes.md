@@ -108,51 +108,35 @@ l3g4200d_init        Initializes the l3g4200d sensor driver.
 l3g4200d_read        Prints data from the l3g4200d sensor.
 lsm303dlhc_init      Initializes the lsm303dlhc sensor driver.
 lsm303dlhc_read      Prints data from the lsm303dlhc sensor.
-addr                 Gets or sets the address for the transceiver
-eui64                Gets or sets the EUI-64 for the transceiver
-chan                 Gets or sets the channel for the transceiver
-txtsnd               Sends a text message to a given node via the transceiver
-pan                  Gets or sets the pan id for the transceiver
-monitor              Enables or disables address checking for the transceiver
+ifconfig             Configure network interfaces
+txtsnd               send raw data
+
 ````
-* For instance, type addr to get the default address of the device:
+* For instance, to get the mac address (HWaddr) of a node type `ifconfig`:
 ```
-addr
-> addr
-[transceiver] got address: 65535
+ifconfig
+> ifconfig
+Iface  4   HWaddr: 7c:2a  Channel: 26  NID: 0x23  TX-Power: 0dBm  State: IDLE CSMA Retries: 4
+           Long HWaddr: 36:32:48:33:46:d4:7c:2a
+           AUTOACK  CSMA
+           Source address length: 2
 
 ```
-* Type `addr some-value` to set the address to `some-value`, for instance choose 12 and 34 for the devices selected above:
-```
-addr 12
-> addr 12
-[transceiver] trying to set address 12
-[transceiver] got address: 12
-```
-```
-addr 34
-> addr 34
-[transceiver] trying to set address 34
-[transceiver] got address: 34
+* Now, we can perform link layer send/receive between the two nodes, on node 12, use `txtsnd` command to send a packet with "Hello!!" payload to node 34. Node 34 receives the packet and reports some information like the packet source etc. 
 
 ```
-* Now, we can perform send/receive between the two nodes, on node 12, use `txtsnd` command to send a packet with "Hello!!" payload to node 34. Node 34 receives the packet and reports some information like the packet source etc. 
-
-```
-> txtsnd 34 "Hello!!"
-[transceiver] Sending packet of length 8 to 34: Hello!!
-[transceiver] Packet sent: 18
+> txtsnd 4 7c:2a Hello!!
 
 ```
 ```
-> Got radio packet:
-	Length:	19
-	Src:	0
-	Dst:	34
-	LQI:	178
-	RSSI:	0
-Payload Length:8
-Payload:Hello!!
+> PKTDUMP: data received:
+~~ SNIP  0 - size:   7 byte, type: NETTYPE_UNDEF (0)
+000000 48 65 6c 6c 6f 21 21
+~~ SNIP  1 - size:  12 byte, type: NETTYPE_NETIF (-1)
+if_pid: 4  rssi: 44  lqi: 192
+src_l2addr: 9d:12
+dst_l2addr: 7c:2a
+~~ PKT    -  2 snips, total size:  19 byte
 
 ```
 * Notice that we can access serial port directly from the local computer: 
@@ -166,76 +150,67 @@ nc localhost 2001
 
 ## RPL example on RIOT
 [RPL] (https://tools.ietf.org/html/rfc6550) is an IPv6 Routing Protocol for Low-Power and Lossy Networks. RPL provides a mechanism for multipoint-to-point and point-to-point communications. RPL routing is based on DAG (Directed Acyclic Graph) structures. 
-RIOT provides an implementation of the RPL routing protocol. An example is also provided in the `examples/rpl_udp` folder. In the following, we compile and run this example on M3 IoT-LAB nodes.
+RIOT provides an implementation of the RPL routing protocol. An example is also provided in the `examples/gnrc_networking` folder. In the following, we compile and run this example on M3 IoT-LAB nodes.
 * Compile the example:
 ```
-[PATH TO RIOT]/examples/rpl_udp/$BOARD=iot-lab_M3 make all
+[PATH TO RIOT]/examples/gnrc_networking/$BOARD=iot-lab_M3 make all
 ```
-(Note: as of 16 january 2015, compilation may block, see [section below](#fix-rpl-compilation) for a fix)
 
 This will generate an `.elf` file:
 ```
-[PATH TO RIOT]/examples/rpl_udp/bin/iotlab-m3/rpl_udp.elf
+[PATH TO RIOT]/examples/gnrc_networking/bin/iotlab-m3/rpl_udp.elf
 ```
 * We now submit an experiment using M3 IoT-LAB nodes and flash nodes with the generated firmware.
-* In RPL, two types of nodes are used: simple router nodes and root nodes (the root of the DAG). We can initialize node type by typing:
+* In RPL, two types of nodes are used: simple router nodes and root nodes (the root of the DAG). To initialize RPL, type for all nodes `rpl init 7`. `7` is the interface id and can be looked up
+by issueing `ifconfig`.
  
-    * on node 2 and 3 type `init n`
+    * 	```
+	rpl init 7
+	> rpl init 7
+	successfully initialized RPL on interface 7
 	```
-	init n
-	> init n
-	INFO: Initialize as routing node on address 20098
-	6LoWPAN and RPL initialized.
-	[at86rf231] channel out of range!
-	Channel set to 10
-	Transport layer initialized
+    * before building the DODAG, choose one node as root and set a global IPv6 address
 	```
-    * on node 1, type `init r` 
+	ifconfig 7 add dead:beef::1
+	> ifconfig 7 add dead:beef::1
+        success: added dead:beef::1/64 to interface 7
 	```
-	init r
-	> init r
-	INFO: Initialize as routing root on address 31833
-	6LoWPAN and RPL initialized.
-	[at86rf231] channel out of range!
-	Channel set to 10
-	Transport layer initialized
-	```
-    * It is advised to start all nodes before running the root node, because the interval for sending root messages increases over time.
-* Nodes start sending RPL messages:
+    * now the DODAG can be built by typing the following at the same node:
+        ```
+        rpl root 1 dead:beef::1
+        > rpl root 1 dead:beef::1
+        successfully added a new RPL DODAG
+        ```
+`1` is the RPL instance id and `dead:beef::1` (the configured global IPv6 address) is the DODAG id
+
+* To show the dodag at any node, we can use the `rpl` command:
 ```
-IPv6 datagram received (next header: 3A) from fe80::ff:fe00:7c59 
-```
-* To show the dodag at any node, we can use the dodag command:
-```
-dodag
----------------------------
-Part of Dodag:
-fe80::ff:fe00:7c59
-my rank: 512
-my preferred parent:
-fe80::ff:fe00:7c59
----------------------------
+> rpl
+instance table:  [X]
+parent table:    [X]     [ ]     [ ]
+
+instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
+ dodag [dead:beef::1 | R: 512 | OP: Router | CL: 0s | TR(I=[8,20], k=10, c=1, TC=lus, TI=lus)]
+         parent [addr: fe80::3432:4833:46d4:7c2a | rank: 256 | lifetime: 94s]
+
 ```
 * At node 1 (the root), this command returns:
 ```
-dodag
----------------------------
-Part of Dodag:
-fe80::ff:fe00:7c59
-my rank: 256
----------------------------
+> rpl
+instance table:  [X]
+parent table:    [ ]     [ ]     [ ]
+
+instance [1 | mop: 2 | ocp: 0 | mhri: 256 | mri 0]
+ dodag [dead:beef::1 | R: 256 | OP: Router | CL: 0s | TR(I=[8,20], k=10, c=2, TC=lus, TI=lus)]
+
 ```
-* Show the routing table, at the root for instance:
+* Show the forwarding information base (fib) table, at the root for instance:
 ```
-route
---------------------------------------------------------------------
-Routing table
- #    target              next hop            lifetime
---------------------------------------------------------------------
- 000: fe80::ff:fe00:4e82  fe80::ff:fe00:4e82  321
- 001: fe80::ff:fe00:748c  fe80::ff:fe00:4e82  306
---------------------------------------------------------------------
- 2 routing table entries
+fibroute
+> fibroute
+Destination                      Flags    Next Hop                    Flags  Expires          Interface
+dead:beef::3432:4833:46d5:9d12   0x0000 H fe80::3432:4833:46d5:9d12   0x0001 115.6041227
+dead:beef::3432:4833:46d4:8e2a   0x0000 H fe80::3432:4833:46d4:8e2a   0x0001 118.6036067
 ```
 
 # Use Foren6 to visualize the network
