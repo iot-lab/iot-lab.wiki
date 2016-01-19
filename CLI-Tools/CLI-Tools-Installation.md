@@ -4,18 +4,20 @@ The CLI tools come as an installable python package and require module ``python-
 
 The following commands show the complete install procedure for Ubuntu and Fedora.
 
+Find the last release of CLI tools : https://github.com/iot-lab/cli-tools/releases
+
 Ubuntu:
 ```
  sudo apt-get install python-setuptools
- wget -qO - https://github.com/iot-lab/cli-tools/archive/1.6.0.tar.gz | tar xz
- cd cli-tools-1.6.0 && sudo python setup.py install
+ wget -qO - https://github.com/iot-lab/cli-tools/archive/[release_version].tar.gz | tar xz
+ cd cli-tools-[release_version] && sudo python setup.py install
 ```
 
 Fedora:
 ```
  yum install python-setuptools
- wget -qO - https://github.com/iot-lab/cli-tools/archive/1.6.0.tar.gz | tar xz
- cd cli-tools-1.6.0 && sudo python setup.py install
+ wget -qO - https://github.com/iot-lab/cli-tools/archive/[release_version].tar.gz | tar xz
+ cd cli-tools-[release_version] && sudo python setup.py install
 ```
 
 Note: CLI tools is compatible with python2 and python3.
