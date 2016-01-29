@@ -15,4 +15,4 @@ Below is a "map" of all GRE M3 nodes.
         179 ---- 203  205 204  290 - 295  296 - 300  301 ---- 358
 ```
 
-See also: [[Getting precise 3D coordinates for IoT-LAB nodes]] 
+See also: [[Getting-attributes-for-IoT-LAB-nodes]] 
