@@ -5,7 +5,7 @@ IoT-LAB also provides the possibility to launch experiments on other type of nod
 For the moment, custom nodes are available in [Saclay site](https://www.iot-lab.info/deployment/saclay/):
  * [Atmel SAM R21 node](Hardware-SAMR21-node) based on an Atmel SAM R21 Xplained Pro (Atmel Cortex M0).
 
-## Examples of commands to list custom nodes
+### List custom nodes using cli-tools
 
 IoT-LAB cli tools can already list and interact with custom nodes.
 
@@ -17,7 +17,34 @@ experiment-cli --jmespath="items[?starts_with(@.archi, 'custom:')]" info -l
 <pre>
 experiment-cli --jp="items[?contains(@.archi, 'samr21')]" info -l --site saclay
 </pre>
-3. Submit an experiment on 6 custom SAMR21 nodes in Saclay site:
+
+### Submit an experiment on custom nodes
+
+After choosing the nodes, submit an experiment, as you would on m3/a8 nodes.
+
+#### On the webportal ####
+
+Just click in the "custom" field or use "custom:..." type.
+
+#### Cli-Tools  ####
+
+Manual selection
+
 <pre>
 experiment-cli submit -d 60 -l saclay,custom,1-6,&lt;firmware.elf&gt;
 </pre>
+
+Property selection
+<pre>
+experiment-cli submit -d 60 -l 6,archi=custom:samr21:at86rf233+site=saclay,&lt;firmware.elf&gt;
+</pre>
+
+#### Access ####
+The nodes serial link will then be accessible on ssh frontends with
+
+<pre>
+nc custom-&lt;id&gt;.&lt;site&gt;.iot-lab.info 20000
+# or
+nc custom-&lt;id&gt; 20000
+</pre>
+
