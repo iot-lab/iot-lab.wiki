@@ -2,7 +2,7 @@ The SAMR21 open node is based on an [Atmel SAM R21 Xplained Pro evaluation kit](
 
 <div style="text-align:center"><img src="http://www.atmel.com/Images/SAM_R21_Xplained_Pro_angled_view.jpg"/></div>
 
-The SAMR21 Open Node can reset, debug and program the ARM Cortex M0 through the embedded debugger (EDBG) connected to the gateway USB port. This component also allows a UART connection to the M0.
+The SAMR21 Open Node can reset, debug and program the ARM Cortex M0 through the embedded debugger (EDBG) connected to the gateway USB port. This component also allows a UART connection to the M0. The serial connection baudrate is configured at **115200 bauds**.
 The input power source is configured through the power management. 
 
 ## Schematics and Datasheets
