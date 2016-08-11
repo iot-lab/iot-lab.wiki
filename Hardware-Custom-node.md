@@ -19,5 +19,5 @@ experiment-cli --jp="items[?contains(@.archi, 'samr21')]" info -l --site saclay
 </pre>
 3. Submit an experiment on 6 custom SAMR21 nodes in Saclay site:
 <pre>
-experiment-cli submit -d 60 -l saclay,custom,1-6,<firmware.elf>
+experiment-cli submit -d 60 -l saclay,custom,1-6,&lt;firmware.elf&gt;
 </pre>
