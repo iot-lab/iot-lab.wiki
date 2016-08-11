@@ -6,8 +6,8 @@ Open nodes come in 4 different flavours:
  * [A8 node](Hardware_A8-node) based on TI SITARA AM3505 (Arm Cortex A8); these are Linux nodes.
  * [Robots](Turtlebot2-mobile-node)
 
-IoT-LAB also provides the possibility to launch experiments on other type of nodes hosted in a gateway. Those custom nodes are based on hardware configuration available in the market. For the moment, custom nodes are available in [Saclay site](https://www.iot-lab.info/deployment/saclay/):
- * [Atmel SAM R21 node](Hardware-SAMR21-node) based on an Atmel SAM R21 Xplained Pro evaluation board (Atmel Cortex M0).
+IoT-LAB also provides the possibility to launch experiments on other type of nodes hosted in a gateway. For the moment, custom nodes are available in [Saclay site](https://www.iot-lab.info/deployment/saclay/):
+ * [Atmel SAM R21 node](Hardware-SAMR21-node) based on an Atmel SAM R21 Xplained Pro (Atmel Cortex M0).
 
 There are two generations of gateways: 
  * [Senslab gateway](Hardware_Senslab-gateway): operates WSN430 open node 
