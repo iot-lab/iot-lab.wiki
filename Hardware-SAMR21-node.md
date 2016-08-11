@@ -10,6 +10,7 @@ The input power source is configured through the power management.
 In details, the main hardware components  contained in the node are :
   * [ATSAMR21G18A](http://www.atmel.com/Images/Atmel-42223%E2%80%93SAM-R21_Datasheet.pdf) (48 MHz, 32bits, 32kB RAM, 256kB flash)
   * Radio interface 2.4 GHz [AT86RF233](http://www.atmel.com/images/Atmel-8351-MCU_Wireless-AT86RF233_Datasheet.pdf)
+  * One on-board LED (orange)
 
 ## Extensions with sensors
 
@@ -18,7 +19,6 @@ Some nodes in **Saclay site (custom-1 to custom-5)** are equipped with [Atmel I/
   * a Temperature sensor [Atmel AT30TSE758](http://www.atmel.com/Images/Atmel-8751-DTS-AT30TSE752-754-758-Datasheet.pdf)
   * an extra LED (orange)
   * a microSD Card Connector
-  * One on-board LED LEDs (orange)
 
 
 
