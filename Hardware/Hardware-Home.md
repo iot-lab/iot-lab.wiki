@@ -5,6 +5,7 @@ Open nodes come in 4 different flavours:
  * [M3 node](Hardware_M3-node) based on STM32F103REY (Arm Cortex M3)
  * [A8 node](Hardware_A8-node) based on TI SITARA AM3505 (Arm Cortex A8); these are Linux nodes.
  * [Robots](Turtlebot2-mobile-node)
+ * [Custom nodes](Hardware_custom-node)
 
 IoT-LAB also provides the possibility to launch experiments on other type of nodes hosted in a gateway. For the moment, custom nodes are available in [Saclay site](https://www.iot-lab.info/deployment/saclay/):
  * [Atmel SAM R21 node](Hardware-SAMR21-node) based on an Atmel SAM R21 Xplained Pro (Atmel Cortex M0).
