@@ -7,9 +7,6 @@ Open nodes come in 4 different flavours:
  * [Robots](Turtlebot2-mobile-node)
  * [Custom nodes](Hardware_custom-node)
 
-IoT-LAB also provides the possibility to launch experiments on other type of nodes hosted in a gateway. For the moment, custom nodes are available in [Saclay site](https://www.iot-lab.info/deployment/saclay/):
- * [Atmel SAM R21 node](Hardware-SAMR21-node) based on an Atmel SAM R21 Xplained Pro (Atmel Cortex M0).
-
 There are two generations of gateways: 
  * [Senslab gateway](Hardware_Senslab-gateway): operates WSN430 open node 
  * [Iotlab gateway](Hardware_Iotlab-gateway): operates M3 and A8 open node 
