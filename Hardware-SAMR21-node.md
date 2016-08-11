@@ -6,7 +6,7 @@ The SAMR21 Open Node can reset, debug and program the ARM Cortex M0 through the 
 
 ## IoT-LAB special configuration
 
-The serial connection baudrate is configured at **115200 bauds**.
+The serial connection baudrate should be configured at **115200 bauds** in the firmware.
 
 ## Schematics and Datasheets
 
