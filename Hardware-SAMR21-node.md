@@ -20,5 +20,9 @@ Some nodes in **Saclay site (custom-1 to custom-5)** are equipped with [Atmel I/
   * an extra LED (orange)
   * a microSD Card Connector
 
+## Example firmware
+
+IoT-LAB provides an [example firmware](https://raw.githubusercontent.com/wiki/iot-lab/iot-lab/firmwares/custom/samr21-default.elf) that can be tested on SAMR21 board.
+This firmware is based on [RIOT-OS default example](https://github.com/RIOT-OS/RIOT/tree/master/examples/default).
 
 
