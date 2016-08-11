@@ -2,9 +2,11 @@ The SAMR21 open node is based on an [Atmel SAM R21 Xplained Pro evaluation kit](
 
 <div style="text-align:center"><img src="http://www.atmel.com/Images/SAM_R21_Xplained_Pro_angled_view.jpg"/></div>
 
-The SAMR21 Open Node can reset, debug and program the ARM Cortex M0 through the embedded debugger (EDBG) connected to the gateway USB port. This component also allows a UART connection to the M0.
+The SAMR21 Open Node can reset, debug and program the ARM Cortex M0 through the embedded debugger (EDBG) connected to the gateway USB port. This component also allows a UART connection to the M0. The input power source is configured through the power management.
+
+## IoT-LAB special configuration
+
 The serial connection baudrate is configured at **115200 bauds**.
-The input power source is configured through the power management. 
 
 ## Schematics and Datasheets
 
@@ -24,7 +26,7 @@ Some nodes in **Saclay site (custom-1 to custom-5)** are equipped with [Atmel I/
 ## Example firmware
 
 IoT-LAB provides an [example firmware](https://raw.githubusercontent.com/wiki/iot-lab/iot-lab/firmwares/custom/samr21-default.elf) that can be tested on SAMR21 board.
-This firmware is based on [RIOT-OS default example](https://github.com/RIOT-OS/RIOT/tree/master/examples/default). It uses the [saul](http://doc.riot-os.org/group__drivers__saul.html) automatic device driver access and can interact with the I/O1 Xplained extension (only temperature sensor and LED are supported for the moment).
+This firmware is based on [RIOT-OS default example](https://github.com/RIOT-OS/RIOT/tree/master/examples/default). It uses the [saul](http://doc.riot-os.org/group__drivers__saul.html) automatic device initialization and can interact with the I/O1 Xplained extension (only temperature sensor and LED are supported for the moment).
 Example of RIOT shell commands:
 <pre>
 % list available commands
