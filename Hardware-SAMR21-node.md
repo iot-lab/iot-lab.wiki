@@ -24,7 +24,7 @@ Some nodes in **Saclay site (custom-1 to custom-5)** are equipped with [Atmel I/
 ## Example firmware
 
 IoT-LAB provides an [example firmware](https://raw.githubusercontent.com/wiki/iot-lab/iot-lab/firmwares/custom/samr21-default.elf) that can be tested on SAMR21 board.
-This firmware is based on [RIOT-OS default example](https://github.com/RIOT-OS/RIOT/tree/master/examples/default). It uses the [saul](http://doc.riot-os.org/group__drivers__saul.html) automatic device driver access and can interact with I/O1 Xplained extension (only temperature sensor and LED are supported for the moment).
+This firmware is based on [RIOT-OS default example](https://github.com/RIOT-OS/RIOT/tree/master/examples/default). It uses the [saul](http://doc.riot-os.org/group__drivers__saul.html) automatic device driver access and can interact with the I/O1 Xplained extension (only temperature sensor and LED are supported for the moment).
 Example of RIOT shell commands:
 <pre>
 % list available commands
