@@ -13,10 +13,6 @@ IoT-LAB cli tools can already list and interact with custom nodes.
 <pre>
 experiment-cli --jmespath="items[?starts_with(@.archi, 'custom:')]" info -l
 </pre>
-2. List all custom nodes available on saclay site:
-<pre>
-experiment-cli --jmespath="items[?starts_with(@.archi, 'custom:')]" info -l --site saclay
-</pre>
 3. List all SAM R21 nodes type available on saclay site:
 <pre>
 experiment-cli --jmespath="items[?contains(@.archi, 'samr21')]" info -l --site saclay
