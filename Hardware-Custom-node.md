@@ -19,5 +19,5 @@ experiment-cli --jmespath="items[?starts_with(@.archi, 'custom:')]" info -l --si
 </pre>
 3. List all SAM R21 nodes type available on saclay site:
 <pre>
-experiment-cli --jmespath="items[?starts_with(@.archi, 'custom:samr21')]" info -l --site saclay
+experiment-cli --jmespath="items[?contains(@.archi, 'samr21')]" info -l --site saclay
 </pre>
