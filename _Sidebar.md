@@ -9,7 +9,8 @@
   * [[M3|Hardware_M3-node]]
   * [[WSN430|Hardware_Wsn430-node]]
   * [[Robots|Turtlebot2-mobile-node]]
-  * [[Atmel SAMR21|Hardware-SAMR21-node]]
+  * Custom nodes
+      * [[Atmel SAMR21|Hardware-SAMR21-node]]
 * [[Software Home]]
   * [[Operating Systems]]
   * [[Open A8 support|Open A8 software support]]
