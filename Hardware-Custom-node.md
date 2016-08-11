@@ -7,7 +7,7 @@ For the moment, custom nodes are available in [Saclay site](https://www.iot-lab.
 
 ## Examples of commands to list custom nodes
 
-IoT-LAB cli tools already provides way to list and interact with custom nodes.
+IoT-LAB cli tools can already list and interact with custom nodes.
 
 1. List all custom nodes available on all sites:
 <pre>
