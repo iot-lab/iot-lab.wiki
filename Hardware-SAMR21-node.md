@@ -8,7 +8,7 @@ The input power source is configured through the power management.
 ## Schematics and Datasheets
 
 In details, the main hardware components  contained in the node are :
-  * [SAMR21G18A](http://www.atmel.com/Images/Atmel-45067-Atmel-SMART-SAM-R21_Brochure.pdf) (48 MHz, 32bits, 32kB RAM, 256kB flash)
+  * [ATSAMR21G18A](http://www.atmel.com/Images/Atmel-42223%E2%80%93SAM-R21_Datasheet.pdf) (48 MHz, 32bits, 32kB RAM, 256kB flash)
   * Radio interface 2.4 GHz [AT86RF233](http://www.atmel.com/images/Atmel-8351-MCU_Wireless-AT86RF233_Datasheet.pdf)
   * Some nodes in Saclay site (custom-1 to custom-5) are equipped with [Atmel I/01 Xplained extension](http://www.atmel.com/images/atmel-42078-io1-xplained-pro_user-guide.pdf):
     * a Light sensor [Vishay TEMT600](http://www.vishay.com/docs/81579/temt6000.pdf)
