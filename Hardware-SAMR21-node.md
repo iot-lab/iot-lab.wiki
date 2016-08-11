@@ -14,10 +14,10 @@ In details, the main hardware components  contained in the node are :
 ## Extensions with sensors
 
 Some nodes in **Saclay site (custom-1 to custom-5)** are equipped with [Atmel I/01 Xplained extension](http://www.atmel.com/images/atmel-42078-io1-xplained-pro_user-guide.pdf). On those nodes, extra sensors are also available:
-    * a Light sensor [Vishay TEMT600](http://www.vishay.com/docs/81579/temt6000.pdf)
-    * a Temperature sensor [Atmel AT30TSE758](http://www.atmel.com/Images/Atmel-8751-DTS-AT30TSE752-754-758-Datasheet.pdf)
-    * an extra LED (orange)
-    * a microSD Card Connector
+  * a Light sensor [Vishay TEMT600](http://www.vishay.com/docs/81579/temt6000.pdf)
+  * a Temperature sensor [Atmel AT30TSE758](http://www.atmel.com/Images/Atmel-8751-DTS-AT30TSE752-754-758-Datasheet.pdf)
+  * an extra LED (orange)
+  * a microSD Card Connector
   * One on-board LED LEDs (orange)
 
 
