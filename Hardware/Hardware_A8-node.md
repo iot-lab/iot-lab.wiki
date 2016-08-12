@@ -23,9 +23,11 @@ As an option, a GPS module can be connected to the main processor. It can be use
     * Tri-axis accelerometer/magnetometer [L3G4200D](http://www.st.com/web/catalog/sense_power/FM89/SC1288/PF250373)
     * Tri-axis gyrometer [LSM303DLHC](http://www.st.com/web/catalog/sense_power/FM89/SC1449/PF251940)
     * A USB device [FTDI2232H](http://www.ftdichip.com/Products/ICs/FT2232H.htm) to control UART and JTAG
-  * A GPS device [MAX-6Q](https://www.u-blox.com/en/product/max-6-series) (option)
   * Three LEDs (green, red, orange)
   * 3,7 V [LIPO battery](http://www.gmbattery.com/Datasheet/LIPO/LIPO-063040.pdf) (600 mAh)
+
+Options
+   * [[A8-GPS|Hardware_A8 GPS]]: A GPS device [MAX-6Q](https://www.u-blox.com/en/product/max-6-series)
 
 The complete schematics is available [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/opena8-schematics.pdf)
 
