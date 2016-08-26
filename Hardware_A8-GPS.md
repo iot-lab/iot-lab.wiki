@@ -8,6 +8,11 @@ Both sites are equipped with an internal repeater GPS
 antenna. The GPS signal reception on each node allows using the GPS clock
 as a precise time synchronization mechanism. 
 
+#### Hardware ####
+
+* The board GPS receiver is the [MAX-6Q](https://www.u-blox.com/en/product/max-6-series)
+* The indoor GPS repeater is [Hanger Re-Radiating Kit - HNRRKIT](https://www.gpsnetworking.com/products/hnrrkit) (Used in Grenoble)
+
 ### Usage for timing ###
 
 The M3 control node and the A8-M3 associated to the A8 open node can read
