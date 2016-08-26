@@ -11,7 +11,7 @@ as a precise time synchronization mechanism.
 #### Hardware ####
 
 * The board GPS receiver is the [MAX-6Q](https://www.u-blox.com/en/product/max-6-series)
-* The indoor GPS repeater is [Hanger Re-Radiating Kit - HNRRKIT](https://www.gpsnetworking.com/products/hnrrkit) (Used in Grenoble)
+* The indoor GPS repeater is the [Hanger Re-Radiating Kit - HNRRKIT](https://www.gpsnetworking.com/products/hnrrkit) (Used in Grenoble)
 
 ### Usage for timing ###
 
