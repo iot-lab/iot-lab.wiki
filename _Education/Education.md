@@ -12,7 +12,7 @@ You are welcome, in this section, to describe the use of IoT-LAB for educational
  * Assess the suitability of ad-hoc networks for different communication needs and scenarios,
  * Evaluate the performance of various communication protocols. 
 
-### UJF Grenoble – MiSCIT, Distributed Algorithms and Network Systems, 2014 ###
+### UJF Grenoble – MiSCIT, Distributed Algorithms and Network Systems, 2014-2017 ###
 
 * The code is available here: [openlab:appli/education/distributed_algorithm](https://github.com/iot-lab/openlab/tree/master/appli/education/distributed_algorithm)
 * The practical course support [ [[/Images/pdf.jpg]] ](http://github.com/iot-lab/iot-lab/wiki/Docs/distributed_algorithms_tp-description.pdf) and [source code](https://github.com/iot-lab/openlab/tree/master/appli/education/distributed_algorithm/subject)
