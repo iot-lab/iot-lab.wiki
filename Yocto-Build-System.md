@@ -21,7 +21,7 @@ BBFILES += "${LAYERDIR}/recipes-*/*/*.bb ${LAYERDIR}/recipes-*/*/*.bbappend"
 
 BBFILE_COLLECTIONS += "iotlab"
 BBFILE_PATTERN_iotlab = "^${LAYERDIR}"
-BBFILE_PRIORITY_iotlab = "6"
+BBFILE_PRIORITY_iotlab = "8"
 ```
 You can note for example that the Bitbake recipes for the layer are appended to **BBFILES** variable, the layer name is appended to **BBFILE_COLLECTIONS** and you define layer priority (allows to choose the layer that takes precedence) in **BBFILE_PRIORITY_iotlab**.
 
