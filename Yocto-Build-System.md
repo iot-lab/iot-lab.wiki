@@ -3,8 +3,10 @@ targeted devices like IoT-LAB gateway or open A8 nodes.
 
 ## Getting Set Up
 
+You must clone the iot-lab-yocto repository and install on your computer the system requirements.
+
 ```
-my_computer$ git clone git@github.com:iot-lab/yocto_hkb.git
+my_computer$ git clone https://github.com/iot-lab/iot-lab-yocto.git
 my_computer$ vi README.md
 ```
 
