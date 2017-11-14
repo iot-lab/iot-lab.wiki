@@ -53,7 +53,9 @@ BBLAYERS_NON_REMOVABLE ?= " \
 
 ## IoT-LAB Layer recipes
 
-Recipes used to append Metadata are called BitBake append files (.bbappend or .bb suffix). You can find all recipes of a layer in directories recipes-*. A bitbake recipe file is a set of instructions from creating one, or more, packages for installation on the target device (eg. ipkg package). For example we have written a bitbake append file (eg. ftdi-utils_1.1.0.bb) for IoT-LAB FTDI tools (ftdi-devices-list and ftdi-eeprom-config). 
+Recipes used to append Metadata are called BitBake append files (.bbappend or .bb suffix). You can find all recipes of a layer in directories recipes-*. A bitbake recipe file is a set of instructions from creating one, or more, packages for installation on the target device (eg. ipkg package). 
+
+For example we have written a bitbake append file (eg. ftdi-utils_1.1.0.bb) for IoT-LAB FTDI tools (ftdi-devices-list and ftdi-eeprom-config). 
 
 ```
 DESCRIPTION = "IOT-LAB ftdi list and configuration"
@@ -124,6 +126,27 @@ Package ftdi-utils-config (1.0.0-r0) is installed on root and has the following 
 /usr/bin/ftdi-eeprom-config
 ```
 
+## Build/Test a package
+
+It's also possible to build packages (eg. ipkg files) and install them for example on A8 nodes with 
+opkg package manager. In this way you can test or install new packages during your IoT-LAB experiment. 
+
+```
+my_computer:~/iot-lab-yocto$ make build-pkg-<recipe_name>
+my_computer:~/iot-lab-yocto$ make build-pkg-ftdi-utils
+....
+ftdi-utils ipk package files should be found here:
+ls build/tmp/deploy/ipk/cortexa8hf-neon/ftdi-utils*
+build/tmp/deploy/ipk/cortexa8hf-neon/ftdi-utils_1.1.0-r0_cortexa8hf-neon.ipk
+build/tmp/deploy/ipk/cortexa8hf-neon/ftdi-utils-config_1.1.0-r0_cortexa8hf-neon.ipk
+build/tmp/deploy/ipk/cortexa8hf-neon/ftdi-utils-dbg_1.1.0-r0_cortexa8hf-neon.ipk
+build/tmp/deploy/ipk/cortexa8hf-neon/ftdi-utils-dev_1.1.0-r0_cortexa8hf-neon.ipk
+build/tmp/deploy/ipk/cortexa8hf-neon/ftdi-utils-list_1.1.0-r0_cortexa8hf-neon.ipk
+
+root@a8-1:~# opkg install ~/A8/<package_name>.ipk
+```
+
+
 ## Customizing Images
 
 You can customize an image by creating a custom image recipe file that defines additional software as part of the image. The easiest way is to use **IMAGE_INSTALL** variable which specify the **packagegroup** to install into an image. View the iotlab-image-open-a8.bb recipe file for the open A8 image generation. (eg. meta-iotlab/recipes-core/images directory)
@@ -161,6 +184,12 @@ RDEPENDS_${PN} += " \
     wpantund \
     "
 ```
+You can note here that:
+ * base-config/flash-scripts-open-a8/... bitbake recipes come from **meta-iotlab** layer
+ * openjdk|jre-8 bitbake recipes come from **meta-java** layer 
+ * nodejs/python-paho-mqtt bibake recipes come from meta-openembedded layer
+
+Indeed you must write your own bitbake recipe in **meta-iotlab** layer only if it doesn't provide by other layers. You should also patch or update version of an existing bitbake recipe if you copy from another layer the recipe in meta-iotlab layer. Indeed the meta-iolab layer priority is greater than other layers. Finally if you don't find a bitbake recipe in **iot-lab-yocto** repository you can search examples on https://layers.openembedded.org/layerindex/branch/krogoth/recipes/   
  
 In the iotlab-image.inc you can view that we inherit of core-image which is the most basic image allowing a device to boot to a Linux. We also use **IMAGE_FEATURES** variable to enable or high-level feature like use openssh server instead of minimal dropbear or activate read_only filesystem and **DISTRO_FEATURES** with ipv6 support. 
 
@@ -188,6 +217,21 @@ IMAGE_INSTALL +="               \
         logrotate               \
 ```
 
+## Build an image
+
+Full build of an image takes ~2h and requires ~15G of disk space.
+
+```
+my_computer:~/iot-lab-yocto$ make iotlab-image-open-a8
+....
+iotlab-image-open-a8 image files should be found here:
+ls build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8*
+build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8-var-som-am35-20171114134746.rootfs.manifest
+build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8-var-som-am35-20171114134746.rootfs.tar.gz
+build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8-var-som-am35.manifest
+build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8-var-som-am35.tar.gz
+```
+
 ## IoT-LAB Layer recipes list (eg. meta-iotlab directory)
 
 * **recipes-bsp**: Anything with links to specific hardware or hardware configuration information
@@ -199,7 +243,7 @@ IMAGE_INSTALL +="               \
 * **recipes-support**: Recipes used by other recipes but that are not directly included in images
 
 
-#### Recipes-core
+### Recipes-core
 
 | Directory            | Recipes name          | Recipes description
 | -------------------- | -------------------- | --------------------
@@ -214,19 +258,19 @@ IMAGE_INSTALL +="               \
 | **base-config**          | base-config  | Minimal configuration (hostname, sysctl, profile, bashrc)
 | **netbase**              | netbase | Manage volatile hosts file
 
-#### Recipes-bsp 
+### Recipes-bsp 
 
 | Directory            | Recipes name          | Recipes description
 | -------------------- | --------------------  | --------------------
 | **u-boot**           | uboot | Build U-boot (eg. 2015.01 version - https://github.com/iot-lab/iot-lab-uboot/tree/2015.01)
 
-#### Recipes-kernel 
+### Recipes-kernel 
 
 | Directory            | Recipes name          | Recipes description
 | -------------------- | --------------------  | --------------------
 | **linux**            | linux | Build Linux kernel (eg. 3.19 version - https://github.com/iot-lab/iot-lab-linux/tree/3.19.0)
 
-#### Recipes-support
+### Recipes-support
 
 | Directory            | Recipes name          | Recipes description
 | -------------------- | --------------------  | --------------------
@@ -234,7 +278,7 @@ IMAGE_INSTALL +="               \
 | **libftdi**          | libftdi | Library to talk to FTDI chips
 | **flash-scripts**    | flash-scripts |  &lt;flash\|reset\|debug&gt;-&lt;m3\|a8_m3&gt; scripts
 
-#### Recipes-connectivity
+### Recipes-connectivity
 
 | Directory            | Recipes name          | Recipes description
 | -------------------- | --------------------  | --------------------
@@ -245,13 +289,13 @@ IMAGE_INSTALL +="               \
 | **openssh**          | openssh | UseDNS option in sshd_config
 | **ntp**          | openssh | Standard ntp query program 
 
-#### Recipes-devtools
+### Recipes-devtools
 
 | Directory            | Recipes name          | Recipes description
 | -------------------- | --------------------  | --------------------
 | **python**           | python-* & python3-*  | All python and python3 packages
 | **openocd**          | openocd |  openOCD debugger
-| **avrdude**          | avrdude |  Mosquitto MQTT-SN server
+| **avrdude**          | avrdude |  Software for programming Atmel AVR Microcontrollers
 | **cc2538-bsl**       | wpantund |  BSL flash script for firefly board
 
 
