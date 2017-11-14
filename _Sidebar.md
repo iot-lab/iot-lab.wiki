@@ -15,6 +15,7 @@
 * [[Software Home]]
   * [[Operating Systems]]
   * [[Open A8 support|Open A8 software support]]
+  * [[Yocto Build System]]
   * [[CLI Tools]]
   * [[Libraries]]
   * [[REST API]]
