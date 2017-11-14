@@ -129,7 +129,7 @@ Package ftdi-utils-config (1.0.0-r0) is installed on root and has the following 
 ## Build/Test a package
 
 It's also possible to build packages (eg. ipkg files) and install them for example on A8 nodes with 
-opkg package manager. In this way you can test or install new packages during your IoT-LAB experiment. 
+opkg package manager. In this way you can test your recipe and install new packages during your IoT-LAB experiment. 
 
 ```
 my_computer:~/iot-lab-yocto$ make build-pkg-<recipe_name>
@@ -185,9 +185,9 @@ RDEPENDS_${PN} += " \
     "
 ```
 You can note here that:
- * base-config/flash-scripts-open-a8/... bitbake recipes come from **meta-iotlab** layer
- * openjdk|jre-8 bitbake recipes come from **meta-java** layer 
- * nodejs/python-paho-mqtt bibake recipes come from meta-openembedded layer
+ * **base-config, flash-scripts-open-a8,...**: bitbake recipes come from **meta-iotlab** layer
+ * **openjdk|jre-8**: bitbake recipes come from **meta-java** layer 
+ * **nodejs/python-paho-mqtt**: bibake recipes come from **meta-openembedded** layer
 
 Indeed you must write your own bitbake recipe in **meta-iotlab** layer only if it doesn't provide by other layers. You should also patch or update version of an existing bitbake recipe if you copy from another layer the recipe in meta-iotlab layer. Indeed the meta-iolab layer priority is greater than other layers. Finally if you don't find a bitbake recipe in **iot-lab-yocto** repository you can search examples on https://layers.openembedded.org/layerindex/branch/krogoth/recipes/   
  
