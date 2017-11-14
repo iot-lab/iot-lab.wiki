@@ -4,7 +4,7 @@ Open A8 software support
 Linux Distribution
 ------------------
 
-* Open A8 are running a customized `OpenEmbedded - Yocto Daisy` Linux distribution.
+* Open A8 are running a customized `OpenEmbedded - Yocto Krogoth` Linux distribution.
 * Open A8 mount their file-system using NFS.
 * The same file-system is shared on all the A8 boards of an experiment.
 * The `~/A8` directory is shared with the ssh-frontend `~/A8` directory and mounted with your user permissions.
@@ -49,5 +49,5 @@ root@node-a8-1:~# find /usr/bin/*_a8_m3
 I'm missing XXXX program
 ------------------------
 
-You can compile it from source, or tell it in the users mailing list. We can try to cross-compile it in the OpenEmbedded environment and make it available for all users.
+You can compile it from source, or tell it in the users mailing list. We can try to cross-compile it in the Yocto environment and make it available for all users.
 
