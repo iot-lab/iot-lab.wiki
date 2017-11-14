@@ -239,7 +239,7 @@ build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8-var-som-am35.tar.gz
 * **recipes-kernel**: The kernel and generic applications/libraries with strong kernel dependencies
 * **recipes-support**: Recipes used by other recipes but that are not directly included in images
 * **recipes-connectivity**: Libraries and applications related to communication with other devices
-* ** recipes-devtools**: Tools primarily used by the build system (but can also be used on targets)
+* **recipes-devtools**: Tools primarily used by the build system (but can also be used on targets)
 
 ### Recipes-core
 
