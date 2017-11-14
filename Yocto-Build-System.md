@@ -234,14 +234,12 @@ build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8-var-som-am35.tar.gz
 
 ## IoT-LAB Layer recipes list (eg. meta-iotlab directory)
 
-* **recipes-bsp**: Anything with links to specific hardware or hardware configuration information
-* **recipes-connectivity**: Libraries and applications related to communication with other devices
 * **recipes-core**: What's needed to build a basic working Linux image including commonly used dependencies
-*** recipes-devtools**: Tools primarily used by the build system (but can also be used on targets)
-* **recipes-extended**: Applications which whith is not essential add features compared to the alternatives in core.
+* **recipes-bsp**: Anything with links to specific hardware or hardware configuration information
 * **recipes-kernel**: The kernel and generic applications/libraries with strong kernel dependencies
 * **recipes-support**: Recipes used by other recipes but that are not directly included in images
-
+* **recipes-connectivity**: Libraries and applications related to communication with other devices
+* ** recipes-devtools**: Tools primarily used by the build system (but can also be used on targets)
 
 ### Recipes-core
 
