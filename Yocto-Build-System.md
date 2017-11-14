@@ -1,9 +1,9 @@
-Yocto Project aim to develop embedded Linux images and user-space applications that run on
+Yocto Project (Krogoth - 2.1) aim to develop embedded Linux images and user-space applications that run on
 targeted devices like IoT-LAB gateway or open A8 nodes.
 
 ## Getting Set Up
 
-You must clone the iot-lab-yocto repository and install on your computer the system requirements.
+You must clone the iot-lab-yocto repository and install on your computer the system requirements. 
 
 ```
 my_computer$ git clone https://github.com/iot-lab/iot-lab-yocto.git
@@ -190,78 +190,69 @@ IMAGE_INSTALL +="               \
 
 ## IoT-LAB Layer recipes list (eg. meta-iotlab directory)
 
-<pre>
+* **recipes-bsp**: Anything with links to specific hardware or hardware configuration information
+* **recipes-connectivity**: Libraries and applications related to communication with other devices
+* **recipes-core**: What's needed to build a basic working Linux image including commonly used dependencies
+*** recipes-devtools**: Tools primarily used by the build system (but can also be used on targets)
+* **recipes-extended**: Applications which whith is not essential add features compared to the alternatives in core.
+* **recipes-kernel**: The kernel and generic applications/libraries with strong kernel dependencies
+* **recipes-support**: Recipes used by other recipes but that are not directly included in images
 
-<b>recipes.txt</b>: documentation about recipes structure
 
-<b>recipes-core</b>:
-    <b>images</b>
-       * iotlab-image.inc: minimal image recipe (included by all other image recipes)
-       * iotlab-image-gateway: gateway image recipe
-       * iotlab-image-open-a8: open A8 image recipe
-    <b>packagegroups</b>
-       * base-packagegroup.bb: package group for all images
-       * gateway-packagegroup.bb: package group for gateway image
-       * open-a8-packagegroup.bb: package group for open A8 image
-       * open-a8-autotest-packagegroup.bb: package group for open A8 autotest image
-    <b>base-config</b>
-       * base-config: minimal image config + sysctl.conf, hosts, inputrc files and hostname symlink 
-         (included by all others config recipes)
-       * gateway-config: gateway config 
-       * open-a8-config: open A8 config + serial redirection script (eg. socat) and source IPv6 configuration
-    <b>initrdscripts</b>: all initrd scripts
-       * set ntpd time (eg. set_time.sh)
-       * set default values to volatile files (eg. nameserver in resolv.conf and 
-         nfsserver & networkgateway in hosts files with set_default_values_to_volatile.sh)
-       * open A8: set ipv6 network (eg. networking_ipv6)
-       * open A8: flash ia8_m3|atmega2560 ilde firmware (eg. flash_idle)
-       * open A8: A8 and /var/local/config directories mount NFS (eg. nfs_mount_conf_a8)
-       * Gateway: Users homedir and /var/local/config directories mount NFS (eg. nfs_mount_conf_users)
-    <b>sshkeys</b>
-       * root-sshd-ssh-keys-gw: Openssh server keys and SSH root user key 
-         (eg. iot-lab-dev IoT-LAB Github)
-       * root-ssh-keys-open-a8: SSH root user key
-       * admin-servers-ssh-keys: authorized_keys with admin and servers SSH public keys
-         (eg. iot-lab-dev IoT-LAB Github)
-    <b>initscripts</b>: modification of default Yocto scripts 
-       * check root file system (checkroot.sh)
-       * /var/lib volatile directory management (read-only-rootfs-hook.sh)  
-    <b>udev</b>: add udev extrarules
-    <b>netbase</b>: hosts file volatile management
-    <b>busybox</b>: busybox async-dhclient patch
-    <b>base-files</b>: base-files don't create hostname file 
+#### Recipes-core
 
-<b>recipes-bsp</b>:
-    <b>u-boot</b>: building U-boot bootloader (eg. uboot_hkb IoT-LAB Github)
+| Directory            | Recipes name          | Recipes description
+| -------------------- | -------------------- | --------------------
+| **images**               | iotlab-image<br>iotlab-image-open-a8 | minimal image<br>open A8 image
+| **packagegroups**        | base-packagegroup.bb<br>open-a8-packagegroup.bb | package group for all images<br>package group for open A8 image
+| **initrdscripts**        | initrdscripts | init scripts: ntp synchronisation, ipv6 configuration, flash idle firmware on A8_M3 node, mount A8 homedir directory
+| **sshkeys**              | root-ssh-keys-open-a8 | root user ssh keys (eg. volatile)
+| **initscripts**          | initscripts | Override checkroot.sh & read-only-rootfs-hook.sh (eg. read only filesystem)
+| **udev**                 | udev-extrarules | extra udev rules for IoT-LAB nodes (eg. M3, A8_M3, SAMR21, ...)
+| **busybox**              | busybox | busybox patch
+| **base-files**           | base-files | hostname file creation
+| **base-config**          | base-config  | Minimal configuration (hostname, sysctl, profile, bashrc)
+| **netbase**              | netbase | Manage volatile hosts file
 
-<b>recipes-kernel</b>:
-    <b>linux</b>: building Linux kernel (eg. 3.19 version and linux_hkb IoT-LAB Github)
+#### Recipes-bsp 
 
-<b>recipes-support</b>:
-    <b>ftdi-utils</b>: ftdi-devices-list and ftdi-eeprom-config tools
-               (eg. iot-lab-ftdi-utils IoT-LAB Github)
-    <b>libftdi</b>: libftdi for FTDI chips (eg. openocd)
-    <b>gateway-code</b>: gateway code (eg. iot-lab-gateway IoT-LAB Github)
-    <b>flash-scripts</b>: &lt;flash|reset|debug&gt;_&lt;m3|a8_m3|cn&gt; scripts
+| Directory            | Recipes name          | Recipes description
+| -------------------- | --------------------  | --------------------
+| **u-boot**           | uboot | Build U-boot (eg. 2015.01 version - https://github.com/iot-lab/iot-lab-uboot/tree/2015.01)
 
-<b>recipes-connectivity</b>:
-    <b>openssl</b>: compilation with FPIC option
-    <b>ntp</b>: standard ntp query program (eg. ntp_wait_synced.sh script)
-    <b>openssh</b>: add UseDNS option in sshd_config 
-    <b>oml2</b>: OML measurement library (TODO: fix native support + oml webserver is down)
-    <b>libwebsockets</b>: websocket library
-    <b>mosquitto</b>: mosquitto MQTT server
-    <b>mosquitto-rsmb</b>: mosquitto MQTT-SN server
-    <b>wpantund</b>:  OpenThread implementation for RIOT
+#### Recipes-kernel 
 
-<b>recipes-devtools</b>: 
-    <b>python</b>: all python and python3 packages
-    <b>openocd</b>: openOCD debugger
-    <b>avrdude</b>: avrdude (eg. Arduino)
-    <b>cc2538-bsl</b>: firefly BSL flash script
-    <b>jimtcl</b>: Jim Tcl implementation (eg. openocd) 
+| Directory            | Recipes name          | Recipes description
+| -------------------- | --------------------  | --------------------
+| **linux**            | linux | Build Linux kernel (eg. 3.19 version - https://github.com/iot-lab/iot-lab-linux/tree/3.19.0)
 
-</pre>
+#### Recipes-support
+
+| Directory            | Recipes name          | Recipes description
+| -------------------- | --------------------  | --------------------
+| **ftdi-utils**       | ftdi-utils | IoT-LAB ftdi tools (https://github.com/iot-lab/iot-lab-ftdi-utils)
+| **libftdi**          | libftdi | Library to talk to FTDI chips
+| **flash-scripts**    | flash-scripts |  &lt;flash\|reset\|debug&gt;-&lt;m3\|a8_m3&gt; scripts
+
+#### Recipes-connectivity
+
+| Directory            | Recipes name          | Recipes description
+| -------------------- | --------------------  | --------------------
+| **oml2**             | oml2 | OML measurement library 
+| **mosquitto**    | mosquitto |  Mosquitto MQTT server
+| **mosquitto-rsmb**    | mosquitto-rsmb |  Mosquitto MQTT-SN server
+| **wpantund**    | wpantund |  OpenThread implementation
+| **openssh**          | openssh | UseDNS option in sshd_config
+| **ntp**          | openssh | Standard ntp query program 
+
+#### Recipes-devtools
+
+| Directory            | Recipes name          | Recipes description
+| -------------------- | --------------------  | --------------------
+| **python**           | python-* & python3-*  | All python and python3 packages
+| **openocd**          | openocd |  openOCD debugger
+| **avrdude**          | avrdude |  Mosquitto MQTT-SN server
+| **cc2538-bsl**       | wpantund |  BSL flash script for firefly board
 
 
 
