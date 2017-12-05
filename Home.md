@@ -8,7 +8,7 @@ General information about the IoT-LAB github is provided in page [[Overview]].
 
 Documentation, schematics and software are subject to the terms defined in [[License]].
 
-            |  Documentation      |  License
-----------  |  -------------      |  -------
-Hardware    |  [[Hardware Home]]  |  [[/Images/licence-cc.png]]
-Software    |  [[Software Home]]  |  [[/Images/licence-cecill.png|height=31px]]
+|            |  Documentation      |  License
+|----------  |  -------------      |  -------
+|Hardware    |  [[Hardware Home]]  |  [[/Images/licence-cc.png]]
+|Software    |  [[Software Home]]  |  [[/Images/licence-cecill.png]]
