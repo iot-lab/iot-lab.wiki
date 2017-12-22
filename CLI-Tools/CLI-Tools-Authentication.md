@@ -8,4 +8,4 @@ Commands require credentials, which can be provided on the command line or read 
   only ``--user USERNAME``     |  password read from the prompt
   no credentials specified     |  credentials read from file ``~/.iotlabrc``
 
-File ``~/.iotlabrc`` is created with command ``auth-cli``, and contains md5-encoded password.
+File ``~/.iotlabrc`` is created with command ``iotlab-auth``, and contains md5-encoded password.
