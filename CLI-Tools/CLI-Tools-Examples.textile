@@ -1,86 +1,86 @@
 [[CLI Tools]] > Examples
 
 ```
-$ auth-cli -u <login>
+$ iotlab-auth -u <login>
 Password: 
 Retype password: 
 
-$ auth-cli -u <login> -p <password>
+$ iotlab-auth -u <login> -p <password>
 ```
 
 ```
-experiment-cli:
+iotlab-experiment:
 
  Submit a physical experiment type on Grenoble site
  with name test_cc1101, duration of 30 minutes and five nodes :
 
-$ experiment-cli submit -n test_cc1101 -d 30 -l grenoble,wsn430,1-4+5
+$ iotlab-experiment submit -n test_cc1101 -d 30 -l grenoble,wsn430,1-4+5
 
 
  Submit the same experiment with alias type :
 
-$ experiment-cli submit -n test_cc1101 -d 30 -l 5,archi=wsn430:cc1101+site=grenoble
+$ iotlab-experiment submit -n test_cc1101 -d 30 -l 5,archi=wsn430:cc1101+site=grenoble
 
  Submit a physical experiment type with two sites Grenoble and Rennes :
 
-$ experiment-cli submit -d 30 -l grenoble,wsn430,1-6+12+20 -l rennes,wsn430,1-50
+$ iotlab-experiment submit -d 30 -l grenoble,wsn430,1-6+12+20 -l rennes,wsn430,1-50
 
  Submit the same experiment with alias type :
 
-$ experiment-cli submit -d 30 \
+$ iotlab-experiment submit -d 30 \
       -l 8,archi=wsn430:cc1101+site=grenoble \
       -l 50,archi=wsn430:cc2420+site=rennes
 
  Submit experiment with associated profile ''profile_cc2420'':
 
-$ experiment-cli submit -d 30 -l grenoble,wsn430,1-3+4,/home/user/tp.hex,profile_cc2420
+$ iotlab-experiment submit -d 30 -l grenoble,wsn430,1-3+4,/home/user/tp.hex,profile_cc2420
 
  Only firmware relative path file
 
-$ experiment-cli submit -d 30 -l grenoble,wsn430,1-3+4,tp.ihex
+$ iotlab-experiment submit -d 30 -l grenoble,wsn430,1-3+4,tp.ihex
 
  Only profile name profile_cc2420
 
-$ experiment-cli submit -d 30 -l grenoble,wsn430,1-3+4,,profile_cc2420
+$ iotlab-experiment submit -d 30 -l grenoble,wsn430,1-3+4,,profile_cc2420
 
  Sumbit your experiment with a scheduled date (e.g. 20 Sep 2012 14:00:00) : 
 
-$ experiment-cli submit -n schedule_experiment -d 20 -l grenoble,wsn430,1-100 \
+$ iotlab-experiment submit -n schedule_experiment -d 20 -l grenoble,wsn430,1-100 \
     -r $(date +%s -d "20 Sep 2012 14:00:00 UTC")
 
 ```
 
 ```
-node-cli:
+iotlab-node:
 
  Flash firmware on all sensor nodes, for all experiments,
  that are in state Running:
 
-$ node-cli --update /home/cc1101.hex
+$ iotlab-node --update /home/cc1101.hex
 
  Flash only some of the nodes:
 
-$ node-cli --update /home/cc1101.hex -l grenoble,wsn430,2+9
+$ iotlab-node --update /home/cc1101.hex -l grenoble,wsn430,2+9
 
  Flash nodes belonging to a specific experiment:
 
-$ node-cli -i 32 --update cc1101.hex
+$ iotlab-node -i 32 --update cc1101.hex
 
  Power-off sensor nodes:
 
-$ node-cli --stop
+$ iotlab-node --stop
 
  Power-on sensor nodes (default: dc):
 
-$ node-cli --start
+$ iotlab-node --start
 
  Power-on sensor nodes using battery:
 
-$ node-cli --start -b
+$ iotlab-node --start -b
 
  Reset nodes (stop / start):
 
-$ node-cli --reset
+$ iotlab-node --reset
 
 ```
 
@@ -91,24 +91,24 @@ $ node-cli --reset
    power consumption measure (current, voltage & power),
    frequency 5000 milliseconds
 
-$ profile-cli add -n test_consumption -p dc -current -voltage -power -cfreq 5000
+$ iotlab-profile add -n test_consumption -p dc -current -voltage -power -cfreq 5000
 
  Create a profile with power supply method = battery and temperature sensor measure
 
-$ profile-cli add -n test_sensor -p battery -temperature
+$ iotlab-profile add -n test_sensor -p battery -temperature
 
  Save a profile to JSON file: 
 
-$ profile-cli get -n test_consumption > profile.json
+$ iotlab-profile get -n test_consumption > profile.json
 
  Restore a profile to server from a JSON file:
 
-$ profile-cli load -f profile.json
+$ iotlab-profile load -f profile.json
 
 
  Dry-run add (-j): show profile json without actually adding profile on server
 
-$ profile-cli add -n profile -current -voltage -power -cfreq 5000 -j
+$ iotlab-profile add -n profile -current -voltage -power -cfreq 5000 -j
 {
     "consumption": {
         "current": true, 
