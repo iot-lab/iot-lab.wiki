@@ -2,25 +2,25 @@ The command-line tools leverage the [[REST API]] and provide the following opera
 
   command          | functions
 -----------------  | -------------------------------
-``auth-cli``       | configure account credentials
-``experiment-cli`` | start, stop, query experiments
-``node-cli``       | start, stop, reset nodes
-``profile-cli``    | manage nodes configurations
+``iotlab-auth``       | configure account credentials
+``iotlab-experiment`` | start, stop, query experiments
+``iotlab-node``       | start, stop, reset nodes
+``iotlab-profile``    | manage nodes configurations
 
 Commands are self-documented, and usually have sub-commands which are also self-documented.
-Use e.g. ``node-cli --help`` or ``profile-cli add --help``.
+Use e.g. ``iotlab-node --help`` or ``iotlab-profile add --help``.
 
 | [[CLI Tools Installation]] | [[CLI Tools Examples]] | [[CLI Tools Authentication]] |
 
 
 ## Synopsis
 
-### ``auth-cli``
+### ``iotlab-auth``
 
 ```
-usage: auth-cli [-h] -u USERNAME [-p PASSWORD]
+usage: iotlab-auth [-h] -u USERNAME [-p PASSWORD]
 
-auth-cli command-line store your credentials.
+iotlab-auth command-line store your credentials.
 It creates a file .iotlabrc in your home directory
 with username and password options.
 
@@ -30,13 +30,13 @@ optional arguments:
   -p PASSWORD, --password PASSWORD
 ```
 
-### ``experiment-cli``
+### ``iotlab-experiment``
 
 ```
-usage: experiment-cli [-h] [-u USERNAME] [-p PASSWORD] [-v]
+usage: iotlab-experiment [-h] [-u USERNAME] [-p PASSWORD] [-v]
                       {submit,stop,get,load,info,wait} ...
 
-experiment-cli command-line manage experiments on testbed.
+iotlab-experiment command-line manage experiments on testbed.
 
 positional arguments:
   {submit,stop,get,load,info,wait}
@@ -54,10 +54,10 @@ optional arguments:
   -v, --version         show program's version number and exit
 ```
 
-### ``node-cli``
+### ``iotlab-node``
 
 ```
-usage: node-cli [-h] [-u USERNAME] [-p PASSWORD] [-i EXPERIMENT_ID]
+usage: iotlab-node [-h] [-u USERNAME] [-p PASSWORD] [-i EXPERIMENT_ID]
                 [-l COMMAND_LIST] [-b]
                 (--start | --stop | --reset | --update PATH_FILE)
 
@@ -76,13 +76,13 @@ optional arguments:
   --update PATH_FILE    firmware path file
 ```
 
-### ``profile-cli``
+### ``iotlab-profile``
 
 ```
-usage: profile-cli [-h] [-u USERNAME] [-p PASSWORD]
+usage: iotlab-profile [-h] [-u USERNAME] [-p PASSWORD]
                    {addwsn430,addm3,del,get,load} ...
 
-profile-cli command-line manage profiles experimentation :
+iotlab-profile command-line manage profiles experimentation :
 store you favourite resources configuration with combination
 of a power supply mode and an automatic measure configuration
 (e.g. consumption, radio, ...)
