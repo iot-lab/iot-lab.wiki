@@ -18,7 +18,7 @@ As an option, a GPS module can be connected to the main processor. It can be use
 
   * A Variscite [VAR-SOM-AM35 CPU](http://www.variscite.com/products/system-on-module-som/cortex-a8/var-som-am35-cpu-ti-am3517-am3505) which a high performance System On Module.
     * It is a board of the shell based on a [TI SITARA AM3505](http://www.ti.com/product/am3505) (600 Mhz, 256 MB)
-  * A “co-microcontroller” based on [ST2M32F103REY](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164485) (72 MHz, 32bits, 64kB RAM) which controls :
+  * A “co-microcontroller” based on [STM32F103REY](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164485) (72 MHz, 32bits, 64kB RAM) which controls :
     * Radio interface 2.4 GHz [AT86RF231](http://www.atmel.com/images/doc8111.pdf)
     * Tri-axis accelerometer/magnetometer [L3G4200D](http://www.st.com/web/catalog/sense_power/FM89/SC1288/PF250373)
     * Tri-axis gyrometer [LSM303DLHC](http://www.st.com/web/catalog/sense_power/FM89/SC1449/PF251940)
