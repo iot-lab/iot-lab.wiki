@@ -222,7 +222,7 @@ IMAGE_INSTALL +="               \
 Full build of an image takes ~2h and requires ~15G of disk space.
 
 ```
-my_computer:~/iot-lab-yocto$ make iotlab-image-open-a8
+my_computer:~/iot-lab-yocto$ make iotlab-image
 ....
 iotlab-image-open-a8 image files should be found here:
 ls build/tmp/deploy/images/var-som-am35/iotlab-image-open-a8*
