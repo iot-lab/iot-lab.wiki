@@ -1,13 +1,13 @@
 To get attributes nodes on a site, use [[CLI Tools]] command 
 
-``experiment-cli info --site <site> -l``.  
+``iotlab-experiment info --site <site> -l``.  
 
 The following command provides xyz coordinates or UID unique identifier for all nodes on the Grenoble site (JSON format)
 
 Please note that coordinates x,y,z units are in **meter**.
 
 ```
-$ experiment-cli info --site grenoble -l
+$ iotlab-experiment info --site grenoble -l
 {
     "items": [
         ...
