@@ -10,5 +10,5 @@ OS                             | versions
 [Contiki](Contiki-support)     | 2.7
 [RIOT](Riot-support)           | 2017.07 and later
 [TinyOS](TinyOS-support)       | 2.1.1
-[Linux](Linux-support)         | Yocto Daisy
+[Linux](Linux-support)         | Yocto Krogoth
 [OpenWSN](OpenWSN-support)     | 
