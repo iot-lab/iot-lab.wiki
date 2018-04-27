@@ -5,7 +5,7 @@
   * [[Education]]
   * [[Contributions]]
 * [[Hardware Home]]
-  * [[A8|Hardware_A8-node]]
+  * [[A8|Hardware A8-node]]
     * [[A8-GPS|Hardware_A8-GPS]]
   * [[M3|Hardware_M3-node]]
   * [[WSN430|Hardware-Wsn430-node]]
