@@ -2,5 +2,6 @@
 
 Embedded Linux is supported on A8 nodes only.
 
-IoT-LAB provides specific pre-built images of [Open Embedded Linux](http://www.openembedded.org)
-([OE-Core](http://www.openembedded.org/wiki/OpenEmbedded-Core) + IoT-lab specifics).
+IoT-LAB provides specific pre-built images of [Yocto](https://www.yoctoproject.org/). The source code of the Yocto layers used for building IoT-LAB Linux images is on [Github](https://github.com/iot-lab/iot-lab-yocto).
+
+See this [page](Yocto-Build-System) for details on how to use it.
