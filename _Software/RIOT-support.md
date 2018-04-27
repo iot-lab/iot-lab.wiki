@@ -6,9 +6,9 @@ Node type    |  Sources
 -----------     |  ----------
  M3             |  [RIOT/boards/iotlab-m3](/RIOT-OS/RIOT/tree/master/boards/iotlab-m3)
  WSN430     |  [RIOT/boards/wsn430 (1.3b)](/RIOT-OS/RIOT/tree/master/boards/wsn430-v1_3b), [RIOT/boards/wsn430 (1.4)](/RIOT-OS/RIOT/tree/master/boards/wsn430-v1_4)
- SAMR21        |  [RIOT/boards/iotlab-m3](/RIOT-OS/RIOT/tree/master/boards/samr21-xpro)
- Arduino Zero  |  [RIOT/boards/iotlab-m3](/RIOT-OS/RIOT/tree/master/boards/arduino-zero)
- ST-LRWAN1     |  [RIOT/boards/iotlab-m3](/RIOT-OS/RIOT/tree/master/boards/b-l072z-lrwan1)
+ SAMR21        |  [RIOT/boards/samr21-xpro](/RIOT-OS/RIOT/tree/master/boards/samr21-xpro)
+ Arduino Zero  |  [RIOT/boards/arduino-zero](/RIOT-OS/RIOT/tree/master/boards/arduino-zero)
+ ST-LRWAN1     |  [RIOT/boards/b-l072z-lrwan1](/RIOT-OS/RIOT/tree/master/boards/b-l072z-lrwan1)
 
 See [RIOT Quick Start Guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) in the RIOT wiki.
 
