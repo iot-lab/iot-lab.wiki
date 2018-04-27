@@ -1,4 +1,4 @@
-[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | **[OpenWSN](OpenWSN-support)** | [Riot](Riot-support) | [TinyOS](TinyOS-support) | [Linux](Linux-support)
+[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | **[OpenWSN](OpenWSN-support)** | [RIOT](Riot-support) | [TinyOS](TinyOS-support) | [Linux](Linux-support)
 
 OpenWSN is supported on WSN430 and M3 nodes, through the standard [OpenWSN](https://openwsn.atlassian.net/wiki/) dev environment.
 
