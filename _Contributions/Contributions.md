@@ -13,4 +13,4 @@ and are listed below.
 
 * [[Experimental Evaluation of RPL routing protocol]]
 * [[Building TinyOS on MacOSX]]
-* [[Get Started with RIOT]]
+* [Get Started with RIOT](https://github.com/RIOT-OS/RIOT/wiki)
