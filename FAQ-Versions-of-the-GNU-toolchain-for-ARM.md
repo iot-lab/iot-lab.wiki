@@ -16,8 +16,8 @@ This has to be done by each user (either by editing his `~/.bashrc` or by export
 
     <user>@saclay:~$ export PATH=/opt/gcc-arm-none-eabi-7-2017-q4-major/bin:$PATH
     <user>@saclay:~$ arm-none-eabi-gcc --version
-    arm-none-eabi-gcc (GNU Tools for Arm Embedded Processors 7-2017-q4-major) 7.2.1 20170904 (release)
-    [ARM/embedded-7-branch revision 255204]
+    arm-none-eabi-gcc (GNU Tools for Arm Embedded Processors 7-2017-q4-major)
+    7.2.1 20170904 (release) [ARM/embedded-7-branch revision 255204]
     Copyright (C) 2017 Free Software Foundation, Inc.
     This is free software; see the source for copying conditions.  There is NO
     warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
