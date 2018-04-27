@@ -6,7 +6,7 @@
   * [[Contributions]]
 * [[Hardware Home]]
   * [[A8|Hardware-A8-node]]
-    * [[A8-GPS|Hardware_A8-GPS]]
+    * [[A8-GPS|Hardware-A8-GPS]]
   * [[M3|Hardware-M3-node]]
   * [[WSN430|Hardware-Wsn430-node]]
   * [[Robots|Turtlebot2-mobile-node]]
