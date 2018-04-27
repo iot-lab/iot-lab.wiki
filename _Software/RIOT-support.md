@@ -12,6 +12,11 @@ Node type    |  Sources
 
 See [RIOT Quick Start Guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide) in the RIOT wiki.
 
+### GNU Toolchain for ARM
+
+With recent versions of RIOT (2018.01+), the default version of the GNU Toolchain for ARM (4.9) doesn't work.
+RIOT recommends to use 7.2+. See [this page](Versions-of-the-GNU-toolchain-for-ARM) for details on how to use it on IoT-LAB.
+
 ### Tutorials
 
 See the [RIoT-LAB tutorial](http://www.riot-os.org/files/riotlab-tutorial.pdf) and the tutorials on the [IoT-LAB page](https://www.iot-lab.info/tutorials/):
