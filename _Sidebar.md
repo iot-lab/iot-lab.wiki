@@ -8,7 +8,7 @@
   * [[A8|Hardware_A8-node]]
     * [[A8-GPS|Hardware_A8-GPS]]
   * [[M3|Hardware_M3-node]]
-  * [[WSN430|Hardware_Wsn430-node]]
+  * [[WSN430|Hardware-Wsn430-node]]
   * [[Robots|Turtlebot2-mobile-node]]
   * [[Custom nodes|Hardware-Custom-node]]
     * [[Atmel SAMR21|Hardware-SAMR21-node]]
