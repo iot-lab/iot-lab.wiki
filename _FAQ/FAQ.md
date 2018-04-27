@@ -1,5 +1,5 @@
-* [Where is the users' mailing list archive](Mailing_List_Archive) ?
-* [Which msp-gcc versions is supported](FAQ_Mspgcc_versions) ?
+* [Where is the users' mailing list archive](Mailing-List-Archive) ?
+* [Which msp-gcc versions is supported](FAQ-Mspgcc-versions) ?
 * [Available versions of the GNU Toolchain for ARM](Versions-of-the-GNU-toolchain-for-ARM)
 * [[Setting up your SSH config]]
 * [Topology for Grenoble M3 nodes](Topology-M3-Grenoble)
