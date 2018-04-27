@@ -21,6 +21,3 @@ This has to be done by each user (either by editing his `~/.bashrc` or by export
     Copyright (C) 2017 Free Software Foundation, Inc.
     This is free software; see the source for copying conditions.  There is NO
     warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-
-
-To Install the toolchain arm-gcc
