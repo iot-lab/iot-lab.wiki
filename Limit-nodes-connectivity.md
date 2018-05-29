@@ -50,7 +50,7 @@ However, it can be configured to set a limit to a higher energy (also decrease r
 With a higher RSSI threshold, only packets with "good reception" will be allowed.
 Change the value of `RF2XX_RX_RSSI_THRESHOLD` to a higher `dBm` limit.
 
-> Reference: at86rf231 documentation page 92: http://www.atmel.com/images/doc8111.pdf
+> Reference: at86rf231 documentation page 103: http://www.atmel.com/images/doc8111.pdf
 
 #### Configuring ###
 
