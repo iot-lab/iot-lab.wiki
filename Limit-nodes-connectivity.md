@@ -68,4 +68,4 @@ In `project-conf.h` set `RF2XX_TX_POWER`:
 #define RF2XX_RX_RSSI_THRESHOLD  RF2XX_PHY_RX_THRESHOLD__m60dBm
 ```
 
-All values for `RF2XX_RX_RSSI_THRESHOLD` with at86rf231 radio is visible in [openlab/periph/rf2xx/rf2xx_regs.h](https://github.com/iot-lab/openlab/blob/master/periph/rf2xx/rf2xx_regs.h#L236)
+All values for `RF2XX_RX_RSSI_THRESHOLD` with at86rf231 radio is visible in [openlab/periph/rf2xx/rf2xx_regs.h](https://github.com/iot-lab/openlab/blob/master/periph/rf2xx/rf2xx_regs.h#L244)
