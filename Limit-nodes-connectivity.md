@@ -3,8 +3,8 @@ This page explains two solutions to limit the M3/A8-M3 nodes connectivity.
  * Decrease the transmission power
  * Set a minimal energy level for packet reception
 
-Explainations for Contiki
--------------------------
+Explanations for Contiki
+------------------------
 
 Configuring the radio implies adding a `project-conf.h` and setting `#define RF2XX_` values.
 
