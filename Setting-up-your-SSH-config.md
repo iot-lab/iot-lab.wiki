@@ -4,7 +4,7 @@ owing in file ``~/.ssh/config``:
 
 ```
 # IoT-LAB ssh frontends
-Host euratech grenoble lille rennes rocquencourt strasbourg
+Host grenoble lille lyon paris saclay strasbourg
     Hostname %h.iot-lab.info
     User <login>
 
