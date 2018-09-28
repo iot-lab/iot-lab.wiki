@@ -6,7 +6,7 @@ See the **`"uid"`** field. For example `m3-3.grenoble.iot-lab.info` node has `ui
 And the the IPv6 address would be `aaaa::b868`, for a `aaaa::/64` prefix.
 
 ```
-experiment-cli get -r
+<login>@grenoble:~$ iotlab-experiment get -r
 {
     "items": [
         {
@@ -44,7 +44,7 @@ experiment-cli get -r
             "x": "28.15", 
 
 ```
-You can also query the information for the whole platform, or one site with the `experiment-cli info -l [--site SITE]` command
+You can also query the information for the whole platform, or one site with the `iotlab-experiment info -l [--site SITE]` command
 
 
 Theory
