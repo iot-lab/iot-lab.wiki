@@ -1,17 +1,17 @@
 # Introduction
-RIOT is an operating system designed for the particular requirements of Internet of Things (IoT) scenarios. These requirements comprise a low memory footprint, high energy efficiency, real-time capabilities, a modular and configurable communication stack, and support for a wide range of low-power devices. RIOT is open for users who are welcome to contribute to it (see [this page] (https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT)).
+RIOT is an operating system designed for the particular requirements of Internet of Things (IoT) scenarios. These requirements comprise a low memory footprint, high energy efficiency, real-time capabilities, a modular and configurable communication stack, and support for a wide range of low-power devices. RIOT is open for users who are welcome to contribute to it (see [this page](https://github.com/RIOT-OS/RIOT/wiki/Contributing-to-RIOT)).
 
 Previous demonstrations and tutorials about RIOT usage have been published. Inspired from these tutorials (see References Section), this tutorial is a further detailed "Get Started" page of RIOT for the IoT-LAB users with M3 nodes. In particular, we explain how to:
 * Get RIOT and compile it.
-* Launch experiments with [IoT-LAB M3 nodes] (https://github.com/iot-lab/iot-lab/wiki/Hardware_M3-node).
-* Run RIOT with two examples from RIOT repository: data exchange between two nodes and the [RPL routing protocol] (https://tools.ietf.org/html/rfc6550).
-* We explain how to use the [Foren6] (http://cetic.github.io/foren6/) tool (a [6LoWPAN] (http://en.wikipedia.org/wiki/6LoWPAN) network analysis tool) to diagnose in realtime the experiment and visualize the routing structure of RPL.
+* Launch experiments with [IoT-LAB M3 nodes](https://github.com/iot-lab/iot-lab/wiki/Hardware-M3-node).
+* Run RIOT with two examples from RIOT repository: data exchange between two nodes and the [RPL routing protocol](https://tools.ietf.org/html/rfc6550).
+* We explain how to use the [Foren6](http://cetic.github.io/foren6/) tool (a [6LoWPAN](http://en.wikipedia.org/wiki/6LoWPAN) network analysis tool) to diagnose in realtime the experiment and visualize the routing structure of RPL.
 
 # Get RIOT and compile it
 
 **Download RIOT**
 
-RIOT is available as a GIT repository in GitHub. For new users of GIT, [this page] (https://help.github.com/articles/good-resources-for-learning-git-and-github/) provides good resources for Learning Git and GitHub.
+RIOT is available as a GIT repository in GitHub. For new users of GIT, [this page](https://help.github.com/articles/good-resources-for-learning-git-and-github/) provides good resources for Learning Git and GitHub.
 ```
 git clone git://github.com/RIOT-OS/RIOT.git
 ```
@@ -33,9 +33,9 @@ For the IoT-LAB users, IoT-LAB provides the toolchain to compile RIOT, so we can
 
 ######2 On your computer:
 Depending on the hardware you want to use, you need to first install a corresponding toolchain.
-The toolchains needed for RIOT for different platforms are available [here] (https://github.com/RIOT-OS/RIOT/wiki/RIOT-Platforms). 
+The toolchains needed for RIOT for different platforms are available [here](https://github.com/RIOT-OS/RIOT/wiki/RIOT-Platforms). 
 For this tutorial, we compile RIOT for the M3 IoT-LAB boards. We need the GCC compiler for ARM.
-Proceed with the following steps (as [in] (https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded)):
+Proceed with the following steps (as [in](https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded)):
 - Step1: Inside Ubuntu, open a terminal and input
   ``sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded``
 - Step2: Continue to input
@@ -43,7 +43,7 @@ Proceed with the following steps (as [in] (https://launchpad.net/~terry.guo/+arc
 - Step3: Install toolchain
   ```sudo apt-get install gcc-arm-none-eabi```
 
-Manually, for the IoT-Lab nodes we recommend to use gcc-arm-embedded toolchain that can be downloaded [here] (https://launchpad.net/gcc-arm-embedded).
+Manually, for the IoT-Lab nodes we recommend to use gcc-arm-embedded toolchain that can be downloaded [here](https://launchpad.net/gcc-arm-embedded).
 You need to:
 - download the 4_8-2014q1 version in /opt folder for instance.
 - ```cd /opt; sudo tar -xvf gcc-arm-none-eabi-4_8-2014q1-20140314-linux.tar.bz2 -C .```
@@ -65,7 +65,7 @@ The generated ".elf" file is:
 ```
 **Launch the experiment**
 
-IoT-LAB provides a web portal for reserving nodes, submitting experiments, flashing nodes, etc. Submitting an experiment with the IoT-LAB M3 nodes is documented [here] (https://www.iot-lab.info/tutorials/submit-an-experiment-with-web-portal-and-m3-nodes/).
+IoT-LAB provides a web portal for reserving nodes, submitting experiments, flashing nodes, etc. Submitting an experiment with the IoT-LAB M3 nodes is documented [here](https://www.iot-lab.info/tutorials/submit-experiment-m3-web/).
 Now we run our example using the IoT-LAB platform with the following setting:
 - Experiment Name: `RIOT` for instance
 - Select `6 M3 nodes` from `Grenoble site`
@@ -147,7 +147,7 @@ nc localhost 2001
 ```
 
 ## RPL example on RIOT
-[RPL] (https://tools.ietf.org/html/rfc6550) is an IPv6 Routing Protocol for Low-Power and Lossy Networks. RPL provides a mechanism for multipoint-to-point and point-to-point communications. RPL routing is based on DAG (Directed Acyclic Graph) structures. 
+[RPL](https://tools.ietf.org/html/rfc6550) is an IPv6 Routing Protocol for Low-Power and Lossy Networks. RPL provides a mechanism for multipoint-to-point and point-to-point communications. RPL routing is based on DAG (Directed Acyclic Graph) structures. 
 RIOT provides an implementation of the RPL routing protocol. An example is also provided in the `examples/gnrc_networking` folder. In the following, we compile and run this example on M3 IoT-LAB nodes.
 * Compile the example:
 ```
@@ -215,11 +215,11 @@ dead:beef::3432:4833:46d4:8e2a   0x0000 H fe80::3432:4833:46d4:8e2a   0x0001 118
 # Use Foren6 to visualize the network
 At this part, we explain how to use the Foren6 tool to analyse the network.
 [Foren6](http://cetic.github.io/foren6/) is non-intrusive 6LowPan network analysis tool provided by the Belgian research center CETIC. Foren6 uses sniffers to capture 6LoWPAN traffic and renders the network state in a graphical user interface. 
-Foren6 performs its analysis either on pcap files or 'snif' real-time streams. We use Foren6 to visualize the RPL tree built in our experimentation. IoT-LAB provides a mote firmware whose purpose is to capture radio traffic around an IoT-LAB node and stream it on its serial line. This firmware can be found in [the openlab github project] (https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near the nodes experiment. Also, the compiled version of this firmware can be found [here] (http://github.com/iot-lab/iot-lab/wiki/_Contributions/Firmwares/foren6_sniffer.elf).
+Foren6 performs its analysis either on pcap files or 'snif' real-time streams. We use Foren6 to visualize the RPL tree built in our experimentation. IoT-LAB provides a mote firmware whose purpose is to capture radio traffic around an IoT-LAB node and stream it on its serial line. This firmware can be found in [the openlab github project](https://github.com/iot-lab/openlab/tree/master/appli/iotlab_tests/foren6_sniffer). It must be compiled and flashed on one or several nodes near the nodes experiment. Also, the compiled version of this firmware can be found [here](http://github.com/iot-lab/iot-lab/wiki/_Contributions/Firmwares/foren6_sniffer.elf).
 
 * The first step is to launch an experiment with some nodes and flash them with the firmware of the sniffer. Notice that sniffers should be near the RPL nodes to be able to capture data. We select 3 nodes and flash them as sniffers: let us say: m3-2, m3-7 and m3-9.
 
-* Foren6 is available on [GitHub] (https://github.com/cetic/foren6). However, the analyzer module in this version does not support short addresses. We provide a new version available [here] (https://github.com/ichrak-amdouni/foren6).
+* Foren6 is available on [GitHub](https://github.com/cetic/foren6). However, the analyzer module in this version does not support short addresses. We provide a new version available [here](https://github.com/ichrak-amdouni/foren6).
 
 * Now we need to connect Foren6 to the sniffers to visualize their binary stream. Indeed, sniffers generate a serial output binary stream with some 'SNIF' text header. This serial line output can be read on an ethernet socket (port 20000) on the Gateway of the corresponding node. We can tunnel this stream from the Iot-LAB front-end to the local desktop:
 
@@ -256,19 +256,16 @@ Foren6 performs its analysis either on pcap files or 'snif' real-time streams. W
 
 This tutorial is based on the materials on the following links:
 
-* [IoT-LAB launch experiment with M3 nodes]
-(https://www.iot-lab.info/tutorials/get-compile-a-m3-firmware-code/)
+* [IoT-LAB launch experiment with M3 nodes](https://www.iot-lab.info/tutorials/riot-compilation/)
 
-* [Toolchain for M3 nodes]
-(https://github.com/iot-lab/iot-lab/wiki/FAQ_Gcc_arm_versions)
+* [Toolchain for ARM nodes](https://github.com/iot-lab/iot-lab/wiki/Versions-of-the-GNU-toolchain-for-ARM)
 
 * [RIOT Quick Start Guide](https://github.com/RIOT-OS/RIOT/wiki/Quick-Start-Guide)
 
-* [RIOT Wiki] (https://github.com/RIOT-OS/RIOT/wiki/Introduction)
+* [RIOT Wiki](https://github.com/RIOT-OS/RIOT/wiki/Introduction)
 
-* [IoT Boards supported by RIOT] (https://github.com/iot-lab/iot-lab/wiki/Riot-support)
+* [IoT Boards supported by RIOT](https://github.com/iot-lab/iot-lab/wiki/Riot-support)
 
-* ["Get Started" Tutorial about RIOT]
-(http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
+* ["Get Started" Tutorial about RIOT](http://www.codeproject.com/Articles/840499/RIOT-Tutorial)
 
-* [Using Foren6 for IoT-LAB Experiment] (https://github.com/iot-lab/iot-lab/wiki/Using-Foren6-to-diagnose-in-realtime-your-6LoWPAN-experiment)
+* [Using Foren6 for IoT-LAB Experiment](https://github.com/iot-lab/iot-lab/wiki/Using-Foren6-to-diagnose-in-realtime-your-6LoWPAN-experiment)
