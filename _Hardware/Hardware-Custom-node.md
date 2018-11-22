@@ -5,6 +5,7 @@ IoT-LAB also provides the possibility to launch experiments on other type of nod
  * [Nordic nRF52-DK](Hardware-NRF52DK-node) (Cortex M4)
  * [Nordic nRF52840-DK](Hardware-NRF5240DK-node) (Cortex M4)
  * [Nordic nRF51-DK](Hardware-NRF1DK-node) (Cortex M0+)
+ * [NXP FRDM-KW41Z](Hardware-frdm-kw41z-node) (Cortex M0+)
 
 ### List custom nodes using cli-tools
 

@@ -15,6 +15,7 @@
     * [[Nordic nRF52-DK|Hardware-nRF52-DK-node]]
     * [[Nordic nRF52840-DK|Hardware-nRF52840-DK-node]]
     * [[Nordic nRF51-DK|Hardware-nRF51-DK-node]]
+    * [[NXP FRDM-KW41Z|Hardware-frdm-kw41z-node]]
 * [[Software Home]]
   * [[Operating Systems]]
   * [[Open A8 support|Open A8 software support]]
