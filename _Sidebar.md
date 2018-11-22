@@ -14,6 +14,7 @@
     * [[Atmel SAMR21|Hardware-SAMR21-node]]
     * [[Nordic nRF52-DK|Hardware-nRF52-DK-node]]
     * [[Nordic nRF52840-DK|Hardware-nRF52840-DK-node]]
+    * [[Nordic nRF51-DK|Hardware-nRF51-DK-node]]
 * [[Software Home]]
   * [[Operating Systems]]
   * [[Open A8 support|Open A8 software support]]

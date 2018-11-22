@@ -4,6 +4,7 @@ IoT-LAB also provides the possibility to launch experiments on other type of nod
  * [Atmel SAM R21 node](Hardware-SAMR21-node) based on an Atmel SAM R21 Xplained Pro (Atmel Cortex M0).
  * [Nordic nRF52-DK](Hardware-NRF52DK-node) (Cortex M4)
  * [Nordic nRF52840-DK](Hardware-NRF5240DK-node) (Cortex M4)
+ * [Nordic nRF51-DK](Hardware-NRF1DK-node) (Cortex M0+)
 
 ### List custom nodes using cli-tools
 
