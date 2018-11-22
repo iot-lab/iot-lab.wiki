@@ -2,7 +2,7 @@ The NRF52DK open node is a [Nordic nRF52-DK](http://infocenter.nordicsemi.com/pd
 This open node provides a BLE radio interface.
 
 <div style="text-align:center">
-<img src="http://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52/dita/nrf52/development/images/nRF52_DK_v1.1.0_Kit_content.png"/>
+<img src="https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52/dita/nrf52/development/images/nRF52_DK_v1.1.0_Kit_content.png"/>
 </div>
 
 The nRF52-DK Open Node can reset, debug and program the ARM Cortex M4 through
