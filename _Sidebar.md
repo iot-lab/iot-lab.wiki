@@ -12,6 +12,8 @@
   * [[Robots|Turtlebot2-mobile-node]]
   * [[Custom nodes|Hardware-Custom-node]]
     * [[Atmel SAMR21|Hardware-SAMR21-node]]
+    * [[Nordic nRF52-DK|Hardware-NRF52DK-node]]
+    * [[Nordic nRF52840-DK|Hardware-NRF52840DK-node]]
 * [[Software Home]]
   * [[Operating Systems]]
   * [[Open A8 support|Open A8 software support]]
