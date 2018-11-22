@@ -34,7 +34,7 @@ This gives access to external sensors to the `frdm-kw41z` nodes:
 
 IoT-LAB provides an [example firmware](https://raw.githubusercontent.com/wiki/iot-lab/iot-lab/firmwares/custom/frdm-kw41z-default.elf)
 that can be used on FRDM-KW41Z boards.
-This firmware is based on [RIOT-OS saul example](https://github.com/RIOT-OS/RIOT/tree/master/examples/saul).
+This firmware is based on [RIOT-OS saul example](https://github.com/RIOT-OS/RIOT/tree/master/examples/default).
 The firmware can interact with the HTS221 and LSM6DSL sensors, as well as with
 the 4 on-boards LEDs and buttons.
 Example of RIOT shell commands:
