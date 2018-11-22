@@ -1,5 +1,5 @@
 The NRF52DK open node is a [Nordic nRF52840-DK](http://infocenter.nordicsemi.com/pdf/nRF52840_DK_User_Guide_v1.2.pdf)
-This open node provides a BLE radio interface.
+This open node provides a BLE radio interface and a 802.15.4 radio interface.
 
 <div style="text-align:center">
 <img src="https://www.nordicsemi.com/var/ezwebin_site/storage/images/media/images/gettingstarted/nrf52840pdk/picture-1-in-the-box/1962503-1-eng-GB/Picture-1-In-the-box_head_grip.png"/>
@@ -20,7 +20,7 @@ firmware.
 Nodes in **Saclay site (nrf52840dk-1 to nrf52840dk-10)** are equipped with an
 [ST X-NUCLEO-IKS01A2](https://www.st.com/en/ecosystems/x-nucleo-iks01a2.html)
 shield.
-This gives access to external sensors to the `nrf52dk` nodes:
+This gives access to external sensors to the `nrf52840dk` nodes:
   * a temperature and humidity sensor
     [HTS221](https://www.st.com/resource/en/datasheet/hts221.pdf)
   * an atmospheric pressure sensor
