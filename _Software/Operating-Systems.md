@@ -1,4 +1,4 @@
-[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | [RIOT](Riot-support) | [TinyOS](TinyOS-support) | [Linux](Linux-support)
+[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | [RIOT](Riot-support) | [TinyOS](TinyOS-support) | [Zephyr](Zephyr-support) | [Linux](Linux-support)
 
 Support for operating systems is provided in separate projects, usually forked under [IoT-lab](/iot-lab).
 
@@ -12,3 +12,4 @@ OS                             | versions
 [TinyOS](TinyOS-support)       | 2.1.1
 [Linux](Linux-support)         | Yocto Krogoth
 [OpenWSN](OpenWSN-support)     | 
+[Zephyr](zephyr-support)       | 

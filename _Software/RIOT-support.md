@@ -1,4 +1,4 @@
-[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | **[RIOT](Riot-support)** | [TinyOS](TinyOS-support) | [Linux](Linux-support)
+[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | **[RIOT](Riot-support)** | [TinyOS](TinyOS-support) | [Zephyr](Zephyr-support) | [Linux](Linux-support)
 
 RIOT support for all IoT-LAB nodes is provided directly by the RIOT project
 on GitHub.

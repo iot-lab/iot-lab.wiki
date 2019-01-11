@@ -1,4 +1,4 @@
-[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | [RIOT](Riot-support) | [TinyOS](TinyOS-support) | **[Linux](Linux-support)**
+[FreeRTOS](FreeRTOS-support) | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | [RIOT](Riot-support) | [TinyOS](TinyOS-support) | [Zephyr](Zephyr-support) | **[Linux](Linux-support)**
 
 Embedded Linux is supported on A8 nodes only.
 

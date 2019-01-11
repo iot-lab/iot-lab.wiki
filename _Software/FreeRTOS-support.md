@@ -1,4 +1,4 @@
-**[FreeRTOS](FreeRTOS-support)** | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | [RIOT](Riot-support) | [TinyOS](TinyOS-support) | [Linux](Linux-support)
+**[FreeRTOS](FreeRTOS-support)** | [Contiki](Contiki-support) | [OpenWSN](OpenWSN-support) | [RIOT](Riot-support) | [TinyOS](TinyOS-support) | [Zephyr](Zephyr-support) | [Linux](Linux-support)
 
 FreeRTOS is supported on WSN430 and M3 nodes, through two different dev environment.
 
