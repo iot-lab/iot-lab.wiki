@@ -5,14 +5,14 @@ Zephyr support for some IoT-LAB nodes is provided directly by the
 
 Node type    |  Sources
 -----------     |  ----------
- Arduino Zero   |  [zephyr/boards/arm/arduino_zero](/zephyrproject/zephyr/tree/master/boards/arm/arduino_zero)
- ST-LRWAN1      |  [zephyr/boards/arm/b_l072z_lrwan1](/zephyrproject/zephyr/tree/master/boards/arm/b_l072z_lrwan1)
- ST-IOTNODE     |  [zephyr/boards/arm/disco_l475_iot](/zephyrproject/zephyr/tree/master/boards/arm/b_l475_iot)
- nRF52840DK     |  [zephyr/boards/arm/nrf52840_pca10056](/zephyrproject/zephyr/tree/master/boards/arm/nrf52840_pca10056)
- NRF52DK        |  [zephyr/boards/arm/nrf52_pca10040](/zephyrproject/zephyr/tree/master/boards/arm/nrf52_pca10040)
- nRF51DK        |  [zephyr/boards/arm/nrf51_pca10028](/zephyrproject/zephyr/tree/master/boards/arm/nrf51_pca10028)
- FRDM-KW41Z     |  [zephyr/boards/arm/frdm_kw41z](/zephyrproject/zephyr/tree/master/boards/arm/frdm_kw41z)
- Micro:bit      |  [zephyr/boards/arm/bbc_microbit](/zephyrproject/zephyr/tree/master/boards/arm/bbc_microbit)
+ Arduino Zero   |  [zephyr/boards/arm/arduino_zero](/zephyrproject-rtos/zephyr/tree/master/boards/arm/arduino_zero)
+ ST-LRWAN1      |  [zephyr/boards/arm/b_l072z_lrwan1](/zephyrproject-rtos/zephyr/tree/master/boards/arm/b_l072z_lrwan1)
+ ST-IOTNODE     |  [zephyr/boards/arm/disco_l475_iot](/zephyrproject-rtos/zephyr/tree/master/boards/arm/b_l475_iot)
+ nRF52840DK     |  [zephyr/boards/arm/nrf52840_pca10056](/zephyrproject-rtos/zephyr/tree/master/boards/arm/nrf52840_pca10056)
+ NRF52DK        |  [zephyr/boards/arm/nrf52_pca10040](/zephyrproject-rtos/zephyr/tree/master/boards/arm/nrf52_pca10040)
+ nRF51DK        |  [zephyr/boards/arm/nrf51_pca10028](/zephyrproject-rtos/zephyr/tree/master/boards/arm/nrf51_pca10028)
+ FRDM-KW41Z     |  [zephyr/boards/arm/frdm_kw41z](/zephyrproject-rtos/zephyr/tree/master/boards/arm/frdm_kw41z)
+ Micro:bit      |  [zephyr/boards/arm/bbc_microbit](/zephyrproject-rtos/zephyr/tree/master/boards/arm/bbc_microbit)
 
 See Zephyr [Getting Started](https://docs.zephyrproject.org/latest/getting_started/getting_started.html)
 on the Zephyr project website.
