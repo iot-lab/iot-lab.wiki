@@ -20,14 +20,15 @@ on the Zephyr project website.
 ### Using the SDK on SSH frontends
 
 The Zephyr SDK is installed on all IoT-LAB SSH frontends in
-`/opt/zephyr-sdk-<version>`.
+`/opt/zephyr-sdk-<version>`. Current version is 0.9.5.
 
 You can activate it by simply running:
 
     $ source /opt/zephyr.source
 
-This command will also update your `$PATH` variable with a very recent version
-of CMake (>= 3.13), which is required be Zephyr build system.
+This command will also update your `$PATH` variable in order to include a very
+recent version of CMake (>= 3.13), which is required by the Zephyr build
+system.
 
 <!--
 ### Tutorials
