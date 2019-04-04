@@ -2,7 +2,7 @@ This section explains how to compute the distance between a mobile and a fixed n
 
   * see [robot tutorial](https://www.iot-lab.info/tutorials/submit-an-experiment-with-a-mobile-m3-nodes-using-the-web-portal/) and [advanced robot tutorial](https://github.com/iot-lab/iot-lab/wiki/Turtlebot2-mobile-node)
 
-The precise 3D coordinates can be obtain using CLI-Tools command as it is explain in the section [[Getting precise 3D coordinates for IoT LAB nodes]].
+The precise 3D coordinates can be obtain using CLI-Tools command as it is explain in the section [[Getting IoT LAB nodes attributes (coordinates, UID)]].
 
 The mobile node trajectory after an experiment is recorded in a oml file as explained in [robot tutorial](https://www.iot-lab.info/tutorials/submit-an-experiment-with-a-mobile-m3-nodes-using-the-web-portal/).
 
