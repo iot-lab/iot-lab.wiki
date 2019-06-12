@@ -20,7 +20,7 @@ on the Zephyr project website.
 ### Using the SDK on SSH frontends
 
 The Zephyr SDK is installed on all IoT-LAB SSH frontends in
-`/opt/zephyr-sdk-<version>`. Current version is 0.9.5.
+`/opt/zephyr-sdk-<version>`. Current version is 1.0.0.
 
 You can activate it by simply running:
 
