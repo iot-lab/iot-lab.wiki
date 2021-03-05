@@ -10,7 +10,7 @@ Concerning the power consumption, only the global + 5 volts is monitored.
 
 As an option, a GPS module can be connected to the main processor. It can be used for time synchronisation using the PPS line. This line can be connected to the local STM32 or propagated through a open node connector GPIO. The choice is made by a jumper. 
 
-[More information about the GPS module](https://github.com/iot-lab/iot-lab/wiki/Hardware_A8 GPS).
+[[More information about the GPS module|Hardware A8 GPS]].
 
 [[/Images/a8opennode.png | A8 Open node]]
 
