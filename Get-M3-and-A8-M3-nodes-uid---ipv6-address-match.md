@@ -1,6 +1,6 @@
 By default, the contiki configuration for `iotlab-m3` and `iotlab-a8-m3` platforms uses the `iotlab-uid` as a the two last bytes of the IPv6 address, all remaining bytes are 0.
 
-You can get the `iotlab-uid` for your **current experiment nodes** with the `experiment-cli get -r` command.
+You can get the `iotlab-uid` for your **current experiment nodes** with the `iotlab-experiment get -r` command.
 
 See the **`"uid"`** field. For example `m3-3.grenoble.iot-lab.info` node has `uid == b868`.
 And the the IPv6 address would be `aaaa::b868`, for a `aaaa::/64` prefix.
