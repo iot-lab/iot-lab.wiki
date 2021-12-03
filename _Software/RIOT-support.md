@@ -30,6 +30,7 @@ RIOT recommends to use 7.2+. See [this page](Versions-of-the-GNU-toolchain-for-A
 
 See the [RIoT-LAB tutorial](http://www.riot-os.org/files/riotlab-tutorial.pdf) and the tutorials on the [IoT-LAB page](https://www.iot-lab.info/tutorials/):
  * [Get and compile one RIOT OS example for M3 nodes](https://www.iot-lab.info/tutorials/riot-compilation/)
+ * [Integration of IoT-LAB into the RIOT buildsystem](https://github.com/RIOT-OS/RIOT/blob/master/dist/testbed-support/README.iotlab.md)
  * [RIOT default example for M3 nodes](https://www.iot-lab.info/tutorials/riot-os-example-for-m3/)
  * [Use Atmel SAMR21 Xplained Nodes](https://www.iot-lab.info/tutorials/use-samr21-nodes/)
  * [Running RPL routing with RIOT on M3 nodes](https://www.iot-lab.info/tutorials/rpl-riot)
