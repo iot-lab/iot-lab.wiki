@@ -28,11 +28,12 @@ RIOT recommends to use 7.2+. See [this page](../Versions-of-the-GNU-toolchain-fo
 ### Tutorials
 
 See the [RIOT wiki](https://github.com/RIOT-OS/RIOT/wiki) and the tutorials on the [IoT-LAB page](https://www.iot-lab.info/learn/):
- * [Get and compile RIOT OS from IoT-LAB SSH frontend](https://www.iot-lab.info/docs/os/riot/)
+ * [Get and compile one RIOT OS example for M3 nodes](../Tutorial-about-RIOT-Operating-System-for-IOT-LAB-M3-nodes)
+ * [Integration of IoT-LAB into the RIOT buildsystem](https://github.com/RIOT-OS/RIOT/blob/master/dist/testbed-support/README.iotlab.md)
+ * [Compile RIOT OS from IoT-LAB SSH frontend](https://www.iot-lab.info/docs/os/riot/)
  * [Public IPv6/6LoWPAN network on M3 nodes](https://www.iot-lab.info/learn/tutorials/riot/riot-public-ipv6-m3/)
  * [Public IPv6/6LoWPAN network on A8-M3 nodes](https://www.iot-lab.info/learn/tutorials/riot/riot-public-ipv6-a8-m3/)
  * [CoAP server with public IPv6/6LoWPAN network on M3 nodes](https://www.iot-lab.info/learn/tutorials/riot/riot-coap-m3/)
  * [CoAP server with public IPv6/6LoWPAN network on A8-M3 nodes](https://www.iot-lab.info/learn/tutorials/riot/riot-coap-a8-m3/)
  * [MQTT-SN with RIOT on A8-M3 nodes](https://www.iot-lab.info/learn/tutorials/riot/riot-mqtt-sn-a8-m3/)
- * [Integration of IoT-LAB into the RIOT buildsystem](https://github.com/RIOT-OS/RIOT/blob/master/dist/testbed-support/README.iotlab.md)
  * [Running RPL routing with RIOT on M3 nodes](https://github.com/RIOT-OS/RIOT/wiki/Tutorial%3A-RIOT-and-Multi-Hop-Routing-with-RPL#routing-with-rpl-using-the-iot-lab-testbed)
