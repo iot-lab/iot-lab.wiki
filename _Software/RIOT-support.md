@@ -28,7 +28,7 @@ RIOT recommends to use 7.2+. See [this page](Versions-of-the-GNU-toolchain-for-A
 ### Tutorials
 
 See the [RIOT wiki](https://github.com/RIOT-OS/RIOT/wiki) and the tutorials on the [IoT-LAB page](https://www.iot-lab.info/learn/):
- * [Get and compile one RIOT OS example for M3 nodes](../Tutorial-about-RIOT-Operating-System-for-IOT-LAB-M3-nodes)
+ * [Get and compile one RIOT OS example for M3 nodes](Tutorial-about-RIOT-Operating-System-for-IOT-LAB-M3-nodes)
  * [Integration of IoT-LAB into the RIOT buildsystem](https://github.com/RIOT-OS/RIOT/blob/master/dist/testbed-support/README.iotlab.md)
  * [Compile RIOT OS from IoT-LAB SSH frontend](https://www.iot-lab.info/docs/os/riot/)
  * [Public IPv6/6LoWPAN network on M3 nodes](https://www.iot-lab.info/learn/tutorials/riot/riot-public-ipv6-m3/)
