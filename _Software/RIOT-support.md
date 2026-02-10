@@ -23,7 +23,7 @@ See [RIOT Quick Start Guide](https://doc.riot-os.org/index.html#the-quickest-sta
 ### GNU Toolchain for ARM
 
 With recent versions of RIOT (2018.01+), the default version of the GNU Toolchain for ARM (4.9) doesn't work.
-RIOT recommends to use 7.2+. See [this page](../Versions-of-the-GNU-toolchain-for-ARM) for details on how to use it on IoT-LAB.
+RIOT recommends to use 7.2+. See [this page](Versions-of-the-GNU-toolchain-for-ARM) for details on how to use it on IoT-LAB.
 
 ### Tutorials
 
